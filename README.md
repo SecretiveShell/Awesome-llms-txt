@@ -120,6 +120,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [crawlgraph.com](https://crawlgraph.com/llms.txt)
 - [crawlwise.dev (full)](https://crawlwise.dev/llms-full.txt)
 - [crawlwise.dev](https://crawlwise.dev/llms.txt)
+- [cryptocurrency.cv (full)](https://cryptocurrency.cv/llms-full.txt)
+- [cryptocurrency.cv](https://cryptocurrency.cv/llms.txt)
 - [curlshot.com (full)](https://curlshot.com/llms-full.txt)
 - [curlshot.com](https://curlshot.com/llms.txt)
 - [cv.ryoppippi.com (full)](https://cv.ryoppippi.com/llms-full.txt)
