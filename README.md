@@ -1020,6 +1020,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [squirrelscan.com](https://squirrelscan.com/llms.txt)
 - [srsnetworks.com (full)](https://srsnetworks.com/llms-full.txt)
 - [srsnetworks.com](https://srsnetworks.com/llms.txt)
+- [stagepeek.live (full)](https://stagepeek.live/llms-full.txt)
+- [stagepeek.live](https://stagepeek.live/llms.txt)
 - [starwind.dev (full)](https://starwind.dev/llms-full.txt)
 - [starwind.dev](https://starwind.dev/llms.txt)
 - [status.live](https://status.live/llms.txt)
