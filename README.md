@@ -518,6 +518,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [fix42.com](https://fix42.com/llms.txt)
 - [flatfile.com (full)](https://flatfile.com/docs/llms-full.txt)
 - [flatfile.com](https://flatfile.com/docs/llms.txt)
+- [flowos.digital (full)](https://flowos.digital/llms-full.txt)
+- [flowos.digital](https://flowos.digital/llms.txt)
 - [fork.zone](https://fork.zone/llms.txt)
 - [frontmatter.codes](https://frontmatter.codes/llms.txt)
 - [fundamentalgroup.com](https://fundamentalgroup.com/llms.txt)
