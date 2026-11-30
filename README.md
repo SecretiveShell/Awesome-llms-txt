@@ -923,6 +923,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.glideapps.com](https://www.glideapps.com/llms.txt)
 - [www.gradio.app](https://www.gradio.app/llms.txt)
 - [www.greadme.com](https://www.greadme.com/llms.txt)
+- [www.grizzlytemplates.com](https://www.grizzlytemplates.com/llms.txt)
 - [www.halopos.store (full)](https://www.halopos.store/llms-full.txt)
 - [www.halopos.store](https://www.halopos.store/llms.txt)
 - [www.harper.fast](https://www.harper.fast/llms.txt)
