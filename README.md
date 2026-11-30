@@ -959,6 +959,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [smry.ai (full)](https://smry.ai/llms-full.txt)
 - [smry.ai](https://smry.ai/llms.txt)
 - [soberbars.fyi](https://soberbars.fyi/llms.txt)
+- [socialexpert.app](https://socialexpert.app/llms.txt)
 - [soley.travel](https://soley.travel/llms.txt)
 - [solt.app](https://solt.app/llms.txt)
 - [sourcegraph.com](https://sourcegraph.com/docs/llms.txt)
