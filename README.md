@@ -20,6 +20,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [agentpay.agentpay-apis.workers.dev](https://agentpay.agentpay-apis.workers.dev/llms.txt)
 - [agentpromptsatoz.com](https://agentpromptsatoz.com/llms.txt)
 - [agentready-websec-x402-api.vercel.app](https://agentready-websec-x402-api.vercel.app/llms.txt)
+- [agentshandbook.com (full)](https://agentshandbook.com/llms-full.txt)
+- [agentshandbook.com](https://agentshandbook.com/llms.txt)
 - [ai-first-scraper.onrender.com](https://ai-first-scraper.onrender.com/llms.txt)
 - [ai-first-search.onrender.com](https://ai-first-search.onrender.com/llms.txt)
 - [ai-interviewer.micro1.ai](https://ai-interviewer.micro1.ai/llms.txt)
