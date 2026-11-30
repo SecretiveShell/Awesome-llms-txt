@@ -743,6 +743,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [the-seo-autopilot.com](https://the-seo-autopilot.com/llms.txt)
 - [thedrop.gifts (full)](https://thedrop.gifts/llms-full.txt)
 - [thedrop.gifts](https://thedrop.gifts/llms.txt)
+- [thehivecode.ai](https://thehivecode.ai/llms.txt)
 - [theirstack.com (full)](https://theirstack.com/docs/llms-full.txt)
 - [theirstack.com](https://theirstack.com/docs/llms.txt)
 - [thereconnectioninstitute.com.au (full)](https://thereconnectioninstitute.com.au/llms-full.txt)
