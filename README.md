@@ -1022,6 +1022,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.sky-follower-bridge.dev](https://www.sky-follower-bridge.dev/llms.txt)
 - [www.speakeasy.com](https://www.speakeasy.com/llms.txt)
 - [www.stackedindustrials.com](https://www.stackedindustrials.com/llms.txt)
+- [www.stackerscan.com](https://www.stackerscan.com/llms.txt)
 - [www.stedi.com (full)](https://www.stedi.com/docs/llms-full.txt)
 - [www.stedi.com](https://www.stedi.com/docs/llms.txt)
 - [www.stencildrop.com (full)](https://www.stencildrop.com/llms-full.txt)
