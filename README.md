@@ -1207,6 +1207,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.tatildenince.com](https://www.tatildenince.com/llms.txt)
 - [www.thatdevpro.com](https://www.thatdevpro.com/llms.txt)
 - [www.thecrawltool.com](https://www.thecrawltool.com/llms.txt)
+- [www.therankagent.com (full)](https://www.therankagent.com/llms-full.txt)
+- [www.therankagent.com](https://www.therankagent.com/llms.txt)
 - [www.tinybird.co (full)](https://www.tinybird.co/docs/llms-full.txt)
 - [www.tinybird.co](https://www.tinybird.co/docs/llms.txt)
 - [www.toms-it.at](https://www.toms-it.at/llms.txt)
