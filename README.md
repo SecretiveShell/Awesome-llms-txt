@@ -3,6 +3,8 @@
 This list contains an index of llms.txt files hosted on various websites. Attach them to your llm with [MCP-llms-txt](https://github.com/SecretiveShell/MCP-llms-txt)
 
 - [18holestohome.com](https://18holestohome.com/llms.txt)
+- [212medya.com.tr (full)](https://212medya.com.tr/llms-full.txt)
+- [212medya.com.tr](https://212medya.com.tr/llms.txt)
 - [313automations.com](https://313automations.com/llms.txt)
 - [3droomdesign.ai](https://3droomdesign.ai/llms.txt)
 - [8bitconcepts.com](https://8bitconcepts.com/llms.txt)
