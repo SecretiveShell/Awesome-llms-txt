@@ -766,6 +766,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [monapay.vn](https://monapay.vn/llms.txt)
 - [monsterui.answer.ai](https://monsterui.answer.ai/llms.txt)
 - [movehealth.me](https://movehealth.me/llms.txt)
+- [moxiedocs.com (full)](https://moxiedocs.com/llms-full.txt)
+- [moxiedocs.com](https://moxiedocs.com/llms.txt)
 - [mriprices.fyi (full)](https://mriprices.fyi/llms-full.txt)
 - [mriprices.fyi](https://mriprices.fyi/llms.txt)
 - [muddworldorg.com (full)](https://muddworldorg.com/llms-full.txt)
