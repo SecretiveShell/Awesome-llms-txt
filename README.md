@@ -601,6 +601,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [llmstextgenerator.com (full)](https://llmstextgenerator.com/llms-full.txt)
 - [llmstextgenerator.com](https://llmstextgenerator.com/llms.txt)
 - [llmstxt.org](https://llmstxt.org/llms.txt)
+- [llmstxtgenerator.dev](https://llmstxtgenerator.dev/llms.txt)
 - [llmstxtmanager.com](https://llmstxtmanager.com/llms.txt)
 - [llmtxt.info](https://llmtxt.info/llms.txt)
 - [lmstudio.ai (full)](https://lmstudio.ai/llms-full.txt)
