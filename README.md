@@ -60,6 +60,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [app.sfdj.net](https://app.sfdj.net/llms.txt)
 - [appaigateway.com](https://appaigateway.com/llms.txt)
 - [applore.app](https://applore.app/llms.txt)
+- [appstoreprice.org (full)](https://appstoreprice.org/llms-full.txt)
+- [appstoreprice.org](https://appstoreprice.org/llms.txt)
 - [appzung.com](https://appzung.com/llms.txt)
 - [arcadelab.ai](https://arcadelab.ai/llms.txt)
 - [arcounselingandwellness.com](https://arcounselingandwellness.com/llms.txt)
