@@ -717,6 +717,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [papergraderpro.com](https://papergraderpro.com/llms.txt)
 - [partners.clickwise.net](https://partners.clickwise.net/llms.txt)
 - [pepvault.app](https://pepvault.app/llms.txt)
+- [pilotprotocol.network](https://pilotprotocol.network/llms.txt)
 - [pixelvault.dev](https://pixelvault.dev/llms.txt)
 - [pixvibe.ai](https://pixvibe.ai/llms.txt)
 - [plasticol.es](https://plasticol.es/llms.txt)
