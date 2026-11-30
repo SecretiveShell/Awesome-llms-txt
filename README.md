@@ -821,6 +821,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [resend.com](https://resend.com/docs/llms.txt)
 - [robodebut.com](https://robodebut.com/llms.txt)
 - [robohub.app](https://robohub.app/llms.txt)
+- [robottraining.jobs](https://robottraining.jobs/llms.txt)
 - [rollingstyle.org](https://rollingstyle.org/llms.txt)
 - [rookiefeed.com (full)](https://rookiefeed.com/llms-full.txt)
 - [rookiefeed.com](https://rookiefeed.com/llms.txt)
