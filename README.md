@@ -604,6 +604,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [k7m4x2.tundfb.workers.dev](https://k7m4x2.tundfb.workers.dev/llms.txt)
 - [kdpbook.io (full)](https://kdpbook.io/llms-full.txt)
 - [kdpbook.io](https://kdpbook.io/llms.txt)
+- [khotem.com](https://khotem.com/llms.txt)
 - [kitazawa.dev](https://kitazawa.dev/llms.txt)
 - [kite.new (full)](https://kite.new/llms-full.txt)
 - [kite.new](https://kite.new/llms.txt)
