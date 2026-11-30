@@ -118,6 +118,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [datadrivenmarketer.me](https://datadrivenmarketer.me/llms.txt)
 - [dataorigin.es (full)](https://dataorigin.es/llms-full.txt)
 - [dataorigin.es](https://dataorigin.es/llms.txt)
+- [defend.network](https://defend.network/llms.txt)
 - [dejanmarkovic.com (full)](https://dejanmarkovic.com/llms-full.txt)
 - [dejanmarkovic.com](https://dejanmarkovic.com/llms.txt)
 - [dekomaer.com](https://dekomaer.com/llms.txt)
