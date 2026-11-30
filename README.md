@@ -849,6 +849,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [send21.io (full)](https://send21.io/llms-full.txt)
 - [send21.io](https://send21.io/llms.txt)
 - [seolevante.com](https://seolevante.com/llms.txt)
+- [seonix.ai (full)](https://seonix.ai/llms-full.txt)
+- [seonix.ai](https://seonix.ai/llms.txt)
 - [shager.ai (full)](https://shager.ai/llms-full.txt)
 - [shager.ai](https://shager.ai/llms.txt)
 - [shooteratlas.com](https://shooteratlas.com/llms.txt)
