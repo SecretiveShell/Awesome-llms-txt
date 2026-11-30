@@ -672,6 +672,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [gr-docs.aporia.com](https://gr-docs.aporia.com/llms.txt)
 - [groundsocial.dev (full)](https://groundsocial.dev/llms-full.txt)
 - [groundsocial.dev](https://groundsocial.dev/llms.txt)
+- [growthradar.app (full)](https://growthradar.app/llms-full.txt)
+- [growthradar.app](https://growthradar.app/llms.txt)
 - [gruzdevv.ru (full)](https://gruzdevv.ru/llms-full.txt)
 - [gruzdevv.ru](https://gruzdevv.ru/llms.txt)
 - [hailtrades.com (full)](https://hailtrades.com/llms-full.txt)
