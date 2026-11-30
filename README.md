@@ -583,6 +583,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [flatfile.com (full)](https://flatfile.com/docs/llms-full.txt)
 - [flatfile.com](https://flatfile.com/docs/llms.txt)
 - [flo-voice1.com](https://flo-voice1.com/llms.txt)
+- [flowmingo.ai](https://flowmingo.ai/llms.txt)
 - [flowos.digital (full)](https://flowos.digital/llms-full.txt)
 - [flowos.digital](https://flowos.digital/llms.txt)
 - [folio.uaeproperty.vip](https://folio.uaeproperty.vip/llms.txt)
