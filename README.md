@@ -33,6 +33,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [aperiodic.io (full)](https://aperiodic.io/llms-full.txt)
 - [aperiodic.io](https://aperiodic.io/llms.txt)
 - [api-docs.devhub.com](https://api-docs.devhub.com/llms.txt)
+- [api.stackscan.com (full)](https://api.stackscan.com/llms-full.txt)
+- [api.stackscan.com](https://api.stackscan.com/llms.txt)
 - [api.tasteray.com](https://api.tasteray.com/llms.txt)
 - [apify.com](https://apify.com/llms.txt)
 - [app.sfdj.net](https://app.sfdj.net/llms.txt)
