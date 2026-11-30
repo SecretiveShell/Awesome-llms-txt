@@ -674,6 +674,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [imagineit.dev (full)](https://imagineit.dev/llms-full.txt)
 - [imagineit.dev](https://imagineit.dev/llms.txt)
 - [immigrationhelp.fyi](https://immigrationhelp.fyi/llms.txt)
+- [inboxesim.com (full)](https://inboxesim.com/llms-full.txt)
+- [inboxesim.com](https://inboxesim.com/llms.txt)
 - [indexagentica.com (full)](https://indexagentica.com/llms-full.txt)
 - [indexagentica.com](https://indexagentica.com/llms.txt)
 - [indieindex.xyz (full)](https://indieindex.xyz/llms-full.txt)
