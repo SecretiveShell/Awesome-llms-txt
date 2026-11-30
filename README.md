@@ -904,6 +904,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [shager.ai (full)](https://shager.ai/llms-full.txt)
 - [shager.ai](https://shager.ai/llms.txt)
 - [shooteratlas.com](https://shooteratlas.com/llms.txt)
+- [shortlistedyet.com](https://shortlistedyet.com/llms.txt)
 - [showmecleannwa.com](https://showmecleannwa.com/llms.txt)
 - [signaturegen.app (full)](https://signaturegen.app/llms-full.txt)
 - [signaturegen.app](https://signaturegen.app/llms.txt)
