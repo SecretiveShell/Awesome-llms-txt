@@ -909,6 +909,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [theirstack.com](https://theirstack.com/docs/llms.txt)
 - [thereconnectioninstitute.com.au (full)](https://thereconnectioninstitute.com.au/llms-full.txt)
 - [thereconnectioninstitute.com.au](https://thereconnectioninstitute.com.au/llms.txt)
+- [ticketsimplified.com (full)](https://ticketsimplified.com/llms-full.txt)
+- [ticketsimplified.com](https://ticketsimplified.com/llms.txt)
 - [tipline.brainy.ae](https://tipline.brainy.ae/llms.txt)
 - [tiptap.dev](https://tiptap.dev/llms.txt)
 - [toolpantry.app (full)](https://toolpantry.app/llms-full.txt)
