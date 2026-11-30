@@ -661,6 +661,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [getvaletparking.com](https://getvaletparking.com/llms.txt)
 - [getyoutubetranscript.com (full)](https://getyoutubetranscript.com/llms-full.txt)
 - [getyoutubetranscript.com](https://getyoutubetranscript.com/llms.txt)
+- [getziztu.com (full)](https://getziztu.com/llms-full.txt)
+- [getziztu.com](https://getziztu.com/llms.txt)
 - [github.com](https://github.com/SecretiveShell/MCP-llms-txt)
 - [glaforge.dev (full)](https://glaforge.dev/llms-full.txt)
 - [global-chat.io (full)](https://global-chat.io/llms-full.txt)
