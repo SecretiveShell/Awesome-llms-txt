@@ -31,6 +31,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [api.tasteray.com](https://api.tasteray.com/llms.txt)
 - [apify.com](https://apify.com/llms.txt)
 - [app.sfdj.net](https://app.sfdj.net/llms.txt)
+- [applore.app](https://applore.app/llms.txt)
 - [appzung.com](https://appzung.com/llms.txt)
 - [arcadelab.ai](https://arcadelab.ai/llms.txt)
 - [ast-grep.github.io (full)](https://ast-grep.github.io/llms-full.txt)
