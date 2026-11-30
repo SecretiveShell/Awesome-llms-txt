@@ -815,6 +815,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [tamagui.dev](https://tamagui.dev/llms.txt)
 - [taskpush.ai (full)](https://taskpush.ai/llms-full.txt)
 - [taskpush.ai](https://taskpush.ai/llms.txt)
+- [techpotions.com](https://techpotions.com/llms.txt)
 - [telescope.co](https://telescope.co/llms.txt)
 - [terminallylazy.github.io](https://terminallylazy.github.io/Tree-Ring-Memory/llms.txt)
 - [textmock.com (full)](https://textmock.com/llms-full.txt)
