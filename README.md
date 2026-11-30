@@ -469,6 +469,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [elevenlabs.io (full)](https://elevenlabs.io/docs/llms-full.txt)
 - [elevenlabs.io](https://elevenlabs.io/docs/llms.txt)
 - [emailgic.com](https://emailgic.com/llms.txt)
+- [emoteloop.com (full)](https://emoteloop.com/llms-full.txt)
+- [emoteloop.com](https://emoteloop.com/llms.txt)
 - [erdaltoprak.com](https://erdaltoprak.com/llms.txt)
 - [errandcode.com](https://errandcode.com/llms.txt)
 - [evacalendar.app (full)](https://evacalendar.app/llms-full.txt)
