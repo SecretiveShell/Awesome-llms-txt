@@ -38,6 +38,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [applore.app](https://applore.app/llms.txt)
 - [appzung.com](https://appzung.com/llms.txt)
 - [arcadelab.ai](https://arcadelab.ai/llms.txt)
+- [arcounselingandwellness.com](https://arcounselingandwellness.com/llms.txt)
 - [ast-grep.github.io (full)](https://ast-grep.github.io/llms-full.txt)
 - [ast-grep.github.io](https://ast-grep.github.io/llms.txt)
 - [atris.ai (full)](https://atris.ai/llms-full.txt)
