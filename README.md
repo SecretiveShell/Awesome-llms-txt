@@ -67,6 +67,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [buildstack.tier11.com](https://buildstack.tier11.com/llms.txt)
 - [builtwith.com](https://builtwith.com/llms.txt)
 - [bun.sh](https://bun.sh/llms.txt)
+- [burntop.dev](https://burntop.dev/llms.txt)
 - [carlo.ai](https://carlo.ai/llms.txt)
 - [casama.ai (full)](https://casama.ai/llms-full.txt)
 - [casama.ai](https://casama.ai/llms.txt)
