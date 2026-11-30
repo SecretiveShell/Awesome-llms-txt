@@ -645,6 +645,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [mentioned.at](https://mentioned.at/llms.txt)
 - [mercedeselizalde.es](https://mercedeselizalde.es/llms.txt)
 - [mikelev.in](https://mikelev.in/llms.txt)
+- [mimirwiki.com (full)](https://mimirwiki.com/llms-full.txt)
+- [mimirwiki.com](https://mimirwiki.com/llms.txt)
 - [mintlify.com (full)](https://mintlify.com/docs/llms-full.txt)
 - [mintlify.com](https://mintlify.com/docs/llms.txt)
 - [mkennedy.codes](https://mkennedy.codes/llms.txt)
