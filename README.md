@@ -420,6 +420,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [docs.squared.ai (full)](https://docs.squared.ai/llms-full.txt)
 - [docs.squared.ai](https://docs.squared.ai/llms.txt)
 - [docs.stripe.com](https://docs.stripe.com/llms.txt)
+- [docs.sunoapi.com](https://docs.sunoapi.com/llms.txt)
 - [docs.synthetix.io](https://docs.synthetix.io/llms.txt)
 - [docs.tavus.io (full)](https://docs.tavus.io/llms-full.txt)
 - [docs.tavus.io](https://docs.tavus.io/llms.txt)
