@@ -977,6 +977,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.complete-presentation.co.uk](https://www.complete-presentation.co.uk/llms.txt)
 - [www.convex.dev](https://www.convex.dev/llms.txt)
 - [www.cosmicjs.com](https://www.cosmicjs.com/docs/llms.txt)
+- [www.courtrules.app](https://www.courtrules.app/llms.txt)
 - [www.creativehandbook.com](https://www.creativehandbook.com/llms.txt)
 - [www.dailygoal.fit (full)](https://www.dailygoal.fit/llms-full.txt)
 - [www.dailygoal.fit](https://www.dailygoal.fit/llms.txt)
