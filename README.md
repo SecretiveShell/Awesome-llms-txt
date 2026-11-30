@@ -822,6 +822,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [mercedeselizalde.es](https://mercedeselizalde.es/llms.txt)
 - [mesh-mend.pages.dev](https://mesh-mend.pages.dev/llms.txt)
 - [mikelev.in](https://mikelev.in/llms.txt)
+- [mimirwiki.com (full)](https://mimirwiki.com/llms-full.txt)
+- [mimirwiki.com](https://mimirwiki.com/llms.txt)
 - [mintlify.com (full)](https://mintlify.com/docs/llms-full.txt)
 - [mintlify.com](https://mintlify.com/docs/llms.txt)
 - [missouriinsuranceagencies.com](https://missouriinsuranceagencies.com/llms.txt)
