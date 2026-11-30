@@ -527,6 +527,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [examace.ca](https://examace.ca/llms.txt)
 - [eyalsec.com (full)](https://eyalsec.com/llms-full.txt)
 - [eyalsec.com](https://eyalsec.com/llms.txt)
+- [falcoscan.com](https://falcoscan.com/llms.txt)
 - [faq.karrier.one](https://faq.karrier.one/llms.txt)
 - [farrelldan.github.io](https://farrelldan.github.io/ai-bot-directory/llms.txt)
 - [fastcrw.com](https://fastcrw.com/llms.txt)
