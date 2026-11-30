@@ -624,6 +624,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [fooboard.dev](https://fooboard.dev/llms.txt)
 - [foreclosurelistings.fyi](https://foreclosurelistings.fyi/llms.txt)
 - [fork.zone](https://fork.zone/llms.txt)
+- [freellmapihub.com (full)](https://freellmapihub.com/llms-full.txt)
+- [freellmapihub.com](https://freellmapihub.com/llms.txt)
 - [french4pr.com](https://french4pr.com/llms.txt)
 - [frontmatter.codes](https://frontmatter.codes/llms.txt)
 - [fundamentalgroup.com](https://fundamentalgroup.com/llms.txt)
