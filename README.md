@@ -796,6 +796,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [sponge.computer](https://sponge.computer/llms.txt)
 - [sprytools.com](https://sprytools.com/llms.txt)
 - [squirrelscan.com](https://squirrelscan.com/llms.txt)
+- [srsnetworks.com (full)](https://srsnetworks.com/llms-full.txt)
+- [srsnetworks.com](https://srsnetworks.com/llms.txt)
 - [starwind.dev (full)](https://starwind.dev/llms-full.txt)
 - [starwind.dev](https://starwind.dev/llms.txt)
 - [status.live](https://status.live/llms.txt)
