@@ -37,6 +37,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [angelclock.com](https://angelclock.com/llms.txt)
 - [aperiodic.io (full)](https://aperiodic.io/llms-full.txt)
 - [aperiodic.io](https://aperiodic.io/llms.txt)
+- [apexai.academy](https://apexai.academy/llms.txt)
 - [api-docs.devhub.com](https://api-docs.devhub.com/llms.txt)
 - [api.stackscan.com (full)](https://api.stackscan.com/llms-full.txt)
 - [api.stackscan.com](https://api.stackscan.com/llms.txt)
