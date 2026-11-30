@@ -660,6 +660,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [muddworldorg.com](https://muddworldorg.com/llms.txt)
 - [multi-upload-tool.com (full)](https://multi-upload-tool.com/llms-full.txt)
 - [multi-upload-tool.com](https://multi-upload-tool.com/llms.txt)
+- [musedin.com](https://musedin.com/llms.txt)
 - [muspimerol.site (full)](https://muspimerol.site/llms-full.txt)
 - [muspimerol.site](https://muspimerol.site/llms.txt)
 - [mutualintro.com](https://mutualintro.com/llms.txt)
