@@ -806,6 +806,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [muspimerol.site](https://muspimerol.site/llms.txt)
 - [mutualintro.com](https://mutualintro.com/llms.txt)
 - [mydentify.com](https://mydentify.com/tools/ai-crawler-access-checker/llms.txt)
+- [mylore.ai](https://mylore.ai/llms.txt)
 - [myphotoslidepuzzle.com](https://myphotoslidepuzzle.com/llms.txt)
 - [mystery-o-matic.com](https://mystery-o-matic.com/llms.txt)
 - [mysticsmm.com (full)](https://mysticsmm.com/llms-full.txt)
