@@ -75,6 +75,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [applore.app](https://applore.app/llms.txt)
 - [appstoreprice.org (full)](https://appstoreprice.org/llms-full.txt)
 - [appstoreprice.org](https://appstoreprice.org/llms.txt)
+- [apptierlist.com (full)](https://apptierlist.com/llms-full.txt)
+- [apptierlist.com](https://apptierlist.com/llms.txt)
 - [appzung.com](https://appzung.com/llms.txt)
 - [arcadelab.ai](https://arcadelab.ai/llms.txt)
 - [arcounselingandwellness.com](https://arcounselingandwellness.com/llms.txt)
