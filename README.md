@@ -645,6 +645,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [martllm.com](https://martllm.com/llms.txt)
 - [mastra.ai](https://mastra.ai/llms.txt)
 - [maxaeo.ai](https://maxaeo.ai/llms.txt)
+- [mbtiusa.com (full)](https://mbtiusa.com/llms-full.txt)
+- [mbtiusa.com](https://mbtiusa.com/llms.txt)
 - [mcpguard-x402-api.vercel.app](https://mcpguard-x402-api.vercel.app/llms.txt)
 - [medscanada.com (full)](https://medscanada.com/llms-full.txt)
 - [medscanada.com](https://medscanada.com/llms.txt)
