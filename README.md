@@ -606,6 +606,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [feedthejoe.com](https://feedthejoe.com/llms.txt)
 - [feiqo.com (full)](https://feiqo.com/llms-full.txt)
 - [feiqo.com](https://feiqo.com/llms.txt)
+- [feraterra.app](https://feraterra.app/llms.txt)
 - [fertilityclinics.fyi](https://fertilityclinics.fyi/llms.txt)
 - [findmine.com](https://findmine.com/llms.txt)
 - [finhot.wangdada8208.xyz](https://finhot.wangdada8208.xyz/en/llms.txt)
