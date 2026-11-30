@@ -836,6 +836,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [sitespeak.ai](https://sitespeak.ai/llms.txt)
 - [skaldanalytics.com (full)](https://skaldanalytics.com/llms-full.txt)
 - [skaldanalytics.com](https://skaldanalytics.com/llms.txt)
+- [skyaccess.com (full)](https://skyaccess.com/llms-full.txt)
+- [skyaccess.com](https://skyaccess.com/llms.txt)
 - [smartcar.com (full)](https://smartcar.com/docs/llms-full.txt)
 - [smartcar.com](https://smartcar.com/docs/llms.txt)
 - [smry.ai (full)](https://smry.ai/llms-full.txt)
