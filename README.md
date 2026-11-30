@@ -953,6 +953,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [tweetapi.com (full)](https://tweetapi.com/llms-full.txt)
 - [tweetapi.com](https://tweetapi.com/llms.txt)
 - [twittershots.com (full)](https://twittershots.com/llms-full.txt)
+- [uniprep2go.study](https://uniprep2go.study/llms.txt)
 - [universalcommerceprotocol.blog](https://universalcommerceprotocol.blog/llms-en.txt)
 - [universalcommerceprotocol.blog](https://universalcommerceprotocol.blog/llms.txt)
 - [unlocksaas.com (full)](https://unlocksaas.com/llms-full.txt)
