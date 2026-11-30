@@ -59,6 +59,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [bisresearch.com](https://bisresearch.com/llms.txt)
 - [bits-ui.com](https://bits-ui.com/llms.txt)
 - [bjjgraph.org](https://bjjgraph.org/llms.txt)
+- [blocklottos.com](https://blocklottos.com/llms.txt)
 - [blog.calendarscripts.info](https://blog.calendarscripts.info/llms.txt)
 - [blog.coreon.build](https://blog.coreon.build/llms.txt)
 - [blog.pacificcert.com](https://blog.pacificcert.com/llms.txt)
