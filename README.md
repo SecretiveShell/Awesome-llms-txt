@@ -6,6 +6,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [8bitconcepts.com](https://8bitconcepts.com/llms.txt)
 - [abonnement-iptv-france.fr](https://abonnement-iptv-france.fr/llms.txt)
 - [absoluteinternship.com](https://absoluteinternship.com/llms.txt)
+- [abuzzhive.com](https://www.abuzzhive.com/llms.txt)
 - [adsbravo.com](https://adsbravo.com/llms.txt)
 - [agent.contextlm.top](https://agent.contextlm.top/llms.txt)
 - [agentgrade.com (full)](https://agentgrade.com/llms-full.txt)
