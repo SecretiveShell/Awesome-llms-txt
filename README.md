@@ -619,6 +619,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [flowos.digital (full)](https://flowos.digital/llms-full.txt)
 - [flowos.digital](https://flowos.digital/llms.txt)
 - [folio.uaeproperty.vip](https://folio.uaeproperty.vip/llms.txt)
+- [fontvibe.ai](https://fontvibe.ai/llms.txt)
 - [fooboard.dev](https://fooboard.dev/llms.txt)
 - [foreclosurelistings.fyi](https://foreclosurelistings.fyi/llms.txt)
 - [fork.zone](https://fork.zone/llms.txt)
