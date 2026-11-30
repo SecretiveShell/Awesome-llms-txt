@@ -775,6 +775,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [public-board.com](https://public-board.com/llms.txt)
 - [python.langchain.com](https://python.langchain.com/llms.txt)
 - [quoteandsign.com](https://quoteandsign.com/llms.txt)
+- [rafaelpfister.ch (full)](https://rafaelpfister.ch/llms-full.txt)
+- [rafaelpfister.ch](https://rafaelpfister.ch/llms.txt)
 - [rainbowkit.com (full)](https://rainbowkit.com/llms-full.txt)
 - [rainbowkit.com](https://rainbowkit.com/llms.txt)
 - [raincamp.ai](https://raincamp.ai/llms.txt)
