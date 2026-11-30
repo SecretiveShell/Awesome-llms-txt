@@ -725,6 +725,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [remult.dev](https://remult.dev/llms.txt)
 - [renobrief.com](https://renobrief.com/llms.txt)
 - [renownly.org](https://renownly.org/llms.txt)
+- [replicachina.com (full)](https://replicachina.com/llms-full.txt)
+- [replicachina.com](https://replicachina.com/llms.txt)
 - [resend.com (full)](https://resend.com/docs/llms-full.txt)
 - [resend.com](https://resend.com/docs/llms.txt)
 - [robodebut.com](https://robodebut.com/llms.txt)
