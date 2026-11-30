@@ -1038,6 +1038,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.seokaos.com](https://www.seokaos.com/llms.txt)
 - [www.sherlockdomains.com (full)](https://www.sherlockdomains.com/llms-full.txt)
 - [www.sherlockdomains.com](https://www.sherlockdomains.com/llms.txt)
+- [www.shortshort.io (full)](https://www.shortshort.io/llms-full.txt)
+- [www.shortshort.io](https://www.shortshort.io/llms.txt)
 - [www.sketchto.com](https://www.sketchto.com/llms.txt)
 - [www.sky-follower-bridge.dev](https://www.sky-follower-bridge.dev/llms.txt)
 - [www.speakeasy.com](https://www.speakeasy.com/llms.txt)
