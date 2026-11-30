@@ -538,6 +538,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [geo.aimmme.com](https://geo.aimmme.com/llms.txt)
 - [geobuddy.co (full)](https://geobuddy.co/llms-full.txt)
 - [geobuddy.co](https://geobuddy.co/llms.txt)
+- [geokit.site (full)](https://geokit.site/llms-full.txt)
+- [geokit.site](https://geokit.site/llms.txt)
 - [geoready.dev (full)](https://geoready.dev/llms-full.txt)
 - [geoready.dev](https://geoready.dev/llms.txt)
 - [getlago.com (full)](https://getlago.com/docs/llms-full.txt)
