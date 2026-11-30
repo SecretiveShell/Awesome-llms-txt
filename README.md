@@ -41,6 +41,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [aidevboard.com](https://aidevboard.com/llms.txt)
 - [aifruit.app](https://aifruit.app/llms.txt)
 - [aigc001.com](https://aigc001.com/llms.txt)
+- [aimyday.co](https://aimyday.co/llms.txt)
 - [aisciencetracker.org (full)](https://aisciencetracker.org/llms-full.txt)
 - [aisciencetracker.org](https://aisciencetracker.org/llms.txt)
 - [akademicevre.com](https://akademicevre.com/llms.txt)
