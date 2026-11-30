@@ -903,6 +903,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [toolpantry.app (full)](https://toolpantry.app/llms-full.txt)
 - [toolpantry.app](https://toolpantry.app/llms.txt)
 - [tools.dormouse.top](https://tools.dormouse.top/llms.txt)
+- [tori-tic.github.io](https://tori-tic.github.io/llms.txt)
 - [toriut.com](https://toriut.com/llms.txt)
 - [torquecommunications.in](https://torquecommunications.in/llms.txt)
 - [trackvia.com](https://trackvia.com/llms.txt)
