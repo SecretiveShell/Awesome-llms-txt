@@ -1198,6 +1198,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.insightchoices.com](https://www.insightchoices.com/llms.txt)
 - [www.keepcardalive.com](https://www.keepcardalive.com/llms.txt)
 - [www.launchfa.st](https://www.launchfa.st/llms.txt)
+- [www.leadsets.ai (full)](https://www.leadsets.ai/llms-full.txt)
+- [www.leadsets.ai](https://www.leadsets.ai/llms.txt)
 - [www.liblab.com](https://www.liblab.com/llms.txt)
 - [www.listennotes.com](https://www.listennotes.com/llms.txt)
 - [www.manifest.ly](https://www.manifest.ly/llms.txt)
