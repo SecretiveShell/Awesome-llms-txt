@@ -590,6 +590,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [imagineit.dev](https://imagineit.dev/llms.txt)
 - [indexagentica.com (full)](https://indexagentica.com/llms-full.txt)
 - [indexagentica.com](https://indexagentica.com/llms.txt)
+- [indieindex.xyz (full)](https://indieindex.xyz/llms-full.txt)
+- [indieindex.xyz](https://indieindex.xyz/llms.txt)
 - [infisical.com (full)](https://infisical.com/docs/llms-full.txt)
 - [infisical.com](https://infisical.com/docs/llms.txt)
 - [inter-car.fr](https://inter-car.fr/llms.txt)
