@@ -12,6 +12,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [adhdevaluations.fyi (full)](https://adhdevaluations.fyi/llms-full.txt)
 - [adhdevaluations.fyi](https://adhdevaluations.fyi/llms.txt)
 - [adsbravo.com](https://adsbravo.com/llms.txt)
+- [aeofootnotes.com (full)](https://aeofootnotes.com/llms-full.txt)
+- [aeofootnotes.com](https://aeofootnotes.com/llms.txt)
 - [agent.contextlm.top](https://agent.contextlm.top/llms.txt)
 - [agentgrade.com (full)](https://agentgrade.com/llms-full.txt)
 - [agentgrade.com](https://agentgrade.com/llms.txt)
