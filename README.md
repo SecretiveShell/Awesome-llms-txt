@@ -930,6 +930,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [yaptake.com (full)](https://yaptake.com/llms-full.txt)
 - [yaptake.com](https://yaptake.com/llms.txt)
 - [zbrain.ai](https://zbrain.ai/llms.txt)
+- [zl1.top](https://zl1.top/llms.txt)
 
 ## Directories
 
