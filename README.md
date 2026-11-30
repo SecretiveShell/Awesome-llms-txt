@@ -28,6 +28,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [akademicevre.com](https://akademicevre.com/llms.txt)
 - [alexop.dev](https://alexop.dev/llms.txt)
 - [alphix.com](https://alphix.com/llms.txt)
+- [aperiodic.io (full)](https://aperiodic.io/llms-full.txt)
+- [aperiodic.io](https://aperiodic.io/llms.txt)
 - [altorank.co](https://altorank.co/llms.txt)
 - [api-docs.devhub.com](https://api-docs.devhub.com/llms.txt)
 - [api.tasteray.com](https://api.tasteray.com/llms.txt)
