@@ -772,6 +772,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [manifest.ly (full)](https://manifest.ly/llms-full.txt)
 - [manifest.ly](https://manifest.ly/llms.txt)
 - [maplebridge.io](https://maplebridge.io/llms.txt)
+- [markodenic.com (full)](https://markodenic.com/llms-full.txt)
+- [markodenic.com](https://markodenic.com/llms.txt)
 - [marriagelicense.fyi (full)](https://marriagelicense.fyi/llms-full.txt)
 - [marriagelicense.fyi](https://marriagelicense.fyi/llms.txt)
 - [martijnvanderdoes.com](https://martijnvanderdoes.com/llms.txt)
