@@ -781,6 +781,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.redfreaks.gr](https://www.redfreaks.gr/llms.txt)
 - [www.remotion.dev](https://www.remotion.dev/llms.txt)
 - [www.ripplesfromthewell.org](https://www.ripplesfromthewell.org/llms.txt)
+- [www.saasradar.fr (full)](https://www.saasradar.fr/llms-full.txt)
+- [www.saasradar.fr](https://www.saasradar.fr/llms.txt)
 - [www.sarhaangulati.com](https://www.sarhaangulati.com/llms.txt)
 - [www.sedigital.es](https://www.sedigital.es/llms.txt)
 - [www.seokaos.com](https://www.seokaos.com/llms.txt)
