@@ -531,6 +531,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [fyso.biz (full)](https://fyso.biz/llms-full.txt)
 - [fyso.biz](https://fyso.biz/llms.txt)
 - [galaxy.ai](https://galaxy.ai/llms.txt)
+- [gandr.ai](https://gandr.ai/llms.txt)
 - [geo.aimmme.com](https://geo.aimmme.com/llms.txt)
 - [geobuddy.co (full)](https://geobuddy.co/llms-full.txt)
 - [geobuddy.co](https://geobuddy.co/llms.txt)
