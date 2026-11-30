@@ -768,6 +768,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [otpwatch.flo-voice1.com](https://otpwatch.flo-voice1.com/llms.txt)
 - [pacificsoftwareventures.com (full)](https://pacificsoftwareventures.com/llms-full.txt)
 - [pacificsoftwareventures.com](https://pacificsoftwareventures.com/llms.txt)
+- [pagelens.io](https://pagelens.io/llms.txt)
 - [pandaci.com](https://pandaci.com/llms.txt)
 - [papergraderpro.com](https://papergraderpro.com/llms.txt)
 - [partners.clickwise.net](https://partners.clickwise.net/llms.txt)
