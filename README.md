@@ -8,6 +8,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [adsbravo.com](https://adsbravo.com/llms.txt)
 - [agentgrade.com (full)](https://agentgrade.com/llms-full.txt)
 - [agentgrade.com](https://agentgrade.com/llms.txt)
+- [agenticfeeder.com (full)](https://agenticfeeder.com/llms-full.txt)
+- [agenticfeeder.com](https://agenticfeeder.com/llms.txt)
 - [agentpay.agentpay-apis.workers.dev](https://agentpay.agentpay-apis.workers.dev/llms.txt)
 - [agentready-websec-x402-api.vercel.app](https://agentready-websec-x402-api.vercel.app/llms.txt)
 - [ai-first-scraper.onrender.com](https://ai-first-scraper.onrender.com/llms.txt)
