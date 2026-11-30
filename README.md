@@ -432,6 +432,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [docs.zoko.io](https://docs.zoko.io/llms.txt)
 - [docspring.com](https://docspring.com/llms.txt)
 - [documentation.blitzllama.com](https://documentation.blitzllama.com/llms.txt)
+- [dotverdict.com](https://dotverdict.com/llms.txt)
 - [dotenvx.com](https://dotenvx.com/llms.txt)
 - [drinkedin.net (full)](https://drinkedin.net/llms-full.txt)
 - [drinkedin.net](https://drinkedin.net/llms.txt)
