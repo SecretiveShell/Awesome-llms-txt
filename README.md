@@ -111,6 +111,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [corkandcurve.com (full)](https://corkandcurve.com/llms-full.txt)
 - [corkandcurve.com](https://corkandcurve.com/llms.txt)
 - [covernice.com](https://covernice.com/llms.txt)
+- [coworkingview.com (full)](https://coworkingview.com/llms-full.txt)
+- [coworkingview.com](https://coworkingview.com/llms.txt)
 - [crawlgraph.com (full)](https://crawlgraph.com/llms-full.txt)
 - [crawlgraph.com](https://crawlgraph.com/llms.txt)
 - [crawlwise.dev (full)](https://crawlwise.dev/llms-full.txt)
