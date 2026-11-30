@@ -1054,6 +1054,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [vibekit.bot](https://vibekit.bot/llms.txt)
 - [vidbyte.pro (full)](https://vidbyte.pro/llms-full.txt)
 - [vidbyte.pro](https://vidbyte.pro/llms.txt)
+- [vidfare.com](https://vidfare.com/llms.txt)
 - [vidovi.ch](https://vidovi.ch/llms.txt)
 - [viem.sh (full)](https://viem.sh/llms-full.txt)
 - [viem.sh](https://viem.sh/llms.txt)
