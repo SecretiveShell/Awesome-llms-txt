@@ -560,6 +560,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [flo-voice1.com](https://flo-voice1.com/llms.txt)
 - [flowos.digital (full)](https://flowos.digital/llms-full.txt)
 - [flowos.digital](https://flowos.digital/llms.txt)
+- [folio.uaeproperty.vip](https://folio.uaeproperty.vip/llms.txt)
 - [fork.zone](https://fork.zone/llms.txt)
 - [frontmatter.codes](https://frontmatter.codes/llms.txt)
 - [fundamentalgroup.com](https://fundamentalgroup.com/llms.txt)
