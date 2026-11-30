@@ -594,6 +594,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [handbook.exemplar.dev](https://handbook.exemplar.dev/llms.txt)
 - [handledtax.com](https://handledtax.com/llms.txt)
 - [hellomatik.com](https://hellomatik.com/llms.txt)
+- [helmpages.com (full)](https://helmpages.com/llms-full.txt)
+- [helmpages.com](https://helmpages.com/llms.txt)
 - [help.genaya.com (full)](https://help.genaya.com/llms-full.txt)
 - [help.genaya.com](https://help.genaya.com/llms.txt)
 - [herd.garden (full)](https://herd.garden/llms-full.txt)
