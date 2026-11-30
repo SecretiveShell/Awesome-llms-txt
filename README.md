@@ -530,6 +530,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [global-chat.io](https://global-chat.io/llms.txt)
 - [gluten-free.fr](https://gluten-free.fr/llms.txt)
 - [gokcetransfer.com](https://gokcetransfer.com/llms.txt)
+- [goodprofile.me](https://goodprofile.me/llms.txt)
 - [gr-docs.aporia.com](https://gr-docs.aporia.com/llms.txt)
 - [groundsocial.dev (full)](https://groundsocial.dev/llms-full.txt)
 - [groundsocial.dev](https://groundsocial.dev/llms.txt)
