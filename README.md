@@ -615,6 +615,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [lotsofcsvs.com](https://lotsofcsvs.com/llms.txt)
 - [ls.1ms.dog](https://ls.1ms.dog/llms.txt)
 - [lugg.com](https://lugg.com/llms.txt)
+- [magento.watch (full)](https://magento.watch/llms-full.txt)
+- [magento.watch](https://magento.watch/llms.txt)
 - [makojs.dev](https://makojs.dev/llms.txt)
 - [mandarinrecall.com (full)](https://mandarinrecall.com/llms-full.txt)
 - [mandarinrecall.com](https://mandarinrecall.com/llms.txt)
