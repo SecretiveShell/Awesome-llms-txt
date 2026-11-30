@@ -510,6 +510,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [geoready.dev](https://geoready.dev/llms.txt)
 - [getlago.com (full)](https://getlago.com/docs/llms-full.txt)
 - [getlago.com](https://getlago.com/docs/llms.txt)
+- [gettheperch.com (full)](https://gettheperch.com/llms-full.txt)
+- [gettheperch.com](https://gettheperch.com/llms.txt)
 - [getvaletparking.com](https://getvaletparking.com/llms.txt)
 - [getyoutubetranscript.com (full)](https://getyoutubetranscript.com/llms-full.txt)
 - [getyoutubetranscript.com](https://getyoutubetranscript.com/llms.txt)
