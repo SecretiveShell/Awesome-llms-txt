@@ -508,6 +508,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [dub.co](https://dub.co/docs/llms.txt)
 - [earlyfollow.com (full)](https://earlyfollow.com/llms-full.txt)
 - [earlyfollow.com](https://earlyfollow.com/llms.txt)
+- [eatlocal.dk](https://eatlocal.dk/llms.txt)
 - [elevenlabs.io (full)](https://elevenlabs.io/docs/llms-full.txt)
 - [elevenlabs.io](https://elevenlabs.io/docs/llms.txt)
 - [emailgic.com](https://emailgic.com/llms.txt)
