@@ -770,6 +770,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [seolevante.com](https://seolevante.com/llms.txt)
 - [shager.ai (full)](https://shager.ai/llms-full.txt)
 - [shager.ai](https://shager.ai/llms.txt)
+- [showmecleannwa.com](https://showmecleannwa.com/llms.txt)
 - [signaturegen.app (full)](https://signaturegen.app/llms-full.txt)
 - [signaturegen.app](https://signaturegen.app/llms.txt)
 - [sigtech.com](https://sigtech.com/llms.txt)
