@@ -8,6 +8,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [313automations.com](https://313automations.com/llms.txt)
 - [3droomdesign.ai](https://3droomdesign.ai/llms.txt)
 - [72fm.com](https://72fm.com/llms.txt)
+- [7onic.design (full)](https://7onic.design/llms-full.txt)
+- [7onic.design](https://7onic.design/llms.txt)
 - [8bitconcepts.com](https://8bitconcepts.com/llms.txt)
 - [a11ykit.site](https://a11ykit.site/llms.txt)
 - [abonnement-iptv-france.fr](https://abonnement-iptv-france.fr/llms.txt)
