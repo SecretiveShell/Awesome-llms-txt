@@ -895,6 +895,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [openmatlive.com](https://openmatlive.com/llms.txt)
 - [openrouter.ai (full)](https://openrouter.ai/docs/llms-full.txt)
 - [openrouter.ai](https://openrouter.ai/docs/llms.txt)
+- [openshopgraph.com (full)](https://openshopgraph.com/llms-full.txt)
+- [openshopgraph.com](https://openshopgraph.com/llms.txt)
 - [opioidtreatment.fyi (full)](https://opioidtreatment.fyi/llms-full.txt)
 - [opioidtreatment.fyi](https://opioidtreatment.fyi/llms.txt)
 - [oregongreens.co](https://oregongreens.co/llms.txt)
