@@ -582,6 +582,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [dub.co](https://dub.co/docs/llms.txt)
 - [earlyfollow.com (full)](https://earlyfollow.com/llms-full.txt)
 - [earlyfollow.com](https://earlyfollow.com/llms.txt)
+- [earlylore.com (full)](https://earlylore.com/llms-full.txt)
+- [earlylore.com](https://earlylore.com/llms.txt)
 - [eatingdisorder.fyi](https://eatingdisorder.fyi/llms.txt)
 - [eatlocal.dk](https://eatlocal.dk/llms.txt)
 - [elden-ring-name-generator.pages.dev](https://elden-ring-name-generator.pages.dev/llms.txt)
