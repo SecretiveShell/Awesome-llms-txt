@@ -174,6 +174,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [curlshot.com (full)](https://curlshot.com/llms-full.txt)
 - [curlshot.com](https://curlshot.com/llms.txt)
 - [cv.ryoppippi.com (full)](https://cv.ryoppippi.com/llms-full.txt)
+- [cve.day](https://cve.day/llms.txt)
 - [cyberpsychosiscodes.wiki (full)](https://cyberpsychosiscodes.wiki/llms-full.txt)
 - [cyberpsychosiscodes.wiki](https://cyberpsychosiscodes.wiki/llms.txt)
 - [cyberpunk-name-generator.pages.dev](https://cyberpunk-name-generator.pages.dev/llms.txt)
