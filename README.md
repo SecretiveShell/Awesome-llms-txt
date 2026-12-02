@@ -918,6 +918,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [pictograph.io (full)](https://pictograph.io/docs/llms-full.txt)
 - [pictograph.io](https://pictograph.io/llms.txt)
 - [pilotprotocol.network](https://pilotprotocol.network/llms.txt)
+- [pinnfeed.io (full)](https://pinnfeed.io/llms-full.txt)
+- [pinnfeed.io](https://pinnfeed.io/llms.txt)
 - [pixelvault.dev](https://pixelvault.dev/llms.txt)
 - [pixvibe.ai](https://pixvibe.ai/llms.txt)
 - [plasticol.es](https://plasticol.es/llms.txt)
