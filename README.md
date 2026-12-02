@@ -684,6 +684,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [helmpages.com](https://helmpages.com/llms.txt)
 - [help.genaya.com (full)](https://help.genaya.com/llms-full.txt)
 - [help.genaya.com](https://help.genaya.com/llms.txt)
+- [hengfudev.xyz](https://hengfudev.xyz/llms.txt)
 - [herd.garden (full)](https://herd.garden/llms-full.txt)
 - [herd.garden](https://herd.garden/llms.txt)
 - [heritagehardwoodfloors.thatwebhostingguy.com](https://heritagehardwoodfloors.thatwebhostingguy.com/llms.txt)
