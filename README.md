@@ -691,6 +691,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [himalayas.app](https://himalayas.app/llms.txt)
 - [hirelayer.co (full)](https://hirelayer.co/llms-full.txt)
 - [hirelayer.co](https://hirelayer.co/llms.txt)
+- [hireopus.com (full)](https://hireopus.com/llms-full.txt)
+- [hireopus.com](https://hireopus.com/llms.txt)
 - [hola.org](https://hola.org/llms.txt)
 - [hono.dev](https://hono.dev/llms.txt)
 - [huaqiangbeimap.com](https://huaqiangbeimap.com/llms.txt)
