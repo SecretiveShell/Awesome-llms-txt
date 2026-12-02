@@ -887,6 +887,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [onagents.org](https://onagents.org/llms.txt)
 - [onevcat.com](https://onevcat.com/llms.txt)
 - [open.longportapp.com](https://open.longportapp.com/llms.txt)
+- [openagentboard.com](https://openagentboard.com/llms.txt)
 - [openalternative.co](https://openalternative.co/llms.txt)
 - [openchainbench.com (full)](https://openchainbench.com/llms-full.txt)
 - [openchainbench.com](https://openchainbench.com/llms.txt)
