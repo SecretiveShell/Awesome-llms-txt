@@ -1278,6 +1278,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.proevaluationsystem.com](https://www.proevaluationsystem.com/llms.txt)
 - [www.pulsemcp.com](https://www.pulsemcp.com/llms.txt)
 - [www.purav.co](https://www.purav.co/llms.txt)
+- [www.questionpunk.com (full)](https://www.questionpunk.com/llms-full.txt)
+- [www.questionpunk.com](https://www.questionpunk.com/llms.txt)
 - [www.rainbowkit.com (full)](https://www.rainbowkit.com/llms-full.txt)
 - [www.rainbowkit.com](https://www.rainbowkit.com/llms.txt)
 - [www.ranksper.com](https://www.ranksper.com/llms.txt)
