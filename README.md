@@ -790,6 +790,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [lotsofcsvs.com](https://lotsofcsvs.com/llms.txt)
 - [ls.1ms.dog](https://ls.1ms.dog/llms.txt)
 - [lugg.com](https://lugg.com/llms.txt)
+- [madebuyable.com](https://madebuyable.com/llms.txt)
 - [magento.watch (full)](https://magento.watch/llms-full.txt)
 - [magento.watch](https://magento.watch/llms.txt)
 - [makedimedimebaby.com (full)](https://makedimedimebaby.com/llms-full.txt)
