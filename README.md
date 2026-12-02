@@ -734,6 +734,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [jobspipe.dev](https://jobspipe.dev/llms.txt)
 - [jord.in](https://jord.in/llms.txt)
 - [js.langchain.com](https://js.langchain.com/llms.txt)
+- [kivarotools.com](https://kivarotools.com/llms.txt)
 - [k7m4x2.tundfb.workers.dev](https://k7m4x2.tundfb.workers.dev/llms.txt)
 - [karmafor.ai](https://karmafor.ai/llms.txt)
 - [kdpbook.io (full)](https://kdpbook.io/llms-full.txt)
