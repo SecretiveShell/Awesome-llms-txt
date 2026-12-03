@@ -770,6 +770,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [llm.skydeck.ai](https://llm.skydeck.ai/llms.txt)
 - [llms-txt-validator.dev (full)](https://llms-txt-validator.dev/llms-full.txt)
 - [llms-txt-validator.dev](https://llms-txt-validator.dev/llms.txt)
+- [llmsledger.com (full)](https://llmsledger.com/llms-full.txt)
+- [llmsledger.com](https://llmsledger.com/llms.txt)
 - [llmstextgenerator.com (full)](https://llmstextgenerator.com/llms-full.txt)
 - [llmstextgenerator.com](https://llmstextgenerator.com/llms.txt)
 - [llmstxt.org](https://llmstxt.org/llms.txt)
