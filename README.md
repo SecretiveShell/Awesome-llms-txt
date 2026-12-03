@@ -24,6 +24,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [agentgrade.com](https://agentgrade.com/llms.txt)
 - [agenticfeeder.com (full)](https://agenticfeeder.com/llms-full.txt)
 - [agenticfeeder.com](https://agenticfeeder.com/llms.txt)
+- [agenticpress.org (full)](https://agenticpress.org/llms-full.txt)
+- [agenticpress.org](https://agenticpress.org/llms.txt)
 - [agentinclined.com (full)](https://agentinclined.com/llms-full.txt)
 - [agentinclined.com](https://agentinclined.com/llms.txt)
 - [agentpay.agentpay-apis.workers.dev](https://agentpay.agentpay-apis.workers.dev/llms.txt)
