@@ -48,6 +48,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [aigc001.com](https://aigc001.com/llms.txt)
 - [aimyday.co](https://aimyday.co/llms.txt)
 - [aiopscommunity.com](https://aiopscommunity.com/llms.txt)
+- [aireceptionists.cc (full)](https://aireceptionists.cc/llms-full.txt)
+- [aireceptionists.cc](https://aireceptionists.cc/llms.txt)
 - [aisciencetracker.org (full)](https://aisciencetracker.org/llms-full.txt)
 - [aisciencetracker.org](https://aisciencetracker.org/llms.txt)
 - [akademicevre.com](https://akademicevre.com/llms.txt)
