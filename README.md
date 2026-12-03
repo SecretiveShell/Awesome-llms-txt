@@ -1001,6 +1001,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [seolevante.com](https://seolevante.com/llms.txt)
 - [seonix.ai (full)](https://seonix.ai/llms-full.txt)
 - [seonix.ai](https://seonix.ai/llms.txt)
+- [services.sorgera.com](https://services.sorgera.com/llms.txt)
 - [sevensinstest.wiki (full)](https://sevensinstest.wiki/llms-full.txt)
 - [sevensinstest.wiki](https://sevensinstest.wiki/llms.txt)
 - [shager.ai (full)](https://shager.ai/llms-full.txt)
