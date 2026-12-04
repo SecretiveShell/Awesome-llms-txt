@@ -617,6 +617,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [feraterra.app](https://feraterra.app/llms.txt)
 - [fertilityclinics.fyi](https://fertilityclinics.fyi/llms.txt)
 - [findmine.com](https://findmine.com/llms.txt)
+- [finhot.wangdada8208.xyz (full)](https://finhot.wangdada8208.xyz/en/llms-full.txt)
+- [finhot.wangdada8208.xyz (full)](https://finhot.wangdada8208.xyz/llms-full.txt)
 - [finhot.wangdada8208.xyz](https://finhot.wangdada8208.xyz/en/llms.txt)
 - [finhot.wangdada8208.xyz](https://finhot.wangdada8208.xyz/llms.txt)
 - [firstsearch.ai (full)](https://firstsearch.ai/llms-full.txt)
