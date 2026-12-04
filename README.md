@@ -34,6 +34,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [agentshandbook.com](https://agentshandbook.com/llms.txt)
 - [agentsready.dev (full)](https://agentsready.dev/llms-full.txt)
 - [agentsready.dev](https://agentsready.dev/llms.txt)
+- [agentsvc.io (full)](https://agentsvc.io/llms-full.txt)
+- [agentsvc.io](https://agentsvc.io/llms.txt)
 - [agentwalletindex.fyi](https://agentwalletindex.fyi/llms.txt)
 - [ai-first-scraper.onrender.com](https://ai-first-scraper.onrender.com/llms.txt)
 - [ai-first-search.onrender.com](https://ai-first-search.onrender.com/llms.txt)
