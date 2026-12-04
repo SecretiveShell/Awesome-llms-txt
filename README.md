@@ -1184,6 +1184,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.aiscribbles.com](https://www.aiscribbles.com/llms.txt)
 - [www.answer.ai](https://www.answer.ai/llms.txt)
 - [www.apibara.com](https://www.apibara.com/llms.txt)
+- [www.apiforcar.com (full)](https://www.apiforcar.com/llms-full.txt)
+- [www.apiforcar.com](https://www.apiforcar.com/llms.txt)
 - [www.aptible.com (full)](https://www.aptible.com/docs/llms-full.txt)
 - [www.aptible.com](https://www.aptible.com/docs/llms.txt)
 - [www.axpecto.com (full)](https://www.axpecto.com/llms-full.txt)
