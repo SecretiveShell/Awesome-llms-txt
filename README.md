@@ -941,6 +941,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [promptessor.com (full)](https://promptessor.com/llms-full.txt)
 - [proofofcite.com (full)](https://proofofcite.com/llms-full.txt)
 - [proofofcite.com](https://proofofcite.com/llms.txt)
+- [proofxray.com (full)](https://www.proofxray.com/llms-full.txt)
+- [proofxray.com](https://www.proofxray.com/llms.txt)
 - [provenvisible.com](https://provenvisible.com/llms.txt)
 - [psilocybincenters.fyi](https://psilocybincenters.fyi/llms.txt)
 - [pubfi.ai (full)](https://pubfi.ai/llms-full.txt)
