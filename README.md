@@ -815,6 +815,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [mealdeal.ca](https://mealdeal.ca/llms.txt)
 - [medscanada.com (full)](https://medscanada.com/llms-full.txt)
 - [medscanada.com](https://medscanada.com/llms.txt)
+- [meetnewai.com (full)](https://meetnewai.com/llms-full.txt)
+- [meetnewai.com](https://meetnewai.com/llms.txt)
 - [memorycarehomes.fyi (full)](https://memorycarehomes.fyi/llms-full.txt)
 - [memorycarehomes.fyi](https://memorycarehomes.fyi/llms.txt)
 - [mentioned.at (full)](https://mentioned.at/llms-full.txt)
