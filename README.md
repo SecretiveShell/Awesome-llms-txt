@@ -689,6 +689,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [heritagehardwoodfloors.thatwebhostingguy.com](https://heritagehardwoodfloors.thatwebhostingguy.com/llms.txt)
 - [heyresearch.xyz](https://heyresearch.xyz/llms.txt)
 - [himalayas.app](https://himalayas.app/llms.txt)
+- [hirebase.org](https://www.hirebase.org/llms.txt)
 - [hirelayer.co (full)](https://hirelayer.co/llms-full.txt)
 - [hirelayer.co](https://hirelayer.co/llms.txt)
 - [hola.org](https://hola.org/llms.txt)
