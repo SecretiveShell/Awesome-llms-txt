@@ -665,6 +665,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [glaforge.dev (full)](https://glaforge.dev/llms-full.txt)
 - [global-chat.io (full)](https://global-chat.io/llms-full.txt)
 - [global-chat.io](https://global-chat.io/llms.txt)
+- [globalvisions.it (full)](https://globalvisions.it/llms-full.txt)
+- [globalvisions.it](https://globalvisions.it/llms.txt)
 - [gluten-free.fr](https://gluten-free.fr/llms.txt)
 - [gokcetransfer.com](https://gokcetransfer.com/llms.txt)
 - [goodprofile.me](https://goodprofile.me/llms.txt)
