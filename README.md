@@ -647,6 +647,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [galaxy.ai](https://galaxy.ai/llms.txt)
 - [gandr.ai](https://gandr.ai/llms.txt)
 - [geo.aimmme.com](https://geo.aimmme.com/llms.txt)
+- [geo.workagentpro.com (full)](https://geo.workagentpro.com/llms-full.txt)
+- [geo.workagentpro.com](https://geo.workagentpro.com/llms.txt)
 - [geobuddy.co (full)](https://geobuddy.co/llms-full.txt)
 - [geobuddy.co](https://geobuddy.co/llms.txt)
 - [geokit.site (full)](https://geokit.site/llms-full.txt)
