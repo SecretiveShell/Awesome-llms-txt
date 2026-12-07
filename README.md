@@ -779,6 +779,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [lmstudio.ai (full)](https://lmstudio.ai/llms-full.txt)
 - [lmstudio.ai](https://lmstudio.ai/llms.txt)
 - [lobby.host](https://lobby.host/llms.txt)
+- [local-japan-api.github.io/japan-dental-bridge](https://local-japan-api.github.io/japan-dental-bridge/llms.txt)
+- [local-japan-api.github.io/tokyo-reality-guide](https://local-japan-api.github.io/tokyo-reality-guide/llms.txt)
 - [lodestarstamp.com](https://lodestarstamp.com/llms.txt)
 - [loftloom.com (full)](https://loftloom.com/llms-full.txt)
 - [loftloom.com](https://loftloom.com/llms.txt)
