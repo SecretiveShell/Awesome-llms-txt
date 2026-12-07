@@ -1371,3 +1371,5 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [llmstxt.site](https://llmstxt.site)
 - [AI Product Index](https://index.percall.dev/llms.txt)
 - [CheckScore.ai](https://checkscore.ai/llms.txt)
+- [adaptorch.com (full)](https://adaptorch.com/llms-full.txt)
+- [adaptorch.com](https://adaptorch.com/llms.txt)
