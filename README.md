@@ -51,6 +51,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [aisciencetracker.org (full)](https://aisciencetracker.org/llms-full.txt)
 - [aisciencetracker.org](https://aisciencetracker.org/llms.txt)
 - [akademicevre.com](https://akademicevre.com/llms.txt)
+- [alapha888.github.io](https://alapha888.github.io/muse-plugins/llms.txt)
 - [alexop.dev](https://alexop.dev/llms.txt)
 - [alphix.com](https://alphix.com/llms.txt)
 - [altorank.co](https://altorank.co/llms.txt)
