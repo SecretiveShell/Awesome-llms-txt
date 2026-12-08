@@ -669,6 +669,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [gokcetransfer.com](https://gokcetransfer.com/llms.txt)
 - [goodprofile.me](https://goodprofile.me/llms.txt)
 - [gptsvg.com](https://gptsvg.com/llms.txt)
+- [gpupark.xyz (full)](https://gpupark.xyz/llms-full.txt)
+- [gpupark.xyz](https://gpupark.xyz/llms.txt)
 - [gr-docs.aporia.com](https://gr-docs.aporia.com/llms.txt)
 - [groundsocial.dev (full)](https://groundsocial.dev/llms-full.txt)
 - [groundsocial.dev](https://groundsocial.dev/llms.txt)
