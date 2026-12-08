@@ -1358,6 +1358,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [xquik.com (full)](https://xquik.com/llms-full.txt)
 - [xquik.com](https://xquik.com/llms.txt)
 - [xrpl.to](https://xrpl.to/llms.txt)
+- [yapayanaliz.com](https://yapayanaliz.com/llms.txt)
 - [yaptake.com (full)](https://yaptake.com/llms-full.txt)
 - [yaptake.com](https://yaptake.com/llms.txt)
 - [zambo.dev](https://zambo.dev/llms.txt)
