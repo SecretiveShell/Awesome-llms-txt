@@ -674,6 +674,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [groundsocial.dev](https://groundsocial.dev/llms.txt)
 - [gruzdevv.ru (full)](https://gruzdevv.ru/llms-full.txt)
 - [gruzdevv.ru](https://gruzdevv.ru/llms.txt)
+- [gurbanisoul.com](https://gurbanisoul.com/llms.txt)
 - [hailtrades.com (full)](https://hailtrades.com/llms-full.txt)
 - [hailtrades.com](https://hailtrades.com/llms.txt)
 - [handbook.exemplar.dev (full)](https://handbook.exemplar.dev/llms-full.txt)
