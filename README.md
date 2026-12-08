@@ -707,6 +707,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [immigrationhelp.fyi](https://immigrationhelp.fyi/llms.txt)
 - [inboxesim.com (full)](https://inboxesim.com/llms-full.txt)
 - [inboxesim.com](https://inboxesim.com/llms.txt)
+- [indaga.ai](https://indaga.ai/llms.txt)
 - [independentinsuranceagencies.com](https://independentinsuranceagencies.com/llms.txt)
 - [indexagentica.com (full)](https://indexagentica.com/llms-full.txt)
 - [indexagentica.com](https://indexagentica.com/llms.txt)
