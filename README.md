@@ -1091,6 +1091,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [tinker-ai.com](https://tinker-ai.com/llms.txt)
 - [tipline.brainy.ae](https://tipline.brainy.ae/llms.txt)
 - [tiptap.dev](https://tiptap.dev/llms.txt)
+- [tivrin.com (full)](https://tivrin.com/llms-full.txt)
+- [tivrin.com](https://tivrin.com/llms.txt)
 - [toolpantry.app (full)](https://toolpantry.app/llms-full.txt)
 - [toolpantry.app](https://toolpantry.app/llms.txt)
 - [tools.dormouse.top](https://tools.dormouse.top/llms.txt)
