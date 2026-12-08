@@ -869,6 +869,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [newgensvet.ru](https://newgensvet.ru/llms.txt)
 - [news.kiwistand.com](https://news.kiwistand.com/llms.txt)
 - [nexech.com](https://nexech.com/llms.txt)
+- [nicheradar.lumorb.com](https://nicheradar.lumorb.com/llms.txt)
 - [nohumans.xyz (full)](https://nohumans.xyz/llms-full.txt)
 - [nohumans.xyz](https://nohumans.xyz/llms.txt)
 - [noozra.com](https://noozra.com/llms.txt)
