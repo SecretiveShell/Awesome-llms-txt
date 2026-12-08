@@ -1155,6 +1155,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [voxodds.com](https://voxodds.com/llms.txt)
 - [vue-macros.dev (full)](https://vue-macros.dev/llms-full.txt)
 - [vue-macros.dev](https://vue-macros.dev/llms.txt)
+- [want2view.com (full)](https://want2view.com/llms-full.txt)
+- [want2view.com](https://want2view.com/llms.txt)
 - [wavegrain.com (full)](https://wavegrain.com/llms-full.txt)
 - [wavegrain.com](https://wavegrain.com/llms.txt)
 - [we-in-style.com](https://we-in-style.com/llms.txt)
