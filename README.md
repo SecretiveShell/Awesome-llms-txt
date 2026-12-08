@@ -654,6 +654,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [geoprompttracker.com](https://geoprompttracker.com/llms.txt)
 - [geoready.dev (full)](https://geoready.dev/llms-full.txt)
 - [geoready.dev](https://geoready.dev/llms.txt)
+- [geotoolkitai.com](https://geotoolkitai.com/llms.txt)
 - [getlago.com (full)](https://getlago.com/docs/llms-full.txt)
 - [getlago.com](https://getlago.com/docs/llms.txt)
 - [gettheperch.com (full)](https://gettheperch.com/llms-full.txt)
