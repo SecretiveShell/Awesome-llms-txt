@@ -619,6 +619,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [findmine.com](https://findmine.com/llms.txt)
 - [finhot.wangdada8208.xyz](https://finhot.wangdada8208.xyz/en/llms.txt)
 - [finhot.wangdada8208.xyz](https://finhot.wangdada8208.xyz/llms.txt)
+- [firmy.ai](https://firmy.ai/llms.txt)
 - [firstsearch.ai (full)](https://firstsearch.ai/llms-full.txt)
 - [firstsearch.ai](https://firstsearch.ai/llms.txt)
 - [fix42.com](https://fix42.com/llms.txt)
