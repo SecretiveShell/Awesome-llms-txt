@@ -1242,6 +1242,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.helicone.ai](https://www.helicone.ai/llms.txt)
 - [www.industrial-central.com](https://www.industrial-central.com/llms.txt)
 - [www.insightchoices.com](https://www.insightchoices.com/llms.txt)
+- [www.jiayuatlas.com](https://www.jiayuatlas.com/llms.txt)
 - [www.keepcardalive.com](https://www.keepcardalive.com/llms.txt)
 - [www.launchfa.st](https://www.launchfa.st/llms.txt)
 - [www.leadsets.ai (full)](https://www.leadsets.ai/llms-full.txt)
