@@ -847,6 +847,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [mriprices.fyi](https://mriprices.fyi/llms.txt)
 - [muddworldorg.com (full)](https://muddworldorg.com/llms-full.txt)
 - [muddworldorg.com](https://muddworldorg.com/llms.txt)
+- [muginai.com](https://muginai.com/llms.txt)
 - [multi-upload-tool.com (full)](https://multi-upload-tool.com/llms-full.txt)
 - [multi-upload-tool.com](https://multi-upload-tool.com/llms.txt)
 - [musedin.com](https://musedin.com/llms.txt)
