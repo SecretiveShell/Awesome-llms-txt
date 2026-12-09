@@ -568,6 +568,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [documentation.blitzllama.com](https://documentation.blitzllama.com/llms.txt)
 - [dondego.es](https://dondego.es/llms.txt)
 - [dotenvx.com](https://dotenvx.com/llms.txt)
+- [dotslug.com (full)](https://dotslug.com/llms-full.txt)
+- [dotslug.com](https://dotslug.com/llms.txt)
 - [doulas.fyi](https://doulas.fyi/llms.txt)
 - [dow4db.wiki (full)](https://dow4db.wiki/llms-full.txt)
 - [dow4db.wiki](https://dow4db.wiki/llms.txt)
