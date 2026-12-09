@@ -424,6 +424,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [docs.kaibanjs.com (full)](https://docs.kaibanjs.com/llms-full.txt)
 - [docs.kaito.ai](https://docs.kaito.ai/llms.txt)
 - [docs.kamino.finance](https://docs.kamino.finance/llms.txt)
+- [docs.keenable.ai (full)](https://docs.keenable.ai/llms-full.txt)
+- [docs.keenable.ai](https://docs.keenable.ai/llms.txt)
 - [docs.keeper-wallet.app](https://docs.keeper-wallet.app/llms.txt)
 - [docs.kick.com](https://docs.kick.com/llms.txt)
 - [docs.kintsu.xyz](https://docs.kintsu.xyz/llms.txt)
