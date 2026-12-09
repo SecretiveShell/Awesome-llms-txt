@@ -746,6 +746,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [kits-596.pages.dev](https://kits-596.pages.dev/llms.txt)
 - [konstruction.ca (full)](https://konstruction.ca/llms-full.txt)
 - [konstruction.ca](https://konstruction.ca/llms.txt)
+- [kovatoolsstudio.com (full)](https://kovatoolsstudio.com/llms-full.txt)
+- [kovatoolsstudio.com](https://kovatoolsstudio.com/llms.txt)
 - [kumo.productions](https://kumo.productions/llms.txt)
 - [l2calendar.com](https://l2calendar.com/llms.txt)
 - [lacuna.mergeinc.workers.dev](https://lacuna.mergeinc.workers.dev/llms.txt)
