@@ -922,6 +922,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [pixvibe.ai](https://pixvibe.ai/llms.txt)
 - [plasticol.es](https://plasticol.es/llms.txt)
 - [playpasur.com](https://playpasur.com/llms.txt)
+- [plenka.tv (full)](https://plenka.tv/llms-full.txt)
+- [plenka.tv](https://plenka.tv/llms.txt)
 - [pocket-zine.pages.dev](https://pocket-zine.pages.dev/llms.txt)
 - [pokelingo.io](https://pokelingo.io/llms.txt)
 - [pokemon-name-generator.pages.dev](https://pokemon-name-generator.pages.dev/llms.txt)
