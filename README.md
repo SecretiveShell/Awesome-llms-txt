@@ -1111,6 +1111,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [trigger.dev](https://trigger.dev/docs/llms.txt)
 - [triplew.ma (full)](https://triplew.ma/llms-full.txt)
 - [triplew.ma](https://triplew.ma/llms.txt)
+- [tronix.rent](https://tronix.rent/llms.txt)
 - [turbo.build](https://turbo.build/llms.txt)
 - [turva.dev (full)](https://turva.dev/llms-full.txt)
 - [turva.dev](https://turva.dev/llms.txt)
