@@ -162,6 +162,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [covernice.com](https://covernice.com/llms.txt)
 - [coworkingview.com (full)](https://coworkingview.com/llms-full.txt)
 - [coworkingview.com](https://coworkingview.com/llms.txt)
+- [crawlcheck.io (full)](https://crawlcheck.io/llms-full.txt)
+- [crawlcheck.io](https://crawlcheck.io/llms.txt)
 - [crawlgraph.com (full)](https://crawlgraph.com/llms-full.txt)
 - [crawlgraph.com](https://crawlgraph.com/llms.txt)
 - [crawlwise.dev (full)](https://crawlwise.dev/llms-full.txt)
