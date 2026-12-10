@@ -812,6 +812,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [mbtiusa.com (full)](https://mbtiusa.com/llms-full.txt)
 - [mbtiusa.com](https://mbtiusa.com/llms.txt)
 - [mcpguard-x402-api.vercel.app](https://mcpguard-x402-api.vercel.app/llms.txt)
+- [mdpantry.com (full)](https://mdpantry.com/llms-full.txt)
+- [mdpantry.com](https://mdpantry.com/llms.txt)
 - [mealdeal.ca](https://mealdeal.ca/llms.txt)
 - [medscanada.com (full)](https://medscanada.com/llms-full.txt)
 - [medscanada.com](https://medscanada.com/llms.txt)
