@@ -477,6 +477,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [docs.projectdiscovery.io](https://docs.projectdiscovery.io/llms.txt)
 - [docs.pydantic.dev (full)](https://docs.pydantic.dev/latest/llms-full.txt)
 - [docs.pydantic.dev](https://docs.pydantic.dev/latest/llms.txt)
+- [docs.pzza.works (full)](https://docs.pzza.works/llms-full.txt)
+- [docs.pzza.works](https://docs.pzza.works/llms.txt)
 - [docs.quillsql.com](https://docs.quillsql.com/llms.txt)
 - [docs.redpanda.com](https://docs.redpanda.com/llms.txt)
 - [docs.reown.com (full)](https://docs.reown.com/llms-full.txt)
