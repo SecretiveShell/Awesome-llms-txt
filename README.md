@@ -996,6 +996,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [semgrep.com (full)](https://semgrep.com/llms-full.txt)
 - [semgrep.com](https://semgrep.com/llms.txt)
 - [semgrep.dev](https://semgrep.dev/llms.txt)
+- [sempite.com](https://sempite.com/llms.txt)
 - [send21.io (full)](https://send21.io/llms-full.txt)
 - [send21.io](https://send21.io/llms.txt)
 - [seolevante.com](https://seolevante.com/llms.txt)
