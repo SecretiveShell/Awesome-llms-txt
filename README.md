@@ -923,6 +923,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [plasticol.es](https://plasticol.es/llms.txt)
 - [playpasur.com](https://playpasur.com/llms.txt)
 - [pocket-zine.pages.dev](https://pocket-zine.pages.dev/llms.txt)
+- [podlink.ai (full)](https://podlink.ai/llms-full.txt)
+- [podlink.ai](https://podlink.ai/llms.txt)
 - [pokelingo.io](https://pokelingo.io/llms.txt)
 - [pokemon-name-generator.pages.dev](https://pokemon-name-generator.pages.dev/llms.txt)
 - [pokerreborn.com (full)](https://pokerreborn.com/llms-full.txt)
