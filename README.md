@@ -153,6 +153,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [cloudgpu.app](https://cloudgpu.app/llms.txt)
 - [cog.run](https://cog.run/llms.txt)
 - [cogdepot.com](https://cogdepot.com/llms.txt)
+- [compbond.com (full)](https://compbond.com/llms-full.txt)
+- [compbond.com](https://compbond.com/llms.txt)
 - [console.groq.com (full)](https://console.groq.com/llms-full.txt)
 - [console.groq.com](https://console.groq.com/llms.txt)
 - [convex.dev](https://convex.dev/llms.txt)
