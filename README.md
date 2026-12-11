@@ -756,6 +756,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [leonidatracker.wiki](https://leonidatracker.wiki/llms.txt)
 - [liambx.com (full)](https://liambx.com/docs/llms-full.txt)
 - [liblab.com](https://liblab.com/llms.txt)
+- [libraryofalexandria.com (full)](https://libraryofalexandria.com/llms-full.txt)
+- [libraryofalexandria.com](https://libraryofalexandria.com/llms.txt)
 - [likec4.dev (full)](https://likec4.dev/llms-full.txt)
 - [likec4.dev](https://likec4.dev/llms.txt)
 - [linan.lapla.si](https://linan.lapla.si/llms.txt)
