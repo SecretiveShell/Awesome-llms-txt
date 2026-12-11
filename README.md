@@ -752,6 +752,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [langfuse.com](https://langfuse.com/llms.txt)
 - [laresult.ru](https://laresult.ru/llms.txt)
 - [latchkey.dev](https://latchkey.dev/llms.txt)
+- [ledger-and-loom.vercel.app (full)](https://ledger-and-loom.vercel.app/llms-full.txt)
+- [ledger-and-loom.vercel.app](https://ledger-and-loom.vercel.app/llms.txt)
 - [leonidatracker.wiki (full)](https://leonidatracker.wiki/llms-full.txt)
 - [leonidatracker.wiki](https://leonidatracker.wiki/llms.txt)
 - [liambx.com (full)](https://liambx.com/docs/llms-full.txt)
