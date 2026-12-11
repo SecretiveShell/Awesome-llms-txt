@@ -173,6 +173,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [cuecheck.app](https://cuecheck.app/llms.txt)
 - [curlshot.com (full)](https://curlshot.com/llms-full.txt)
 - [curlshot.com](https://curlshot.com/llms.txt)
+- [custombookpress.com (full)](https://custombookpress.com/llms-full.txt)
+- [custombookpress.com](https://custombookpress.com/llms.txt)
 - [cv.ryoppippi.com (full)](https://cv.ryoppippi.com/llms-full.txt)
 - [cyberpsychosiscodes.wiki (full)](https://cyberpsychosiscodes.wiki/llms-full.txt)
 - [cyberpsychosiscodes.wiki](https://cyberpsychosiscodes.wiki/llms.txt)
