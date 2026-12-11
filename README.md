@@ -907,6 +907,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [pagelens.io](https://pagelens.io/llms.txt)
 - [pandaci.com](https://pandaci.com/llms.txt)
 - [papergraderpro.com](https://papergraderpro.com/llms.txt)
+- [parcelpermit.com (full)](https://parcelpermit.com/llms-full.txt)
 - [parcelpermit.com](https://parcelpermit.com/llms.txt)
 - [partners.clickwise.net](https://partners.clickwise.net/llms.txt)
 - [peeve.ai (full)](https://peeve.ai/llms-full.txt)
