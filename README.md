@@ -157,6 +157,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [console.groq.com](https://console.groq.com/llms.txt)
 - [convex.dev](https://convex.dev/llms.txt)
 - [cookbook_ao.g8way.io](https://cookbook_ao.g8way.io/llms.txt)
+- [copperdispatch.com](https://copperdispatch.com/llms.txt)
 - [corkandcurve.com (full)](https://corkandcurve.com/llms-full.txt)
 - [corkandcurve.com](https://corkandcurve.com/llms.txt)
 - [covernice.com](https://covernice.com/llms.txt)
