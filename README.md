@@ -714,6 +714,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [indieindex.xyz](https://indieindex.xyz/llms.txt)
 - [infisical.com (full)](https://infisical.com/docs/llms-full.txt)
 - [infisical.com](https://infisical.com/docs/llms.txt)
+- [instockfetch.com (full)](https://instockfetch.com/llms-full.txt)
+- [instockfetch.com](https://instockfetch.com/llms.txt)
 - [inter-car.fr](https://inter-car.fr/llms.txt)
 - [intervalcue.com](https://intervalcue.com/llms.txt)
 - [iphonedatamanager.com (full)](https://iphonedatamanager.com/llms-full.txt)
