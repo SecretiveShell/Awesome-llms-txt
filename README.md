@@ -190,6 +190,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [dekomaer.com](https://dekomaer.com/llms.txt)
 - [demotime.elio.dev](https://demotime.elio.dev/llms.txt)
 - [deployedbyai.com](https://deployedbyai.com/llms.txt)
+- [depthmapai.com](https://depthmapai.com/llms.txt)
 - [dere-quiz.com](https://dere-quiz.com/llms.txt)
 - [deretest.wiki (full)](https://deretest.wiki/llms-full.txt)
 - [deretest.wiki](https://deretest.wiki/llms.txt)
