@@ -98,6 +98,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [backmesh.com](https://backmesh.com/llms.txt)
 - [baldurs-gate-3-name-generator.pages.dev](https://baldurs-gate-3-name-generator.pages.dev/llms.txt)
 - [bar-sis.com](https://bar-sis.com/llms.txt)
+- [barowatch.com](https://barowatch.com/llms.txt)
 - [bestax.io (full)](https://bestax.io/llms-full.txt)
 - [bestax.io](https://bestax.io/llms.txt)
 - [bestdaily.games](https://bestdaily.games/llms.txt)
