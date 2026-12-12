@@ -1174,6 +1174,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [workflowcost.earnviral.com (full)](https://workflowcost.earnviral.com/llms-full.txt)
 - [workflowcost.earnviral.com](https://workflowcost.earnviral.com/llms.txt)
 - [worklittle.com](https://worklittle.com/llms.txt)
+- [wrengeo.com (full)](https://wrengeo.com/llms-full.txt)
+- [wrengeo.com](https://wrengeo.com/llms.txt)
 - [wpseo.it](https://wpseo.it/llms.txt)
 - [www.abuzzhive.com](https://www.abuzzhive.com/llms.txt)
 - [www.activepieces.com (full)](https://www.activepieces.com/docs/llms-full.txt)
