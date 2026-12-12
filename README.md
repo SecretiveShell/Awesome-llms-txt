@@ -1305,6 +1305,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.stencildrop.com](https://www.stencildrop.com/llms.txt)
 - [www.superskills.co.uk](https://www.superskills.co.uk/llms.txt)
 - [www.tasarimimarlik.com.tr](https://www.tasarimimarlik.com.tr/llms.txt)
+- [www.taskade.com](https://www.taskade.com/docs/llms.txt)
+- [www.taskade.com](https://www.taskade.com/llms.txt)
 - [www.tasteray.com (full)](https://www.tasteray.com/llms-full.txt)
 - [www.tasteray.com](https://www.tasteray.com/llms.txt)
 - [www.tatildenince.com](https://www.tatildenince.com/llms.txt)
