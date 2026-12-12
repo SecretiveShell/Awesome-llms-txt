@@ -1029,6 +1029,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [smartcar.com](https://smartcar.com/docs/llms.txt)
 - [smry.ai (full)](https://smry.ai/llms-full.txt)
 - [smry.ai](https://smry.ai/llms.txt)
+- [sne.space (full)](https://sne.space/llms-full.txt)
+- [sne.space](https://sne.space/llms.txt)
 - [soberbars.fyi](https://soberbars.fyi/llms.txt)
 - [socialexpert.app](https://socialexpert.app/llms.txt)
 - [soley.travel](https://soley.travel/llms.txt)
