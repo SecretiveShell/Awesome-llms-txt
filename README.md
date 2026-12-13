@@ -1133,6 +1133,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [uxpatterns.dev (full)](https://uxpatterns.dev/en/llms-full.txt)
 - [uxpatterns.dev](https://uxpatterns.dev/en/llms.txt)
 - [valdhealth.com](https://valdhealth.com/llms.txt)
+- [vapor.town (full)](https://vapor.town/llms-full.txt)
+- [vapor.town](https://vapor.town/llms.txt)
 - [vawe.dev (full)](https://vawe.dev/llms-full.txt)
 - [vawe.dev](https://vawe.dev/llms.txt)
 - [vedacarrier.com](https://vedacarrier.com/llms.txt)
