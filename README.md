@@ -120,6 +120,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [boehs.org](https://boehs.org/llms.txt)
 - [booqable.com](https://booqable.com/llms.txt)
 - [bot-agent.de](https://bot-agent.de/llms.txt)
+- [botsafezone.com (full)](https://botsafezone.com/llms-full.txt)
+- [botsafezone.com](https://botsafezone.com/llms.txt)
 - [brewpage.app (full)](https://brewpage.app/llms-full.txt)
 - [brewpage.app](https://brewpage.app/llms.txt)
 - [buckybodycenter.com](https://buckybodycenter.com/llms.txt)
