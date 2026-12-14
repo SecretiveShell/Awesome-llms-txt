@@ -679,6 +679,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [handbook.exemplar.dev (full)](https://handbook.exemplar.dev/llms-full.txt)
 - [handbook.exemplar.dev](https://handbook.exemplar.dev/llms.txt)
 - [handledtax.com](https://handledtax.com/llms.txt)
+- [hangamasterpiece.com (full)](https://hangamasterpiece.com/llms-full.txt)
+- [hangamasterpiece.com](https://hangamasterpiece.com/llms.txt)
 - [hellomatik.com](https://hellomatik.com/llms.txt)
 - [helmpages.com (full)](https://helmpages.com/llms-full.txt)
 - [helmpages.com](https://helmpages.com/llms.txt)
