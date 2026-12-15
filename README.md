@@ -908,6 +908,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [pandaci.com](https://pandaci.com/llms.txt)
 - [papergraderpro.com](https://papergraderpro.com/llms.txt)
 - [partners.clickwise.net](https://partners.clickwise.net/llms.txt)
+- [payrollswitchguide.com (full)](https://payrollswitchguide.com/llms-full.txt)
+- [payrollswitchguide.com](https://payrollswitchguide.com/llms.txt)
 - [peeve.ai (full)](https://peeve.ai/llms-full.txt)
 - [peeve.ai](https://peeve.ai/llms.txt)
 - [peptideclinic.fyi](https://peptideclinic.fyi/llms.txt)
