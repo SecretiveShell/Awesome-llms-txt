@@ -584,6 +584,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [earlyfollow.com](https://earlyfollow.com/llms.txt)
 - [eatingdisorder.fyi](https://eatingdisorder.fyi/llms.txt)
 - [eatlocal.dk](https://eatlocal.dk/llms.txt)
+- [egg9372000.github.io/geo-mcp-automation-toolkit](https://egg9372000.github.io/geo-mcp-automation-toolkit/llms.txt)
 - [elden-ring-name-generator.pages.dev](https://elden-ring-name-generator.pages.dev/llms.txt)
 - [elevenlabs.io (full)](https://elevenlabs.io/docs/llms-full.txt)
 - [elevenlabs.io](https://elevenlabs.io/docs/llms.txt)
