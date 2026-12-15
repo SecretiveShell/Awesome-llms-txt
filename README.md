@@ -1162,6 +1162,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [webentwickler.pro](https://webentwickler.pro/llms.txt)
 - [webkodingtheme.com](https://webkodingtheme.com/llms.txt)
 - [webmemo.ch](https://webmemo.ch/llms.txt)
+- [webplayguide.com](https://webplayguide.com/llms.txt)
 - [webrecorder.net](https://webrecorder.net/llms.txt)
 - [whycoinmoves.com (full)](https://whycoinmoves.com/llms-full.txt)
 - [whycoinmoves.com](https://whycoinmoves.com/llms.txt)
