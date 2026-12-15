@@ -902,6 +902,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [orm.drizzle.team (full)](https://orm.drizzle.team/llms-full.txt)
 - [orm.drizzle.team](https://orm.drizzle.team/llms.txt)
 - [otpwatch.flo-voice1.com](https://otpwatch.flo-voice1.com/llms.txt)
+- [ownz.io](https://ownz.io/llms.txt)
 - [pacificsoftwareventures.com (full)](https://pacificsoftwareventures.com/llms-full.txt)
 - [pacificsoftwareventures.com](https://pacificsoftwareventures.com/llms.txt)
 - [pagelens.io](https://pagelens.io/llms.txt)
