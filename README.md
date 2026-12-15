@@ -136,6 +136,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [chakra-ui.com (full)](https://chakra-ui.com/llms-full.txt)
 - [chakra-ui.com](https://chakra-ui.com/llms.txt)
 - [charles-migaud.fr](https://charles-migaud.fr/llms.txt)
+- [chroma-cdn.chromaaudio.workers.dev (full)](https://chroma-cdn.chromaaudio.workers.dev/llms-full.txt)
+- [chroma-cdn.chromaaudio.workers.dev](https://chroma-cdn.chromaaudio.workers.dev/llms.txt)
 - [cichpack.com](https://cichpack.com/llms.txt)
 - [citability.ai (full)](https://citability.ai/llms-full.txt)
 - [citability.ai](https://citability.ai/llms.txt)
