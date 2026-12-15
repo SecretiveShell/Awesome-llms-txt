@@ -1243,6 +1243,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.industrial-central.com](https://www.industrial-central.com/llms.txt)
 - [www.insightchoices.com](https://www.insightchoices.com/llms.txt)
 - [www.keepcardalive.com](https://www.keepcardalive.com/llms.txt)
+- [www.landscapioai.com](https://www.landscapioai.com/llms.txt)
 - [www.launchfa.st](https://www.launchfa.st/llms.txt)
 - [www.leadsets.ai (full)](https://www.leadsets.ai/llms-full.txt)
 - [www.leadsets.ai](https://www.leadsets.ai/llms.txt)
