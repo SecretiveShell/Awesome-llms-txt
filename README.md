@@ -990,6 +990,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [rubric.com](https://rubric.com/llms.txt)
 - [sagbot.app](https://sagbot.app/llms.txt)
 - [sankeydiagram.net](https://sankeydiagram.net/llms.txt)
+- [screenshot.com.ar](https://screenshot.com.ar/llms.txt)
 - [screenshotone.com (full)](https://screenshotone.com/docs/llms-full.txt)
 - [screenshotone.com](https://screenshotone.com/docs/llms.txt)
 - [sdk.vercel.ai](https://sdk.vercel.ai/llms.txt)
