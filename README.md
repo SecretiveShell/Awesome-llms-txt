@@ -571,6 +571,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [doulas.fyi](https://doulas.fyi/llms.txt)
 - [dow4db.wiki (full)](https://dow4db.wiki/llms-full.txt)
 - [dow4db.wiki](https://dow4db.wiki/llms.txt)
+- [draconer.com (full)](https://draconer.com/llms-full.txt)
+- [draconer.com](https://draconer.com/llms.txt)
 - [draftadynasty.com](https://draftadynasty.com/llms.txt)
 - [drinkedin.net (full)](https://drinkedin.net/llms-full.txt)
 - [drinkedin.net](https://drinkedin.net/llms.txt)
