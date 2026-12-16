@@ -597,6 +597,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [errandcode.com](https://errandcode.com/llms.txt)
 - [esavendors.fyi (full)](https://esavendors.fyi/llms-full.txt)
 - [esavendors.fyi](https://esavendors.fyi/llms.txt)
+- [esignly.com](https://www.esignly.com/llms.txt)
 - [evacalendar.app (full)](https://evacalendar.app/llms-full.txt)
 - [evacalendar.app](https://evacalendar.app/llms.txt)
 - [events.lat](https://events.lat/llms.txt)
