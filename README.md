@@ -961,6 +961,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [rainbowkit.com (full)](https://rainbowkit.com/llms-full.txt)
 - [rainbowkit.com](https://rainbowkit.com/llms.txt)
 - [raincamp.ai](https://raincamp.ai/llms.txt)
+- [raise.commonworld.one](https://raise.commonworld.one/llms.txt)
 - [random-walk.co.jp](https://random-walk.co.jp/llms.txt)
 - [rankscale.ai](https://rankscale.ai/llms.txt)
 - [rareanswergames.wiki (full)](https://rareanswergames.wiki/llms-full.txt)
