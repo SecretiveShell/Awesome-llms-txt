@@ -638,6 +638,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [french4pr.com](https://french4pr.com/llms.txt)
 - [frontmatter.codes](https://frontmatter.codes/llms.txt)
 - [fundamentalgroup.com](https://fundamentalgroup.com/llms.txt)
+- [fundedthisweek.com (full)](https://fundedthisweek.com/llms-full.txt)
+- [fundedthisweek.com](https://fundedthisweek.com/llms.txt)
 - [funeralcompare.fyi (full)](https://funeralcompare.fyi/llms-full.txt)
 - [funeralcompare.fyi](https://funeralcompare.fyi/llms.txt)
 - [furnifindusa.com (full)](https://furnifindusa.com/llms-full.txt)
