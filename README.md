@@ -170,6 +170,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [crestgeo.com](https://crestgeo.com/llms.txt)
 - [cryptocurrency.cv (full)](https://cryptocurrency.cv/llms-full.txt)
 - [cryptocurrency.cv](https://cryptocurrency.cv/llms.txt)
+- [cryptomarkets.cc](https://cryptomarkets.cc/llms.txt)
 - [cuecheck.app](https://cuecheck.app/llms.txt)
 - [curlshot.com (full)](https://curlshot.com/llms-full.txt)
 - [curlshot.com](https://curlshot.com/llms.txt)
