@@ -747,6 +747,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [konstruction.ca (full)](https://konstruction.ca/llms-full.txt)
 - [konstruction.ca](https://konstruction.ca/llms.txt)
 - [kumo.productions](https://kumo.productions/llms.txt)
+- [kuraberu.miu1201.com (full)](https://kuraberu.miu1201.com/llms-full.txt)
+- [kuraberu.miu1201.com](https://kuraberu.miu1201.com/llms.txt)
 - [l2calendar.com](https://l2calendar.com/llms.txt)
 - [lacuna.mergeinc.workers.dev](https://lacuna.mergeinc.workers.dev/llms.txt)
 - [langfuse.com](https://langfuse.com/llms.txt)
