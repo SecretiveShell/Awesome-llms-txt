@@ -802,6 +802,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [maplebridge.io](https://maplebridge.io/llms.txt)
 - [markodenic.com (full)](https://markodenic.com/llms-full.txt)
 - [markodenic.com](https://markodenic.com/llms.txt)
+- [marly.studio](https://marly.studio/llms.txt)
 - [marriagelicense.fyi (full)](https://marriagelicense.fyi/llms-full.txt)
 - [marriagelicense.fyi](https://marriagelicense.fyi/llms.txt)
 - [martijnvanderdoes.com](https://martijnvanderdoes.com/llms.txt)
