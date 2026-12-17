@@ -1051,6 +1051,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [sterkanazed.cz](https://sterkanazed.cz/llms.txt)
 - [stint-tau.vercel.app](https://stint-tau.vercel.app/llms.txt)
 - [supabase.com](https://supabase.com/llms.txt)
+- [suprsonic.ai (full)](https://suprsonic.ai/llms-full.txt)
+- [suprsonic.ai](https://suprsonic.ai/llms.txt)
 - [svelte.dev (full)](https://svelte.dev/llms-full.txt)
 - [svelte.dev](https://svelte.dev/llms.txt)
 - [svelte.jp](https://svelte.jp/llms.txt)
