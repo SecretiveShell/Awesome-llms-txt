@@ -699,6 +699,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [huggingface-projects-docs-llms-txt.hf.space](https://huggingface-projects-docs-llms-txt.hf.space/hub/llms.txt)
 - [huggingface-projects-docs-llms-txt.hf.space](https://huggingface-projects-docs-llms-txt.hf.space/huggingface_hub/llms.txt)
 - [huggingface-projects-docs-llms-txt.hf.space](https://huggingface-projects-docs-llms-txt.hf.space/transformers/llms.txt)
+- [hyperground.net](https://hyperground.net/llms.txt)
 - [iceberg.ma](https://iceberg.ma/llms.txt)
 - [iliasabk.github.io](https://iliasabk.github.io/geolint/llms.txt)
 - [imagick.ru](https://imagick.ru/llms.txt)
