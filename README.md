@@ -1017,6 +1017,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [simpleverifier.com](https://simpleverifier.com/llms.txt)
 - [sindacato.blackstardigitalstudio.com (full)](https://sindacato.blackstardigitalstudio.com/llms-full.txt)
 - [sindacato.blackstardigitalstudio.com](https://sindacato.blackstardigitalstudio.com/llms.txt)
+- [siteready.marginnotes.me](https://siteready.marginnotes.me/llms.txt)
 - [siteria.by](https://siteria.by/llms.txt)
 - [sitespeak.ai](https://sitespeak.ai/llms.txt)
 - [skaldanalytics.com (full)](https://skaldanalytics.com/llms-full.txt)
