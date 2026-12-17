@@ -970,6 +970,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [raw.githubusercontent.com](https://raw.githubusercontent.com/crackedngineer/iLoveGithub/refs/heads/master/llm.txt)
 - [raw.githubusercontent.com](https://raw.githubusercontent.com/openapi/openapi-llm-wiki/main/llms.txt)
 - [razor-press.web-templates.io](https://razor-press.web-templates.io/llms.txt)
+- [reader.citrel.ai (full)](https://reader.citrel.ai/llms-full.txt)
+- [reader.citrel.ai](https://reader.citrel.ai/llms.txt)
 - [receivemail.dev](https://receivemail.dev/llms.txt)
 - [remult.dev](https://remult.dev/llms.txt)
 - [renobrief.com](https://renobrief.com/llms.txt)
