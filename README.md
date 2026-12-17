@@ -452,6 +452,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [fastcrw.com](https://fastcrw.com/llms.txt)
 - [fasttool.app](https://fasttool.app/llms.txt)
 - [feedthejoe.com](https://feedthejoe.com/llms.txt)
+- [finderlaunch.com (full)](https://finderlaunch.com/llms-full.txt)
+- [finderlaunch.com](https://finderlaunch.com/llms.txt)
 - [findmine.com](https://findmine.com/llms.txt)
 - [flatfile.com (full)](https://flatfile.com/docs/llms-full.txt)
 - [flatfile.com](https://flatfile.com/docs/llms.txt)
