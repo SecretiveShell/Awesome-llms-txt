@@ -1018,6 +1018,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [openshopgraph.com](https://openshopgraph.com/llms.txt)
 - [opioidtreatment.fyi (full)](https://opioidtreatment.fyi/llms-full.txt)
 - [opioidtreatment.fyi](https://opioidtreatment.fyi/llms.txt)
+- [orangeorange.agency (full)](https://orangeorange.agency/llms-full.txt)
+- [orangeorange.agency](https://orangeorange.agency/llms.txt)
 - [orbid.dev (full)](https://orbid.dev/llms-full.txt)
 - [orbid.dev](https://orbid.dev/llms.txt)
 - [oregongreens.co](https://oregongreens.co/llms.txt)
