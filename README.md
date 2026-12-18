@@ -1509,6 +1509,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.positrixpower.com](https://www.positrixpower.com/llms.txt)
 - [www.prep2go.study](https://www.prep2go.study/llms.txt)
 - [www.proevaluationsystem.com](https://www.proevaluationsystem.com/llms.txt)
+- [www.proofxray.com (full)](https://www.proofxray.com/llms-full.txt)
+- [www.proofxray.com](https://www.proofxray.com/llms.txt)
 - [www.pulsemcp.com](https://www.pulsemcp.com/llms.txt)
 - [www.purav.co](https://www.purav.co/llms.txt)
 - [www.questionpunk.com (full)](https://www.questionpunk.com/llms-full.txt)
