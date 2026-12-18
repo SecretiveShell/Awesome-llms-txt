@@ -909,6 +909,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [looot.ai](https://looot.ai/llms.txt)
 - [loops.so (full)](https://loops.so/docs/llms-full.txt)
 - [loops.so](https://loops.so/docs/llms.txt)
+- [lotocards.com](https://lotocards.com/llms.txt)
 - [lotsofcsvs.com](https://lotsofcsvs.com/llms.txt)
 - [ls.1ms.dog](https://ls.1ms.dog/llms.txt)
 - [lugg.com](https://lugg.com/llms.txt)
