@@ -1263,6 +1263,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [pinnfeed.io (full)](https://pinnfeed.io/llms-full.txt)
 - [pinnfeed.io](https://pinnfeed.io/llms.txt)
 - [pixelvault.dev](https://pixelvault.dev/llms.txt)
+- [pixoo.dev (full)](https://pixoo.dev/llms-full.txt)
+- [pixoo.dev](https://pixoo.dev/llms.txt)
 - [pixvibe.ai](https://pixvibe.ai/llms.txt)
 - [plasticol.es](https://plasticol.es/llms.txt)
 - [playpasur.com](https://playpasur.com/llms.txt)
