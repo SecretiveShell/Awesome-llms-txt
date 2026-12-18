@@ -1283,6 +1283,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [rookiefeed.com (full)](https://rookiefeed.com/llms-full.txt)
 - [rookiefeed.com](https://rookiefeed.com/llms.txt)
 - [rouletabille.fr](https://rouletabille.fr/llms.txt)
+- [routeanyday.com](https://routeanyday.com/llms.txt)
 - [rubric.com](https://rubric.com/llms.txt)
 - [rynelabs.com](https://rynelabs.com/llms.txt)
 - [sablebolt.io (full)](https://sablebolt.io/llms-full.txt)
