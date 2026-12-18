@@ -228,6 +228,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [dataorigin.es (full)](https://dataorigin.es/llms-full.txt)
 - [dataorigin.es](https://dataorigin.es/llms.txt)
 - [datingcoaches.fyi](https://datingcoaches.fyi/llms.txt)
+- [daysuntilvalentinesday.com](https://daysuntilvalentinesday.com/llms.txt)
 - [de-linker.com (full)](https://de-linker.com/llms-full.txt)
 - [de-linker.com](https://de-linker.com/llms.txt)
 - [defend.network](https://defend.network/llms.txt)
