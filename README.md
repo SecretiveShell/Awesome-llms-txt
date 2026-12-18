@@ -62,6 +62,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [ai-first-scraper.onrender.com](https://ai-first-scraper.onrender.com/llms.txt)
 - [ai-first-search.onrender.com](https://ai-first-search.onrender.com/llms.txt)
 - [ai-interviewer.micro1.ai](https://ai-interviewer.micro1.ai/llms.txt)
+- [ai.researches.cn](https://ai.researches.cn/llms.txt)
 - [ai.topxea.com (full)](https://ai.topxea.com/llms-full.txt)
 - [ai.topxea.com](https://ai.topxea.com/llms.txt)
 - [aiact.dynonode.com](https://aiact.dynonode.com/llms.txt)
