@@ -741,6 +741,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [eyalsec.com](https://eyalsec.com/llms.txt)
 - [faberlang.dev (full)](https://faberlang.dev/llms-full.txt)
 - [faberlang.dev](https://faberlang.dev/llms.txt)
+- [factsforai.com](https://factsforai.com/llms.txt)
 - [falcoscan.com](https://falcoscan.com/llms.txt)
 - [faq.karrier.one](https://faq.karrier.one/llms.txt)
 - [farrelldan.github.io](https://farrelldan.github.io/ai-bot-directory/llms.txt)
