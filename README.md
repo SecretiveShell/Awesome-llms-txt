@@ -228,6 +228,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [developers.portone.io](https://developers.portone.io/llms.txt)
 - [developers.raycast.com](https://developers.raycast.com/llms.txt)
 - [developers.sitecore.com](https://developers.sitecore.com/llms.txt)
+- [dhoraashi.com (full)](https://dhoraashi.com/llms-full.txt)
+- [dhoraashi.com](https://dhoraashi.com/llms.txt)
 - [digma-systems.de](https://digma-systems.de/llms.txt)
 - [dinnerelite.com (full)](https://dinnerelite.com/llms-full.txt)
 - [dinnerelite.com](https://dinnerelite.com/llms.txt)
