@@ -1260,6 +1260,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [prisma.io](https://prisma.io/docs/llms.txt)
 - [prisma.io](https://prisma.io/llms.txt)
 - [promptessor.com (full)](https://promptessor.com/llms-full.txt)
+- [promvia.app (full)](https://promvia.app/llms-full.txt)
+- [promvia.app](https://promvia.app/llms.txt)
 - [proofofcite.com (full)](https://proofofcite.com/llms-full.txt)
 - [proofofcite.com](https://proofofcite.com/llms.txt)
 - [provenvisible.com](https://provenvisible.com/llms.txt)
