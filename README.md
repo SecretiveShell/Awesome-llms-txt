@@ -1477,6 +1477,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.halopos.store](https://www.halopos.store/llms.txt)
 - [www.harper.fast](https://www.harper.fast/llms.txt)
 - [www.helicone.ai](https://www.helicone.ai/llms.txt)
+- [www.hirebase.org](https://www.hirebase.org/llms.txt)
 - [www.ilook.fit (full)](https://www.ilook.fit/llms-full.txt)
 - [www.ilook.fit](https://www.ilook.fit/llms.txt)
 - [www.industrial-central.com](https://www.industrial-central.com/llms.txt)
