@@ -64,6 +64,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [aivideowatch.com](https://aivideowatch.com/llms.txt)
 - [akademicevre.com](https://akademicevre.com/llms.txt)
 - [alexop.dev](https://alexop.dev/llms.txt)
+- [almighty.you](https://almighty.you/llms.txt)
 - [alphapulsefin.com (full)](https://alphapulsefin.com/llms-full.txt)
 - [alphapulsefin.com](https://alphapulsefin.com/llms.txt)
 - [alphix.com](https://alphix.com/llms.txt)
