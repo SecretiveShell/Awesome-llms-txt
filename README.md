@@ -1114,6 +1114,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [tori-tic.github.io](https://tori-tic.github.io/llms.txt)
 - [toriut.com](https://toriut.com/llms.txt)
 - [torquecommunications.in](https://torquecommunications.in/llms.txt)
+- [torqueindex.com](https://torqueindex.com/llms.txt)
 - [toycartoreal.com](https://toycartoreal.com/llms.txt)
 - [trackvia.com](https://trackvia.com/llms.txt)
 - [tradinginspired.com](https://tradinginspired.com/llms.txt)
