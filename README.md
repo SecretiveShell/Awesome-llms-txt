@@ -998,6 +998,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [kdpbook.io](https://kdpbook.io/llms.txt)
 - [khanhhung.academy](https://khanhhung.academy/llms.txt)
 - [khotem.com](https://khotem.com/llms.txt)
+- [kieapi.com](https://kieapi.com/llms.txt)
 - [kitazawa.dev](https://kitazawa.dev/llms.txt)
 - [kite.new (full)](https://kite.new/llms-full.txt)
 - [kite.new](https://kite.new/llms.txt)
