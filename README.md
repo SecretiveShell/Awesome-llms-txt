@@ -1599,6 +1599,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.moonrisemoment.com](https://www.moonrisemoment.com/llms.txt)
 - [www.mux.com (full)](https://www.mux.com/llms-full.txt)
 - [www.mux.com](https://www.mux.com/llms.txt)
+- [www.nitroserp.com](https://www.nitroserp.com/llms.txt)
 - [www.northbayventures.com (full)](https://www.northbayventures.com/llms-full.txt)
 - [www.northbayventures.com](https://www.northbayventures.com/llms.txt)
 - [www.ohreallymedia.com](https://www.ohreallymedia.com/llms.txt)
