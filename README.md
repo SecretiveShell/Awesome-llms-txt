@@ -296,6 +296,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [de-linker.com](https://de-linker.com/llms.txt)
 - [deadfallbench-portal.vercel.app (full)](https://deadfallbench-portal.vercel.app/llms-full.txt)
 - [deadfallbench-portal.vercel.app](https://deadfallbench-portal.vercel.app/llms.txt)
+- [decomyday.com](https://decomyday.com/llms.txt)
 - [defend.network](https://defend.network/llms.txt)
 - [dejanmarkovic.com (full)](https://dejanmarkovic.com/llms-full.txt)
 - [dejanmarkovic.com](https://dejanmarkovic.com/llms.txt)
