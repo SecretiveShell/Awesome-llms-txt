@@ -1545,6 +1545,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [wine.equipment](https://wine.equipment/llms.txt)
 - [witness.melek.salon](https://witness.melek.salon/llms.txt)
 - [wordlift.io](https://wordlift.io/llms.txt)
+- [wordmeasure.com (full)](https://wordmeasure.com/llms-full.txt)
+- [wordmeasure.com](https://wordmeasure.com/llms.txt)
 - [workflowcost.earnviral.com (full)](https://workflowcost.earnviral.com/llms-full.txt)
 - [workflowcost.earnviral.com](https://workflowcost.earnviral.com/llms.txt)
 - [worklittle.com](https://worklittle.com/llms.txt)
