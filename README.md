@@ -157,6 +157,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [ay-worldcup2026.zeabur.app](https://ay-worldcup2026.zeabur.app/llms.txt)
 - [babyduet.com](https://babyduet.com/llms.txt)
 - [backmesh.com](https://backmesh.com/llms.txt)
+- [balance0014.github.io (full)](https://balance0014.github.io/post-quantum-blockchains/llms-full.txt)
+- [balance0014.github.io](https://balance0014.github.io/post-quantum-blockchains/llms.txt)
 - [baldurs-gate-3-name-generator.pages.dev](https://baldurs-gate-3-name-generator.pages.dev/llms.txt)
 - [bandseat.app](https://bandseat.app/llms.txt)
 - [bar-sis.com](https://bar-sis.com/llms.txt)
