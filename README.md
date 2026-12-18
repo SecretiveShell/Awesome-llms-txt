@@ -895,6 +895,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [infisical.com](https://infisical.com/docs/llms.txt)
 - [instledgerwire.com (full)](https://instledgerwire.com/llms-full.txt)
 - [instledgerwire.com](https://instledgerwire.com/llms.txt)
+- [instockfetch.com (full)](https://instockfetch.com/llms-full.txt)
+- [instockfetch.com](https://instockfetch.com/llms.txt)
 - [instrumentledger.com (full)](https://instrumentledger.com/llms-full.txt)
 - [instrumentledger.com](https://instrumentledger.com/llms.txt)
 - [inter-car.fr](https://inter-car.fr/llms.txt)
