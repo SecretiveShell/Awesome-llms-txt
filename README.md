@@ -704,6 +704,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [fluentoo.fr (full)](https://fluentoo.fr/llms-full.txt)
 - [fluentoo.fr](https://fluentoo.fr/llms.txt)
 - [folio.uaeproperty.vip](https://folio.uaeproperty.vip/llms.txt)
+- [fonsora.net](https://fonsora.net/llms.txt)
 - [fontvibe.ai](https://fontvibe.ai/llms.txt)
 - [fooboard.dev](https://fooboard.dev/llms.txt)
 - [foreclosurelistings.fyi](https://foreclosurelistings.fyi/llms.txt)
