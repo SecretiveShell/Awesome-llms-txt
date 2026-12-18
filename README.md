@@ -1211,6 +1211,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [scribase.com (full)](https://scribase.com/llms-full.txt)
 - [scribase.com](https://scribase.com/llms.txt)
 - [sdk.vercel.ai](https://sdk.vercel.ai/llms.txt)
+- [search.tools](https://search.tools/llms.txt)
 - [searchvitals.com (full)](https://searchvitals.com/llms-full.txt)
 - [searchvitals.com](https://searchvitals.com/llms.txt)
 - [secretsantatool.com](https://secretsantatool.com/llms.txt)
