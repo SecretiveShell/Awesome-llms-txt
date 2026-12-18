@@ -1192,6 +1192,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [sdk.vercel.ai](https://sdk.vercel.ai/llms.txt)
 - [searchvitals.com (full)](https://searchvitals.com/llms-full.txt)
 - [searchvitals.com](https://searchvitals.com/llms.txt)
+- [secretsantatool.com](https://secretsantatool.com/llms.txt)
 - [semgrep.com (full)](https://semgrep.com/llms-full.txt)
 - [semgrep.com](https://semgrep.com/llms.txt)
 - [semgrep.dev](https://semgrep.dev/llms.txt)
