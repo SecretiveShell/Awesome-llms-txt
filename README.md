@@ -1156,6 +1156,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [muginai.com](https://muginai.com/llms.txt)
 - [multi-upload-tool.com (full)](https://multi-upload-tool.com/llms-full.txt)
 - [multi-upload-tool.com](https://multi-upload-tool.com/llms.txt)
+- [museaiseotools.com](https://museaiseotools.com/llms.txt)
 - [musedin.com](https://musedin.com/llms.txt)
 - [muspimerol.site (full)](https://muspimerol.site/llms-full.txt)
 - [muspimerol.site](https://muspimerol.site/llms.txt)
