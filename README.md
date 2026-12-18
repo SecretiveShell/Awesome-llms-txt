@@ -1342,6 +1342,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [tiptap.dev](https://tiptap.dev/llms.txt)
 - [tobefound.xyz (full)](https://tobefound.xyz/llms-full.txt)
 - [tobefound.xyz](https://tobefound.xyz/llms.txt)
+- [tooldockbox.com](https://tooldockbox.com/llms.txt)
 - [toolpantry.app (full)](https://toolpantry.app/llms-full.txt)
 - [toolpantry.app](https://toolpantry.app/llms.txt)
 - [tools.dormouse.top](https://tools.dormouse.top/llms.txt)
