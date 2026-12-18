@@ -634,6 +634,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [earlylore.com](https://earlylore.com/llms.txt)
 - [eatingdisorder.fyi](https://eatingdisorder.fyi/llms.txt)
 - [eatlocal.dk](https://eatlocal.dk/llms.txt)
+- [editimagetext.org](https://editimagetext.org/llms.txt)
 - [effecthub.net (full)](https://effecthub.net/llms-full.txt)
 - [effecthub.net](https://effecthub.net/llms.txt)
 - [elden-ring-name-generator.pages.dev](https://elden-ring-name-generator.pages.dev/llms.txt)
