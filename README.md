@@ -1018,6 +1018,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [pulladinocodes.wiki (full)](https://pulladinocodes.wiki/llms-full.txt)
 - [pulladinocodes.wiki](https://pulladinocodes.wiki/llms.txt)
 - [python.langchain.com](https://python.langchain.com/llms.txt)
+- [q871958549.github.io (full)](https://q871958549.github.io/Tomoyo/llms-full.txt)
+- [q871958549.github.io](https://q871958549.github.io/Tomoyo/llms.txt)
 - [qrcard-ai.com (full)](https://qrcard-ai.com/llms-full.txt)
 - [qrcard-ai.com](https://qrcard-ai.com/llms.txt)
 - [quantcalctools.com (full)](https://quantcalctools.com/llms-full.txt)
