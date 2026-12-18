@@ -1417,6 +1417,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [strictscore.com](https://strictscore.com/llms.txt)
 - [strongtoweronline.com (full)](https://strongtoweronline.com/llms-full.txt)
 - [strongtoweronline.com](https://strongtoweronline.com/llms.txt)
+- [studio.nettipoika.fi](https://studio.nettipoika.fi/llms.txt)
 - [supabase.com](https://supabase.com/llms.txt)
 - [surly.ohreallymedia.com](https://surly.ohreallymedia.com/llms.txt)
 - [svelte.dev (full)](https://svelte.dev/llms-full.txt)
