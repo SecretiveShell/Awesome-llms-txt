@@ -622,6 +622,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [firstsearch.ai (full)](https://firstsearch.ai/llms-full.txt)
 - [firstsearch.ai](https://firstsearch.ai/llms.txt)
 - [fix42.com](https://fix42.com/llms.txt)
+- [flashalpha.com (full)](https://flashalpha.com/llms-full.txt)
+- [flashalpha.com](https://flashalpha.com/llms.txt)
 - [flatfile.com (full)](https://flatfile.com/docs/llms-full.txt)
 - [flatfile.com](https://flatfile.com/docs/llms.txt)
 - [flo-voice1.com](https://flo-voice1.com/llms.txt)
