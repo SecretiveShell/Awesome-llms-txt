@@ -1384,6 +1384,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [soulbridge.cognme.com](https://soulbridge.cognme.com/llms.txt)
 - [sourcegraph.com](https://sourcegraph.com/docs/llms.txt)
 - [sourcetier.com](https://sourcetier.com/llms.txt)
+- [spaceboy.ai (full)](https://spaceboy.ai/llms-full.txt)
+- [spaceboy.ai](https://spaceboy.ai/llms.txt)
 - [sponge.computer (full)](https://sponge.computer/llms-full.txt)
 - [sponge.computer](https://sponge.computer/llms.txt)
 - [sprytools.com](https://sprytools.com/llms.txt)
