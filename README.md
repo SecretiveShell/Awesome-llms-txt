@@ -1337,6 +1337,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [scanyoursite.app](https://scanyoursite.app/llms.txt)
 - [scholar.0xpi.com](https://scholar.0xpi.com/llms.txt)
 - [scraperfinder.com](https://scraperfinder.com/llms.txt)
+- [screenshot.com.ar](https://screenshot.com.ar/llms.txt)
 - [screenshotone.com (full)](https://screenshotone.com/docs/llms-full.txt)
 - [screenshotone.com](https://screenshotone.com/docs/llms.txt)
 - [scribase.com (full)](https://scribase.com/llms-full.txt)
