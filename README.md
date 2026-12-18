@@ -1028,6 +1028,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [raincamp.ai](https://raincamp.ai/llms.txt)
 - [random-walk.co.jp](https://random-walk.co.jp/llms.txt)
 - [rankscale.ai](https://rankscale.ai/llms.txt)
+- [rare-disease-atlas.github.io (full)](https://rare-disease-atlas.github.io/llms-full.txt)
+- [rare-disease-atlas.github.io](https://rare-disease-atlas.github.io/llms.txt)
 - [rareanswergames.wiki (full)](https://rareanswergames.wiki/llms-full.txt)
 - [rareanswergames.wiki](https://rareanswergames.wiki/llms.txt)
 - [raw.githubusercontent.com (full)](https://raw.githubusercontent.com/openapi/openapi-llm-wiki/main/llms-full.txt)
