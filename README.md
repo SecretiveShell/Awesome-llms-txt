@@ -100,6 +100,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [ast-grep.github.io](https://ast-grep.github.io/llms.txt)
 - [atris.ai (full)](https://atris.ai/llms-full.txt)
 - [atris.ai](https://atris.ai/llms.txt)
+- [attify.app (full)](https://attify.app/llms-full.txt)
+- [attify.app](https://attify.app/llms.txt)
 - [auctionfinder.fyi](https://auctionfinder.fyi/llms.txt)
 - [aura-ui.com (full)](https://aura-ui.com/llms-full.txt)
 - [aura-ui.com](https://aura-ui.com/llms.txt)
