@@ -1438,6 +1438,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [triplew.ma (full)](https://triplew.ma/llms-full.txt)
 - [triplew.ma](https://triplew.ma/llms.txt)
 - [tronix.rent](https://tronix.rent/llms.txt)
+- [truckleaddb.com](https://truckleaddb.com/llms.txt)
 - [trymimetic.com](https://trymimetic.com/llms.txt)
 - [trymorse.ai (full)](https://trymorse.ai/llms-full.txt)
 - [trymorse.ai](https://trymorse.ai/inference/llms.txt)
