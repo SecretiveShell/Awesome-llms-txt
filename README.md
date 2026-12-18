@@ -1380,6 +1380,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [tivrin.com](https://tivrin.com/llms.txt)
 - [tobefound.xyz (full)](https://tobefound.xyz/llms-full.txt)
 - [tobefound.xyz](https://tobefound.xyz/llms.txt)
+- [tobefree.app (full)](https://tobefree.app/llms-full.txt)
+- [tobefree.app](https://tobefree.app/llms.txt)
 - [tooldockbox.com](https://tooldockbox.com/llms.txt)
 - [toolpantry.app (full)](https://toolpantry.app/llms-full.txt)
 - [toolpantry.app](https://toolpantry.app/llms.txt)
