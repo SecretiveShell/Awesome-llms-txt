@@ -1408,6 +1408,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [step-seeds.de](https://step-seeds.de/llms.txt)
 - [sterkanazed.cz](https://sterkanazed.cz/llms.txt)
 - [stint-tau.vercel.app](https://stint-tau.vercel.app/llms.txt)
+- [straighten.app](https://straighten.app/llms.txt)
 - [strictscore.com (full)](https://strictscore.com/llms-full.txt)
 - [strictscore.com](https://strictscore.com/llms.txt)
 - [strongtoweronline.com (full)](https://strongtoweronline.com/llms-full.txt)
