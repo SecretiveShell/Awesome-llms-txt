@@ -730,6 +730,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [huggingface-projects-docs-llms-txt.hf.space](https://huggingface-projects-docs-llms-txt.hf.space/transformers/llms.txt)
 - [iceberg.ma](https://iceberg.ma/llms.txt)
 - [iliasabk.github.io](https://iliasabk.github.io/geolint/llms.txt)
+- [imagera.ai (full)](https://imagera.ai/llms-full.txt)
+- [imagera.ai](https://imagera.ai/llms.txt)
 - [imagick.ru](https://imagick.ru/llms.txt)
 - [imagineit.dev (full)](https://imagineit.dev/llms-full.txt)
 - [imagineit.dev](https://imagineit.dev/llms.txt)
