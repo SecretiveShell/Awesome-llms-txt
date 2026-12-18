@@ -17,6 +17,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [abonnement-iptv-france.fr](https://abonnement-iptv-france.fr/llms.txt)
 - [absoluteinternship.com](https://absoluteinternship.com/llms.txt)
 - [ackuna.com](https://ackuna.com/llms.txt)
+- [adaptorch.com (full)](https://adaptorch.com/llms-full.txt)
+- [adaptorch.com](https://adaptorch.com/llms.txt)
 - [adhdevaluations.fyi (full)](https://adhdevaluations.fyi/llms-full.txt)
 - [adhdevaluations.fyi](https://adhdevaluations.fyi/llms.txt)
 - [adsbravo.com](https://adsbravo.com/llms.txt)
