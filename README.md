@@ -55,6 +55,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [aigc001.com](https://aigc001.com/llms.txt)
 - [aikstockdata.com (full)](https://aikstockdata.com/llms-full.txt)
 - [aikstockdata.com](https://aikstockdata.com/llms.txt)
+- [aimroute.ai](https://aimroute.ai/llms.txt)
 - [aimyday.co](https://aimyday.co/llms.txt)
 - [aiopscommunity.com](https://aiopscommunity.com/llms.txt)
 - [aisciencetracker.org (full)](https://aisciencetracker.org/llms-full.txt)
