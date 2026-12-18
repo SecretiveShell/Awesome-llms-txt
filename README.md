@@ -840,6 +840,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [handledtax.com](https://handledtax.com/llms.txt)
 - [hannes-software.com (full)](https://hannes-software.com/llms-full.txt)
 - [hannes-software.com](https://hannes-software.com/llms.txt)
+- [healthvietnam.com (full)](https://healthvietnam.com/llms-full.txt)
+- [healthvietnam.com](https://healthvietnam.com/llms.txt)
 - [hearthandlinepress.com (full)](https://hearthandlinepress.com/llms-full.txt)
 - [hearthandlinepress.com](https://hearthandlinepress.com/llms.txt)
 - [hellomatik.com](https://hellomatik.com/llms.txt)
