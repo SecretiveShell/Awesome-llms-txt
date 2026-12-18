@@ -1170,6 +1170,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [proofofcite.com](https://proofofcite.com/llms.txt)
 - [provenvisible.com](https://provenvisible.com/llms.txt)
 - [prowlrank.com](https://prowlrank.com/llms.txt)
+- [proxy.monster](https://proxy.monster/llms.txt)
 - [proxystacks.com (full)](https://proxystacks.com/llms-full.txt)
 - [proxystacks.com](https://proxystacks.com/llms.txt)
 - [psilocybincenters.fyi](https://psilocybincenters.fyi/llms.txt)
