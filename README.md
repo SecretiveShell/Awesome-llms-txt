@@ -953,6 +953,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [itinagents.fyi (full)](https://itinagents.fyi/llms-full.txt)
 - [itinagents.fyi](https://itinagents.fyi/llms.txt)
 - [jalenbuilds.com](https://jalenbuilds.com/llms.txt)
+- [japanhandbook.jp (full)](https://japanhandbook.jp/llms-full.txt)
+- [japanhandbook.jp](https://japanhandbook.jp/llms.txt)
 - [jazz.tools (full)](https://jazz.tools/llms-full.txt)
 - [jazz.tools](https://jazz.tools/llms.txt)
 - [jellymeter.com (full)](https://jellymeter.com/llms-full.txt)
