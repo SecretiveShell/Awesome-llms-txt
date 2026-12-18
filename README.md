@@ -988,6 +988,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [robotaxis.fyi](https://robotaxis.fyi/llms.txt)
 - [robottraining.jobs](https://robottraining.jobs/llms.txt)
 - [rollingstyle.org](https://rollingstyle.org/llms.txt)
+- [roofcostdata.com](https://roofcostdata.com/llms.txt)
 - [rookiefeed.com (full)](https://rookiefeed.com/llms-full.txt)
 - [rookiefeed.com](https://rookiefeed.com/llms.txt)
 - [rouletabille.fr](https://rouletabille.fr/llms.txt)
