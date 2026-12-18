@@ -1059,6 +1059,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [marriagelicense.fyi (full)](https://marriagelicense.fyi/llms-full.txt)
 - [marriagelicense.fyi](https://marriagelicense.fyi/llms.txt)
 - [martijnvanderdoes.com](https://martijnvanderdoes.com/llms.txt)
+- [martincrescenzo-dotcom.github.io (full)](https://martincrescenzo-dotcom.github.io/paris-restaurants/llms-full.txt)
+- [martincrescenzo-dotcom.github.io](https://martincrescenzo-dotcom.github.io/paris-restaurants/llms.txt)
 - [martllm.com (full)](https://martllm.com/llms-full.txt)
 - [martllm.com](https://martllm.com/llms.txt)
 - [mastra.ai](https://mastra.ai/llms.txt)
