@@ -70,6 +70,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [aivideowatch.com (full)](https://aivideowatch.com/llms-full.txt)
 - [aivideowatch.com](https://aivideowatch.com/llms.txt)
 - [akademicevre.com](https://akademicevre.com/llms.txt)
+- [alapha888.github.io (full)](https://alapha888.github.io/llms-full.txt)
+- [alapha888.github.io](https://alapha888.github.io/llms.txt)
 - [alexop.dev](https://alexop.dev/llms.txt)
 - [almighty.you](https://almighty.you/llms.txt)
 - [alphapulsefin.com (full)](https://alphapulsefin.com/llms-full.txt)
