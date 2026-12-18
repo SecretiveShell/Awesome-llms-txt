@@ -334,6 +334,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [developers.rixl.com (full)](https://developers.rixl.com/llms-full.txt)
 - [developers.rixl.com](https://developers.rixl.com/llms.txt)
 - [developers.sitecore.com](https://developers.sitecore.com/llms.txt)
+- [dextrading.com (full)](https://dextrading.com/llms-full.txt)
+- [dextrading.com](https://dextrading.com/llms.txt)
 - [dhoraashi.com (full)](https://dhoraashi.com/llms-full.txt)
 - [dhoraashi.com](https://dhoraashi.com/llms.txt)
 - [digma-systems.de](https://digma-systems.de/llms.txt)
