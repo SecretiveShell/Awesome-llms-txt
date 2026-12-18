@@ -1159,6 +1159,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [raw.githubusercontent.com](https://raw.githubusercontent.com/crackedngineer/iLoveGithub/refs/heads/master/llm.txt)
 - [raw.githubusercontent.com](https://raw.githubusercontent.com/openapi/openapi-llm-wiki/main/llms.txt)
 - [razor-press.web-templates.io](https://razor-press.web-templates.io/llms.txt)
+- [realtest.org (full)](https://realtest.org/llms-full.txt)
+- [realtest.org](https://realtest.org/llms.txt)
 - [receivemail.dev](https://receivemail.dev/llms.txt)
 - [recipeforagents.com](https://recipeforagents.com/llms.txt)
 - [regtechcodex.org (full)](https://regtechcodex.org/llms-full.txt)
