@@ -1707,6 +1707,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.erveysa.com](https://www.erveysa.com/llms.txt)
 - [www.escapethematrix.app (full)](https://www.escapethematrix.app/llms-full.txt)
 - [www.escapethematrix.app](https://www.escapethematrix.app/llms.txt)
+- [www.esignly.com](https://www.esignly.com/llms.txt)
 - [www.fagaf.com](https://www.fagaf.com/llms.txt)
 - [www.genaya.com (full)](https://www.genaya.com/llms-full.txt)
 - [www.genaya.com](https://www.genaya.com/llms.txt)
