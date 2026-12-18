@@ -1137,6 +1137,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [qrcard-ai.com](https://qrcard-ai.com/llms.txt)
 - [quantcalctools.com (full)](https://quantcalctools.com/llms-full.txt)
 - [quantcalctools.com](https://quantcalctools.com/llms.txt)
+- [quantova.org](https://quantova.org/llms.txt)
 - [quoteandsign.com](https://quoteandsign.com/llms.txt)
 - [radar.dating (full)](https://radar.dating/llms-full.txt)
 - [radar.dating](https://radar.dating/llms.txt)
