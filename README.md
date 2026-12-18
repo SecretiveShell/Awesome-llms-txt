@@ -636,6 +636,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [flowmingo.ai](https://flowmingo.ai/llms.txt)
 - [flowos.digital (full)](https://flowos.digital/llms-full.txt)
 - [flowos.digital](https://flowos.digital/llms.txt)
+- [fluentoo.fr (full)](https://fluentoo.fr/llms-full.txt)
+- [fluentoo.fr](https://fluentoo.fr/llms.txt)
 - [folio.uaeproperty.vip](https://folio.uaeproperty.vip/llms.txt)
 - [fontvibe.ai](https://fontvibe.ai/llms.txt)
 - [fooboard.dev](https://fooboard.dev/llms.txt)
