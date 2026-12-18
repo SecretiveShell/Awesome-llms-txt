@@ -704,6 +704,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [douni.one](https://douni.one/llms.txt)
 - [dow4db.wiki (full)](https://dow4db.wiki/llms-full.txt)
 - [dow4db.wiki](https://dow4db.wiki/llms.txt)
+- [draconer.com (full)](https://draconer.com/llms-full.txt)
+- [draconer.com](https://draconer.com/llms.txt)
 - [draftadynasty.com](https://draftadynasty.com/llms.txt)
 - [dreampaw.cognme.com (full)](https://dreampaw.cognme.com/llms-full.txt)
 - [dreampaw.cognme.com](https://dreampaw.cognme.com/llms.txt)
