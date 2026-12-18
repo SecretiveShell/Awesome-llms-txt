@@ -1047,6 +1047,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [resend.com (full)](https://resend.com/docs/llms-full.txt)
 - [resend.com](https://resend.com/docs/llms.txt)
 - [retirement-atlas.pages.dev](https://retirement-atlas.pages.dev/llms.txt)
+- [rgcglobalnet.com](https://rgcglobalnet.com/llms.txt)
 - [robodebut.com](https://robodebut.com/llms.txt)
 - [robohub.app](https://robohub.app/llms.txt)
 - [robotaxis.fyi](https://robotaxis.fyi/llms.txt)
