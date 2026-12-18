@@ -7,6 +7,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [212medya.com.tr](https://212medya.com.tr/llms.txt)
 - [313automations.com](https://313automations.com/llms.txt)
 - [3droomdesign.ai](https://3droomdesign.ai/llms.txt)
+- [48.brainy.ae (full)](https://48.brainy.ae/llms-full.txt)
+- [48.brainy.ae](https://48.brainy.ae/llms.txt)
 - [72fm.com](https://72fm.com/llms.txt)
 - [7onic.design (full)](https://7onic.design/llms-full.txt)
 - [7onic.design](https://7onic.design/llms.txt)
