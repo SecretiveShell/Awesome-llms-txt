@@ -990,6 +990,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [moving-day-planner.pages.dev](https://moving-day-planner.pages.dev/llms.txt)
 - [moxiedocs.com (full)](https://moxiedocs.com/llms-full.txt)
 - [moxiedocs.com](https://moxiedocs.com/llms.txt)
+- [mp4mini.com](https://mp4mini.com/llms.txt)
 - [mriprices.fyi (full)](https://mriprices.fyi/llms-full.txt)
 - [mriprices.fyi](https://mriprices.fyi/llms.txt)
 - [muddworldorg.com (full)](https://muddworldorg.com/llms-full.txt)
