@@ -1189,6 +1189,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [webkodingtheme.com](https://webkodingtheme.com/llms.txt)
 - [webmemo.ch](https://webmemo.ch/llms.txt)
 - [webrecorder.net](https://webrecorder.net/llms.txt)
+- [wholiesmore.com](https://wholiesmore.com/llms.txt)
 - [whycoinmoves.com (full)](https://whycoinmoves.com/llms-full.txt)
 - [whycoinmoves.com](https://whycoinmoves.com/llms.txt)
 - [wiki.soapbox.community (full)](https://wiki.soapbox.community/llms-full.txt)
