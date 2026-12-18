@@ -892,6 +892,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [kite.new](https://kite.new/llms.txt)
 - [kits-596.pages.dev](https://kits-596.pages.dev/llms.txt)
 - [kivarotools.com](https://kivarotools.com/llms.txt)
+- [knowledge.how](https://knowledge.how/llms.txt)
 - [konstruction.ca (full)](https://konstruction.ca/llms-full.txt)
 - [konstruction.ca](https://konstruction.ca/llms.txt)
 - [kumo.productions](https://kumo.productions/llms.txt)
