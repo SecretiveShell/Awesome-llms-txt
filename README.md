@@ -286,6 +286,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [datadrivenmarketer.me](https://datadrivenmarketer.me/llms.txt)
 - [dataorigin.es (full)](https://dataorigin.es/llms-full.txt)
 - [dataorigin.es](https://dataorigin.es/llms.txt)
+- [datasimula.com (full)](https://datasimula.com/llms-full.txt)
+- [datasimula.com](https://datasimula.com/llms.txt)
 - [datingcoaches.fyi](https://datingcoaches.fyi/llms.txt)
 - [daysuntilvalentinesday.com](https://daysuntilvalentinesday.com/llms.txt)
 - [de-linker.com (full)](https://de-linker.com/llms-full.txt)
