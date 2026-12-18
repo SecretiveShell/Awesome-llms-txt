@@ -734,6 +734,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [geoready.dev](https://geoready.dev/llms.txt)
 - [getagentburn.com (full)](https://getagentburn.com/llms-full.txt)
 - [getagentburn.com](https://getagentburn.com/llms.txt)
+- [getboxaudit.com](https://getboxaudit.com/llms.txt)
 - [getcluebook.com (full)](https://getcluebook.com/llms-full.txt)
 - [getcluebook.com](https://getcluebook.com/llms.txt)
 - [getlago.com (full)](https://getlago.com/docs/llms-full.txt)
