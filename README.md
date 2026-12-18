@@ -1211,6 +1211,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [party-printables-kit.pages.dev](https://party-printables-kit.pages.dev/llms.txt)
 - [payclearledger.com (full)](https://payclearledger.com/llms-full.txt)
 - [payclearledger.com](https://payclearledger.com/llms.txt)
+- [payrollswitchguide.com (full)](https://payrollswitchguide.com/llms-full.txt)
+- [payrollswitchguide.com](https://payrollswitchguide.com/llms.txt)
 - [peeve.ai (full)](https://peeve.ai/llms-full.txt)
 - [peeve.ai](https://peeve.ai/llms.txt)
 - [peptideclinic.fyi](https://peptideclinic.fyi/llms.txt)
