@@ -842,6 +842,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [huggingface-projects-docs-llms-txt.hf.space](https://huggingface-projects-docs-llms-txt.hf.space/hub/llms.txt)
 - [huggingface-projects-docs-llms-txt.hf.space](https://huggingface-projects-docs-llms-txt.hf.space/huggingface_hub/llms.txt)
 - [huggingface-projects-docs-llms-txt.hf.space](https://huggingface-projects-docs-llms-txt.hf.space/transformers/llms.txt)
+- [huginai.com](https://huginai.com/llms.txt)
 - [hyperframes.heygen.com (full)](https://hyperframes.heygen.com/llms-full.txt)
 - [hyperframes.heygen.com](https://hyperframes.heygen.com/llms.txt)
 - [hyperframes.studio](https://hyperframes.studio/llms.txt)
