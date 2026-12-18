@@ -995,6 +995,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [mcp.cleanaircaliber.com (full)](https://mcp.cleanaircaliber.com/llms-full.txt)
 - [mcp.watercaliber.com (full)](https://mcp.watercaliber.com/llms-full.txt)
 - [mcpguard-x402-api.vercel.app](https://mcpguard-x402-api.vercel.app/llms.txt)
+- [mdpantry.com (full)](https://mdpantry.com/llms-full.txt)
+- [mdpantry.com](https://mdpantry.com/llms.txt)
 - [me.ahshaikh.com](https://me.ahshaikh.com/llms.txt)
 - [mealdeal.ca](https://mealdeal.ca/llms.txt)
 - [mealprep-plans.pages.dev (full)](https://mealprep-plans.pages.dev/llms-full.txt)
