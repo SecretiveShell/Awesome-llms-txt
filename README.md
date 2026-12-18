@@ -789,6 +789,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [growthradar.app](https://growthradar.app/llms.txt)
 - [gruzdevv.ru (full)](https://gruzdevv.ru/llms-full.txt)
 - [gruzdevv.ru](https://gruzdevv.ru/llms.txt)
+- [gurbanisoul.com](https://gurbanisoul.com/llms.txt)
 - [hackerdb-agents.derrickb.workers.dev (full)](https://hackerdb-agents.derrickb.workers.dev/llms-full.txt)
 - [hackerdb-agents.derrickb.workers.dev](https://hackerdb-agents.derrickb.workers.dev/llms.txt)
 - [hailtrades.com (full)](https://hailtrades.com/llms-full.txt)
