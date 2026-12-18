@@ -49,6 +49,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [agentsready.dev](https://agentsready.dev/llms.txt)
 - [agentsvc.io (full)](https://agentsvc.io/llms-full.txt)
 - [agentsvc.io](https://agentsvc.io/llms.txt)
+- [agentvalley.dev (full)](https://agentvalley.dev/llms-full.txt)
+- [agentvalley.dev](https://agentvalley.dev/llms.txt)
 - [agentwalletindex.fyi](https://agentwalletindex.fyi/llms.txt)
 - [ahshaikh.com (full)](https://ahshaikh.com/llms-full.txt)
 - [ahshaikh.com](https://ahshaikh.com/llms.txt)
