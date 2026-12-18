@@ -1176,6 +1176,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [peeve.ai (full)](https://peeve.ai/llms-full.txt)
 - [peeve.ai](https://peeve.ai/llms.txt)
 - [peptideclinic.fyi](https://peptideclinic.fyi/llms.txt)
+- [peptidecompare.co (full)](https://peptidecompare.co/llms-full.txt)
 - [peptidecompare.co](https://peptidecompare.co/llms.txt)
 - [pepvault.app](https://pepvault.app/llms.txt)
 - [pereval.dev (full)](https://pereval.dev/llms-full.txt)
