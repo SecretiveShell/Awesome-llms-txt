@@ -1118,6 +1118,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [mimikflow.com](https://mimikflow.com/llms.txt)
 - [mimirwiki.com (full)](https://mimirwiki.com/llms-full.txt)
 - [mimirwiki.com](https://mimirwiki.com/llms.txt)
+- [minineo.com](https://minineo.com/llms.txt)
 - [mintlify.com (full)](https://mintlify.com/docs/llms-full.txt)
 - [mintlify.com](https://mintlify.com/docs/llms.txt)
 - [missouriinsuranceagencies.com](https://missouriinsuranceagencies.com/llms.txt)
