@@ -1290,6 +1290,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [satsforbots.com](https://satsforbots.com/llms.txt)
 - [scanyoursite.app (full)](https://scanyoursite.app/llms-full.txt)
 - [scanyoursite.app](https://scanyoursite.app/llms.txt)
+- [scraperfinder.com](https://scraperfinder.com/llms.txt)
 - [screenshotone.com (full)](https://screenshotone.com/docs/llms-full.txt)
 - [screenshotone.com](https://screenshotone.com/docs/llms.txt)
 - [scribase.com (full)](https://scribase.com/llms-full.txt)
