@@ -165,6 +165,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [bun.sh](https://bun.sh/llms.txt)
 - [burntop.dev](https://burntop.dev/llms.txt)
 - [cairnscale.uk](https://cairnscale.uk/llms.txt)
+- [canlah.ai (full)](https://canlah.ai/llms-full.txt)
+- [canlah.ai](https://canlah.ai/llms.txt)
 - [capy-world.com](https://capy-world.com/llms.txt)
 - [carejobs.now](https://carejobs.now/llms.txt)
 - [carlo.ai](https://carlo.ai/llms.txt)
