@@ -181,6 +181,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [citeable.eu (full)](https://citeable.eu/llms-full.txt)
 - [citeable.eu](https://citeable.eu/llms.txt)
 - [citedlens.com](https://citedlens.com/llms.txt)
+- [citedpulse.com (full)](https://citedpulse.com/llms-full.txt)
+- [citedpulse.com](https://citedpulse.com/llms.txt)
 - [citemark.io](https://citemark.io/llms.txt)
 - [citepulse.pro (full)](https://citepulse.pro/llms-full.txt)
 - [citepulse.pro](https://citepulse.pro/llms.txt)
