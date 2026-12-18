@@ -732,6 +732,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [elden-ring-name-generator.pages.dev](https://elden-ring-name-generator.pages.dev/llms.txt)
 - [elevenlabs.io (full)](https://elevenlabs.io/docs/llms-full.txt)
 - [elevenlabs.io](https://elevenlabs.io/docs/llms.txt)
+- [emailbench.dev](https://emailbench.dev/llms.txt)
 - [emailgic.com](https://emailgic.com/llms.txt)
 - [emoteloop.com (full)](https://emoteloop.com/llms-full.txt)
 - [emoteloop.com](https://emoteloop.com/llms.txt)
