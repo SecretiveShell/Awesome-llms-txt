@@ -1107,6 +1107,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [thereconnectioninstitute.com.au](https://thereconnectioninstitute.com.au/llms.txt)
 - [ticketsimplified.com (full)](https://ticketsimplified.com/llms-full.txt)
 - [ticketsimplified.com](https://ticketsimplified.com/llms.txt)
+- [tiktokapi.io](https://tiktokapi.io/llms.txt)
 - [tinker-ai.com (full)](https://tinker-ai.com/llms-full.txt)
 - [tinker-ai.com](https://tinker-ai.com/llms.txt)
 - [tipline.brainy.ae](https://tipline.brainy.ae/llms.txt)
