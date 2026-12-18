@@ -1136,6 +1136,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [papergraderpro.com](https://papergraderpro.com/llms.txt)
 - [paperjoy-studio.pages.dev (full)](https://paperjoy-studio.pages.dev/llms-full.txt)
 - [paperjoy-studio.pages.dev](https://paperjoy-studio.pages.dev/llms.txt)
+- [parcelpermit.com (full)](https://parcelpermit.com/llms-full.txt)
+- [parcelpermit.com](https://parcelpermit.com/llms.txt)
 - [partners.clickwise.net](https://partners.clickwise.net/llms.txt)
 - [party-printables-kit.pages.dev (full)](https://party-printables-kit.pages.dev/llms-full.txt)
 - [party-printables-kit.pages.dev](https://party-printables-kit.pages.dev/llms.txt)
