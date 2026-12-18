@@ -1393,6 +1393,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [sourcetier.com](https://sourcetier.com/llms.txt)
 - [spaceboy.ai (full)](https://spaceboy.ai/llms-full.txt)
 - [spaceboy.ai](https://spaceboy.ai/llms.txt)
+- [splitimagetolayers.com](https://splitimagetolayers.com/llms.txt)
 - [sponge.computer (full)](https://sponge.computer/llms-full.txt)
 - [sponge.computer](https://sponge.computer/llms.txt)
 - [sprytools.com](https://sprytools.com/llms.txt)
