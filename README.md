@@ -1083,6 +1083,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [mandarinrecall.com](https://mandarinrecall.com/llms.txt)
 - [manifest.ly (full)](https://manifest.ly/llms-full.txt)
 - [manifest.ly](https://manifest.ly/llms.txt)
+- [manye.cc (full)](https://manye.cc/llms-full.txt)
+- [manye.cc](https://manye.cc/llms.txt)
 - [maplebridge.io](https://maplebridge.io/llms.txt)
 - [markodenic.com (full)](https://markodenic.com/llms-full.txt)
 - [markodenic.com](https://markodenic.com/llms.txt)
