@@ -744,6 +744,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [geo-audit-c8g.pages.dev (full)](https://geo-audit-c8g.pages.dev/llms-full.txt)
 - [geo-audit-c8g.pages.dev](https://geo-audit-c8g.pages.dev/llms.txt)
 - [geo.aimmme.com](https://geo.aimmme.com/llms.txt)
+- [geo.donecove.com](https://geo.donecove.com/llms.txt)
 - [geo.workagentpro.com (full)](https://geo.workagentpro.com/llms-full.txt)
 - [geo.workagentpro.com](https://geo.workagentpro.com/llms.txt)
 - [geobuddy.co (full)](https://geobuddy.co/llms-full.txt)
