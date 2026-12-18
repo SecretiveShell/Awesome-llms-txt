@@ -707,6 +707,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [finhot.wangdada8208.xyz](https://finhot.wangdada8208.xyz/llms.txt)
 - [finlexicon.org (full)](https://finlexicon.org/llms-full.txt)
 - [finlexicon.org](https://finlexicon.org/llms.txt)
+- [firmy.ai](https://firmy.ai/llms.txt)
 - [firstsearch.ai (full)](https://firstsearch.ai/llms-full.txt)
 - [firstsearch.ai](https://firstsearch.ai/llms.txt)
 - [fix42.com](https://fix42.com/llms.txt)
