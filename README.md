@@ -1034,6 +1034,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [sigtech.com](https://sigtech.com/llms.txt)
 - [simpleverifier.com (full)](https://simpleverifier.com/llms-full.txt)
 - [simpleverifier.com](https://simpleverifier.com/llms.txt)
+- [simplyproxies.com](https://simplyproxies.com/llms.txt)
 - [sindacato.blackstardigitalstudio.com (full)](https://sindacato.blackstardigitalstudio.com/llms-full.txt)
 - [sindacato.blackstardigitalstudio.com](https://sindacato.blackstardigitalstudio.com/llms.txt)
 - [siteria.by](https://siteria.by/llms.txt)
