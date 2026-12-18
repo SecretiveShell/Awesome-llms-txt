@@ -969,6 +969,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [isimplifyme.com](https://isimplifyme.com/llms.txt)
 - [itinagents.fyi (full)](https://itinagents.fyi/llms-full.txt)
 - [itinagents.fyi](https://itinagents.fyi/llms.txt)
+- [jackpas23.github.io](https://jackpas23.github.io/pitstop/llms.txt)
 - [jalenbuilds.com](https://jalenbuilds.com/llms.txt)
 - [japanhandbook.jp (full)](https://japanhandbook.jp/llms-full.txt)
 - [japanhandbook.jp](https://japanhandbook.jp/llms.txt)
