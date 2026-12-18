@@ -793,6 +793,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [fix42.com](https://fix42.com/llms.txt)
 - [flarepanel.dev (full)](https://flarepanel.dev/llms-full.txt)
 - [flarepanel.dev](https://flarepanel.dev/llms.txt)
+- [flashalpha.com (full)](https://flashalpha.com/llms-full.txt)
+- [flashalpha.com](https://flashalpha.com/llms.txt)
 - [flatfile.com (full)](https://flatfile.com/docs/llms-full.txt)
 - [flatfile.com](https://flatfile.com/docs/llms.txt)
 - [flo-voice1.com](https://flo-voice1.com/llms.txt)
