@@ -1586,6 +1586,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [webentwickler.pro](https://webentwickler.pro/llms.txt)
 - [webkodingtheme.com](https://webkodingtheme.com/llms.txt)
 - [webmemo.ch](https://webmemo.ch/llms.txt)
+- [webplayguide.com](https://webplayguide.com/llms.txt)
 - [webrecorder.net](https://webrecorder.net/llms.txt)
 - [wedding-plan-2027.pages.dev (full)](https://wedding-plan-2027.pages.dev/llms-full.txt)
 - [wedding-plan-2027.pages.dev](https://wedding-plan-2027.pages.dev/llms.txt)
