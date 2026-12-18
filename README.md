@@ -717,6 +717,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [editimagetext.org](https://editimagetext.org/llms.txt)
 - [effecthub.net (full)](https://effecthub.net/llms-full.txt)
 - [effecthub.net](https://effecthub.net/llms.txt)
+- [egg9372000.github.io](https://egg9372000.github.io/geo-mcp-automation-toolkit/llms.txt)
 - [elden-ring-name-generator.pages.dev](https://elden-ring-name-generator.pages.dev/llms.txt)
 - [elevenlabs.io (full)](https://elevenlabs.io/docs/llms-full.txt)
 - [elevenlabs.io](https://elevenlabs.io/docs/llms.txt)
