@@ -1753,6 +1753,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.wellnessforaustin.com](https://www.wellnessforaustin.com/llms.txt)
 - [www.xfunnel.ai](https://www.xfunnel.ai/llms.txt)
 - [www.youthquake.it](https://www.youthquake.it/llms.txt)
+- [www.youtubetoolshub.com (full)](https://www.youtubetoolshub.com/llms-full.txt)
+- [www.youtubetoolshub.com](https://www.youtubetoolshub.com/llms.txt)
 - [www.zenml.io (full)](https://www.zenml.io/llms-full.txt)
 - [www.zenml.io](https://www.zenml.io/llms.txt)
 - [www.zycus.com](https://www.zycus.com/llms.txt)
