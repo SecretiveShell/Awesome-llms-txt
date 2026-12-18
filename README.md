@@ -1275,6 +1275,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [raw.githubusercontent.com (full)](https://raw.githubusercontent.com/openapi/openapi-llm-wiki/main/llms-full.txt)
 - [raw.githubusercontent.com (full)](https://raw.githubusercontent.com/raycast/extensions/refs/heads/gh-pages/llms-full.txt)
 - [raw.githubusercontent.com](https://raw.githubusercontent.com/arbazkhan971/fastjudge0/main/llms.txt)
+- [raw.githubusercontent.com](https://raw.githubusercontent.com/cannergtfo-commits/blazar-bot-chain/main/llms.txt)
 - [raw.githubusercontent.com](https://raw.githubusercontent.com/crackedngineer/iLoveGithub/refs/heads/master/llm.txt)
 - [raw.githubusercontent.com](https://raw.githubusercontent.com/malik-io/chrysalis-rsi/main/llms.txt)
 - [raw.githubusercontent.com](https://raw.githubusercontent.com/openapi/openapi-llm-wiki/main/llms.txt)
