@@ -1418,6 +1418,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [sindacato.blackstardigitalstudio.com (full)](https://sindacato.blackstardigitalstudio.com/llms-full.txt)
 - [sindacato.blackstardigitalstudio.com](https://sindacato.blackstardigitalstudio.com/llms.txt)
 - [sitebuilder.adcreator-ai.com](https://sitebuilder.adcreator-ai.com/llms.txt)
+- [siteready.marginnotes.me](https://siteready.marginnotes.me/llms.txt)
 - [siteria.by](https://siteria.by/llms.txt)
 - [sitespeak.ai](https://sitespeak.ai/llms.txt)
 - [sitewalkseo.com](https://sitewalkseo.com/llms.txt)
