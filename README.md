@@ -724,6 +724,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [evacalendar.app (full)](https://evacalendar.app/llms-full.txt)
 - [evacalendar.app](https://evacalendar.app/llms.txt)
 - [events.lat](https://events.lat/llms.txt)
+- [evlease.net (full)](https://evlease.net/llms-full.txt)
+- [evlease.net](https://evlease.net/llms.txt)
 - [examace.ca (full)](https://examace.ca/llms-full.txt)
 - [examace.ca](https://examace.ca/llms.txt)
 - [eyalsec.com (full)](https://eyalsec.com/llms-full.txt)
