@@ -1537,6 +1537,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [theirstack.com](https://theirstack.com/docs/llms.txt)
 - [thereconnectioninstitute.com.au (full)](https://thereconnectioninstitute.com.au/llms-full.txt)
 - [thereconnectioninstitute.com.au](https://thereconnectioninstitute.com.au/llms.txt)
+- [theseoagent.ai](https://www.theseoagent.ai/llms.txt)
 - [ticketsimplified.com (full)](https://ticketsimplified.com/llms-full.txt)
 - [ticketsimplified.com](https://ticketsimplified.com/llms.txt)
 - [tiktokapi.io](https://tiktokapi.io/llms.txt)
