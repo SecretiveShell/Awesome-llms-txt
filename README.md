@@ -987,6 +987,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [joineryui.com](https://joineryui.com/llms.txt)
 - [jord.in](https://jord.in/llms.txt)
 - [js.langchain.com](https://js.langchain.com/llms.txt)
+- [jumi-games.pages.dev](https://jumi-games.pages.dev/llms.txt)
 - [k7m4x2.tundfb.workers.dev](https://k7m4x2.tundfb.workers.dev/llms.txt)
 - [kakania.org (full)](https://kakania.org/llms-full.txt)
 - [kakania.org](https://kakania.org/llms.txt)
