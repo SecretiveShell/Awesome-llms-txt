@@ -1073,6 +1073,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [lugg.com](https://lugg.com/llms.txt)
 - [lumio.games (full)](https://lumio.games/llms-full.txt)
 - [lumio.games](https://lumio.games/llms.txt)
+- [luroa.ai (full)](https://luroa.ai/llms-full.txt)
+- [luroa.ai](https://luroa.ai/llms.txt)
 - [madebuyable.com](https://madebuyable.com/llms.txt)
 - [magento.watch (full)](https://magento.watch/llms-full.txt)
 - [magento.watch](https://magento.watch/llms.txt)
