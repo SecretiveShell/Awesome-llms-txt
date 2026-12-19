@@ -1016,6 +1016,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [l2calendar.com](https://l2calendar.com/llms.txt)
 - [lacuna.mergeinc.workers.dev](https://lacuna.mergeinc.workers.dev/llms.txt)
 - [langfuse.com](https://langfuse.com/llms.txt)
+- [lanovacrypto.com](https://lanovacrypto.com/llms.txt)
 - [laresult.ru](https://laresult.ru/llms.txt)
 - [latchkey.dev](https://latchkey.dev/llms.txt)
 - [ledger-and-loom.vercel.app (full)](https://ledger-and-loom.vercel.app/llms-full.txt)
