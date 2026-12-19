@@ -1806,6 +1806,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.rainbowkit.com (full)](https://www.rainbowkit.com/llms-full.txt)
 - [www.rainbowkit.com](https://www.rainbowkit.com/llms.txt)
 - [www.ranksper.com](https://www.ranksper.com/llms.txt)
+- [www.rawmodels.ai](https://www.rawmodels.ai/llms.txt)
 - [www.redfreaks.gr](https://www.redfreaks.gr/llms.txt)
 - [www.remotion.dev](https://www.remotion.dev/llms.txt)
 - [www.ripplesfromthewell.org](https://www.ripplesfromthewell.org/llms.txt)
