@@ -199,6 +199,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [brassperch.com](https://brassperch.com/llms.txt)
 - [brewpage.app (full)](https://brewpage.app/llms-full.txt)
 - [brewpage.app](https://brewpage.app/llms.txt)
+- [buyopenshop.com (full)](https://buyopenshop.com/llms-full.txt)
+- [buyopenshop.com](https://buyopenshop.com/llms.txt)
 - [buckybodycenter.com](https://buckybodycenter.com/llms.txt)
 - [buidlnow.com](https://buidlnow.com/llms.txt)
 - [buildstack.tier11.com (full)](https://buildstack.tier11.com/llms-full.txt)
