@@ -900,6 +900,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [healthvietnam.com](https://healthvietnam.com/llms.txt)
 - [hearthandlinepress.com (full)](https://hearthandlinepress.com/llms-full.txt)
 - [hearthandlinepress.com](https://hearthandlinepress.com/llms.txt)
+- [heijsen.nl](https://heijsen.nl/llms.txt)
 - [hellomatik.com](https://hellomatik.com/llms.txt)
 - [helmpages.com (full)](https://helmpages.com/llms-full.txt)
 - [helmpages.com](https://helmpages.com/llms.txt)
