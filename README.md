@@ -1079,6 +1079,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [makedimedimebaby.com (full)](https://makedimedimebaby.com/llms-full.txt)
 - [makedimedimebaby.com](https://makedimedimebaby.com/llms.txt)
 - [makojs.dev](https://makojs.dev/llms.txt)
+- [maltawordpress.com](https://maltawordpress.com/llms.txt)
 - [mandarinrecall.com (full)](https://mandarinrecall.com/llms-full.txt)
 - [mandarinrecall.com](https://mandarinrecall.com/llms.txt)
 - [manifest.ly (full)](https://manifest.ly/llms-full.txt)
