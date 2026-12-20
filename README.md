@@ -1777,6 +1777,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.mintense.com](https://www.mintense.com/llms.txt)
 - [www.mojebr.pl](https://www.mojebr.pl/llms.txt)
 - [www.moonrisemoment.com](https://www.moonrisemoment.com/llms.txt)
+- [www.mooncatcherwire.com](https://www.mooncatcherwire.com/llms.txt)
 - [www.mux.com (full)](https://www.mux.com/llms-full.txt)
 - [www.mux.com](https://www.mux.com/llms.txt)
 - [www.nitroserp.com](https://www.nitroserp.com/llms.txt)
