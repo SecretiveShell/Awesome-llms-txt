@@ -1617,6 +1617,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [vawe.dev (full)](https://vawe.dev/llms-full.txt)
 - [vawe.dev](https://vawe.dev/llms.txt)
 - [vedacarrier.com](https://vedacarrier.com/llms.txt)
+- [velaagentworks-bot.github.io](https://velaagentworks-bot.github.io/llms.txt)
 - [vertoai.it (full)](https://vertoai.it/llms-full.txt)
 - [vertoai.it](https://vertoai.it/llms.txt)
 - [vibekit.bot](https://vibekit.bot/llms.txt)
