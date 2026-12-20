@@ -711,6 +711,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [doulas.fyi](https://doulas.fyi/llms.txt)
 - [douni.one (full)](https://douni.one/llms-full.txt)
 - [douni.one](https://douni.one/llms.txt)
+- [dourensystems.com (full)](https://dourensystems.com/llms-full.txt)
+- [dourensystems.com](https://dourensystems.com/llms.txt)
 - [dow4db.wiki (full)](https://dow4db.wiki/llms-full.txt)
 - [dow4db.wiki](https://dow4db.wiki/llms.txt)
 - [draconer.com (full)](https://draconer.com/llms-full.txt)
