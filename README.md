@@ -867,6 +867,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [ghostpinelabs.si](https://ghostpinelabs.si/llms.txt)
 - [github.com](https://github.com/SecretiveShell/MCP-llms-txt)
 - [glaforge.dev (full)](https://glaforge.dev/llms-full.txt)
+- [glittr.nl](https://glittr.nl/llms.txt)
 - [global-chat.io (full)](https://global-chat.io/llms-full.txt)
 - [global-chat.io](https://global-chat.io/llms.txt)
 - [globaltaxatlas.org (full)](https://globaltaxatlas.org/llms-full.txt)
