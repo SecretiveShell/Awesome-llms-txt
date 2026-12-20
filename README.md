@@ -1596,6 +1596,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [universalcommerceprotocol.blog](https://universalcommerceprotocol.blog/llms.txt)
 - [unlocksaas.com (full)](https://unlocksaas.com/llms-full.txt)
 - [unlocksaas.com](https://unlocksaas.com/llms.txt)
+- [unterm.app (full)](https://unterm.app/llms-full.txt)
+- [unterm.app](https://unterm.app/llms.txt)
 - [upcgen.com (full)](https://upcgen.com/llms-full.txt)
 - [upcgen.com](https://upcgen.com/llms.txt)
 - [upstash.com (full)](https://upstash.com/docs/llms-full.txt)
