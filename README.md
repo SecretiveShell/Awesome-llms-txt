@@ -1655,6 +1655,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [webmemo.ch](https://webmemo.ch/llms.txt)
 - [webplayguide.com](https://webplayguide.com/llms.txt)
 - [webrecorder.net](https://webrecorder.net/llms.txt)
+- [whoisagent.io (full)](https://whoisagent.io/llms-full.txt)
+- [whoisagent.io](https://whoisagent.io/llms.txt)
 - [wedding-plan-2027.pages.dev (full)](https://wedding-plan-2027.pages.dev/llms-full.txt)
 - [wedding-plan-2027.pages.dev](https://wedding-plan-2027.pages.dev/llms.txt)
 - [wholiesmore.com](https://wholiesmore.com/llms.txt)
