@@ -135,6 +135,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [arcadelab.ai](https://arcadelab.ai/llms.txt)
 - [arcounselingandwellness.com](https://arcounselingandwellness.com/llms.txt)
 - [arenda-sovremen.ru](https://arenda-sovremen.ru/llms.txt)
+- [arkhasfeen.com](https://arkhasfeen.com/llms.txt)
 - [assesswiki.com (full)](https://assesswiki.com/llms-full.txt)
 - [assesswiki.com](https://assesswiki.com/llms.txt)
 - [ast-grep.github.io (full)](https://ast-grep.github.io/llms-full.txt)
