@@ -812,6 +812,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [foundplay.io](https://foundplay.io/llms.txt)
 - [freellmapihub.com (full)](https://freellmapihub.com/llms-full.txt)
 - [freellmapihub.com](https://freellmapihub.com/llms.txt)
+- [freetranscriptgenerator.pages.dev](https://freetranscriptgenerator.pages.dev/llms.txt)
 - [french4pr.com](https://french4pr.com/llms.txt)
 - [frontmatter.codes](https://frontmatter.codes/llms.txt)
 - [ftl.holosol.xyz (full)](https://ftl.holosol.xyz/llms-full.txt)
