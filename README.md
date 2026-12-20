@@ -643,6 +643,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [docs.stripe.com](https://docs.stripe.com/llms.txt)
 - [docs.sunoapi.com](https://docs.sunoapi.com/llms.txt)
 - [docs.synthetix.io](https://docs.synthetix.io/llms.txt)
+- [docs.taskade.com (full)](https://docs.taskade.com/llms-full.txt)
+- [docs.taskade.com](https://docs.taskade.com/llms.txt)
 - [docs.tavus.io (full)](https://docs.tavus.io/llms-full.txt)
 - [docs.tavus.io](https://docs.tavus.io/llms.txt)
 - [docs.tryvital.io (full)](https://docs.tryvital.io/llms-full.txt)
