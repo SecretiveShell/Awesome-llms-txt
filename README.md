@@ -1175,6 +1175,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [navi-lang.org](https://navi-lang.org/llms.txt)
 - [neuronup.com](https://neuronup.com/llms.txt)
 - [neverapply.co](https://neverapply.co/llms.txt)
+- [neverupload.ai](https://neverupload.ai/llms.txt)
 - [newgensvet.ru](https://newgensvet.ru/llms.txt)
 - [newruntime.com (full)](https://newruntime.com/llms-full.txt)
 - [newruntime.com](https://newruntime.com/llms.txt)
