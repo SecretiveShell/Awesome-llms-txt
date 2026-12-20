@@ -832,6 +832,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [galaxy.ai](https://galaxy.ai/llms.txt)
 - [gandr.ai](https://gandr.ai/llms.txt)
 - [gate.odilelabs.com](https://gate.odilelabs.com/llms.txt)
+- [genesis-x402-edge.dextermos-485.workers.dev](https://genesis-x402-edge.dextermos-485.workers.dev/llms.txt)
 - [geo-audit-c8g.pages.dev (full)](https://geo-audit-c8g.pages.dev/llms-full.txt)
 - [geo-audit-c8g.pages.dev](https://geo-audit-c8g.pages.dev/llms.txt)
 - [geo.aimmme.com](https://geo.aimmme.com/llms.txt)
