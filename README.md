@@ -308,6 +308,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [dejanmarkovic.com (full)](https://dejanmarkovic.com/llms-full.txt)
 - [dejanmarkovic.com](https://dejanmarkovic.com/llms.txt)
 - [dekomaer.com](https://dekomaer.com/llms.txt)
+- [deliverynote.io](https://deliverynote.io/llms.txt)
 - [demotime.elio.dev](https://demotime.elio.dev/llms.txt)
 - [deployedbyai.com](https://deployedbyai.com/llms.txt)
 - [depthmapai.com](https://depthmapai.com/llms.txt)
