@@ -1666,6 +1666,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [wiki.soapbox.community](https://wiki.soapbox.community/llms.txt)
 - [windmill.markets](https://windmill.markets/llms.txt)
 - [wine.equipment](https://wine.equipment/llms.txt)
+- [winterarccontract.com](https://winterarccontract.com/llms.txt)
 - [witness.melek.salon](https://witness.melek.salon/llms.txt)
 - [wordlift.io](https://wordlift.io/llms.txt)
 - [wordmeasure.com (full)](https://wordmeasure.com/llms-full.txt)
