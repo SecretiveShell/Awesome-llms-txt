@@ -158,6 +158,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [axiom.co (full)](https://axiom.co/docs/llms-full.txt)
 - [axiom.co](https://axiom.co/docs/llms.txt)
 - [ay-worldcup2026.zeabur.app](https://ay-worldcup2026.zeabur.app/llms.txt)
+- [b2binfluencer.marketing](https://b2binfluencer.marketing/llms.txt)
 - [babyduet.com](https://babyduet.com/llms.txt)
 - [backmesh.com](https://backmesh.com/llms.txt)
 - [balance0014.github.io (full)](https://balance0014.github.io/post-quantum-blockchains/llms-full.txt)
