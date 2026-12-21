@@ -966,6 +966,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [ipvolt.com](https://ipvolt.com/llms.txt)
 - [iqboatlifts.com (full)](https://iqboatlifts.com/llms-full.txt)
 - [iqboatlifts.com](https://iqboatlifts.com/llms.txt)
+- [isgudtek.github.io/databrokers1](https://isgudtek.github.io/databrokers1/llms.txt)
 - [isimplifyme.com](https://isimplifyme.com/llms.txt)
 - [itinagents.fyi (full)](https://itinagents.fyi/llms-full.txt)
 - [itinagents.fyi](https://itinagents.fyi/llms.txt)
