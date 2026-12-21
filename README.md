@@ -1631,6 +1631,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [vifont.wiki (full)](https://vifont.wiki/llms-full.txt)
 - [vifont.wiki](https://vifont.wiki/llms.txt)
 - [visibilityapi.com](https://visibilityapi.com/llms.txt)
+- [visualmade.ai (full)](https://visualmade.ai/llms-full.txt)
+- [visualmade.ai](https://visualmade.ai/llms.txt)
 - [vn-vps-ai.earnviral.com (full)](https://vn-vps-ai.earnviral.com/llms-full.txt)
 - [vn-vps-ai.earnviral.com](https://vn-vps-ai.earnviral.com/llms.txt)
 - [volsurfacedesk.com (full)](https://volsurfacedesk.com/llms-full.txt)
