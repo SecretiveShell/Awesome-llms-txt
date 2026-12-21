@@ -1416,6 +1416,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [sevensinstest.wiki](https://sevensinstest.wiki/llms.txt)
 - [shager.ai (full)](https://shager.ai/llms-full.txt)
 - [shager.ai](https://shager.ai/llms.txt)
+- [sheydin.com (full)](https://sheydin.com/llms-full.txt)
+- [sheydin.com](https://sheydin.com/llms.txt)
 - [shooteratlas.com](https://shooteratlas.com/llms.txt)
 - [shortlistedyet.com](https://shortlistedyet.com/llms.txt)
 - [showmecleannwa.com](https://showmecleannwa.com/llms.txt)
