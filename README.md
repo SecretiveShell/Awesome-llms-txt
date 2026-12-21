@@ -1904,6 +1904,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [zeusai.pro (full)](https://zeusai.pro/llms-full.txt)
 - [zeusai.pro](https://zeusai.pro/llms.txt)
 - [zl1.top](https://zl1.top/llms.txt)
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 ## Directories
 
