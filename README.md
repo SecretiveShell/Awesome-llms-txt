@@ -221,6 +221,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [cdn.popsmash.com](https://cdn.popsmash.com/llms.txt)
 - [chakra-ui.com (full)](https://chakra-ui.com/llms-full.txt)
 - [chakra-ui.com](https://chakra-ui.com/llms.txt)
+- [challengecontract.com](https://challengecontract.com/llms.txt)
 - [charles-migaud.fr](https://charles-migaud.fr/llms.txt)
 - [checkedpromo.com](https://checkedpromo.com/llms.txt)
 - [chroma-cdn.chromaaudio.workers.dev (full)](https://chroma-cdn.chromaaudio.workers.dev/llms-full.txt)
