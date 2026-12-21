@@ -4,6 +4,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 
 - [0xpi.com](https://0xpi.com/llms.txt)
 - [18holestohome.com](https://18holestohome.com/llms.txt)
+- [1club.ai](https://1club.ai/llms.txt)
+- [1club.me](https://1club.me/llms.txt)
 - [212medya.com.tr (full)](https://212medya.com.tr/llms-full.txt)
 - [212medya.com.tr](https://212medya.com.tr/llms.txt)
 - [313automations.com](https://313automations.com/llms.txt)
