@@ -182,6 +182,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [blocklottos.com](https://blocklottos.com/llms.txt)
 - [blog.calendarscripts.info](https://blog.calendarscripts.info/llms.txt)
 - [blog.coreon.build](https://blog.coreon.build/llms.txt)
+- [blog.lumio.games (full)](https://blog.lumio.games/llms-full.txt)
+- [blog.lumio.games](https://blog.lumio.games/llms.txt)
 - [blog.pacificcert.com](https://blog.pacificcert.com/llms.txt)
 - [blog.pics.io](https://blog.pics.io/static/llms.txt)
 - [blog.teraren.com](https://blog.teraren.com/llms.txt)
