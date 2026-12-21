@@ -1257,6 +1257,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [petcare-planner.pages.dev (full)](https://petcare-planner.pages.dev/llms-full.txt)
 - [petcare-planner.pages.dev](https://petcare-planner.pages.dev/llms.txt)
 - [petcremation.fyi](https://petcremation.fyi/llms.txt)
+- [physmatlab.com (full)](https://physmatlab.com/llms-full.txt)
+- [physmatlab.com](https://physmatlab.com/llms.txt)
 - [pictograph.io (full)](https://pictograph.io/docs/llms-full.txt)
 - [pictograph.io](https://pictograph.io/llms.txt)
 - [pilotprotocol.network](https://pilotprotocol.network/llms.txt)
