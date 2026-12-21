@@ -1031,6 +1031,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [likec4.dev](https://likec4.dev/llms.txt)
 - [lilytoursmizoram.in](https://lilytoursmizoram.in/llms.txt)
 - [linan.lapla.si](https://linan.lapla.si/llms.txt)
+- [listvaro.com](https://listvaro.com/llms.txt)
 - [litdb.dev (full)](https://litdb.dev/llms-full.txt)
 - [litdb.dev](https://litdb.dev/llms.txt)
 - [liveblocks.io (full)](https://liveblocks.io/llms-full.txt)
