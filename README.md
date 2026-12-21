@@ -1409,6 +1409,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [sempite.com](https://sempite.com/llms.txt)
 - [send21.io (full)](https://send21.io/llms-full.txt)
 - [send21.io](https://send21.io/llms.txt)
+- [seo.xylzy.top](https://seo.xylzy.top/llms.txt)
 - [seolevante.com](https://seolevante.com/llms.txt)
 - [seonix.ai (full)](https://seonix.ai/llms-full.txt)
 - [seonix.ai](https://seonix.ai/llms.txt)
