@@ -26,6 +26,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [adsbravo.com](https://adsbravo.com/llms.txt)
 - [aeofootnotes.com (full)](https://aeofootnotes.com/llms-full.txt)
 - [aeofootnotes.com](https://aeofootnotes.com/llms.txt)
+- [afterpromptapp.com (full)](https://afterpromptapp.com/llms-full.txt)
+- [afterpromptapp.com](https://afterpromptapp.com/llms.txt)
 - [agenfora.com](https://agenfora.com/llms.txt)
 - [agent.contextlm.top](https://agent.contextlm.top/llms.txt)
 - [agentex-production-91a8305d.up.railway.app](https://agentex-production-91a8305d.up.railway.app/llms.txt)
