@@ -1814,6 +1814,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.sarhaangulati.com](https://www.sarhaangulati.com/llms.txt)
 - [www.scrapeunblocker.com](https://www.scrapeunblocker.com/llms.txt)
 - [www.sedigital.es](https://www.sedigital.es/llms.txt)
+- [www.seeles.ai](https://www.seeles.ai/llms.txt)
 - [www.seokaos.com](https://www.seokaos.com/llms.txt)
 - [www.sherlockdomains.com (full)](https://www.sherlockdomains.com/llms-full.txt)
 - [www.sherlockdomains.com](https://www.sherlockdomains.com/llms.txt)
