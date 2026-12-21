@@ -1900,6 +1900,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [zadely.com](https://zadely.com/llms.txt)
 - [zambo.dev](https://zambo.dev/llms.txt)
 - [zbrain.ai](https://zbrain.ai/llms.txt)
+- [zecblock.com (full)](https://zecblock.com/llms-full.txt)
+- [zecblock.com](https://zecblock.com/llms.txt)
 - [zenlesscodes.com](https://zenlesscodes.com/llms.txt)
 - [zeusai.pro (full)](https://zeusai.pro/llms-full.txt)
 - [zeusai.pro](https://zeusai.pro/llms.txt)
