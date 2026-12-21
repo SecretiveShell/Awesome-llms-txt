@@ -1667,6 +1667,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [windmill.markets](https://windmill.markets/llms.txt)
 - [wine.equipment](https://wine.equipment/llms.txt)
 - [witness.melek.salon](https://witness.melek.salon/llms.txt)
+- [wladlenvk-crypto.github.io/koncepciya-razvitiya (full)](https://wladlenvk-crypto.github.io/koncepciya-razvitiya/llms-full.txt)
+- [wladlenvk-crypto.github.io/koncepciya-razvitiya](https://wladlenvk-crypto.github.io/koncepciya-razvitiya/llms.txt)
 - [wordlift.io](https://wordlift.io/llms.txt)
 - [wordmeasure.com (full)](https://wordmeasure.com/llms-full.txt)
 - [wordmeasure.com](https://wordmeasure.com/llms.txt)
