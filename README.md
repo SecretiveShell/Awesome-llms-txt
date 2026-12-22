@@ -1183,6 +1183,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [nftvenueledger.com (full)](https://nftvenueledger.com/llms-full.txt)
 - [nftvenueledger.com](https://nftvenueledger.com/llms.txt)
 - [nicheradar.lumorb.com](https://nicheradar.lumorb.com/llms.txt)
+- [nile.app](https://nile.app/llms.txt)
+- [nile.app (full)](https://nile.app/llms-full.txt)
 - [nohumans.xyz (full)](https://nohumans.xyz/llms-full.txt)
 - [nohumans.xyz](https://nohumans.xyz/llms.txt)
 - [noozra.com](https://noozra.com/llms.txt)
