@@ -1171,6 +1171,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [nahual.toltek.mx (full)](https://nahual.toltek.mx/llms-full.txt)
 - [nahual.toltek.mx](https://nahual.toltek.mx/llms.txt)
 - [namesale.store](https://namesale.store/llms.txt)
+- [nano-gpt.com (full)](https://nano-gpt.com/llms-full.txt)
+- [nano-gpt.com](https://nano-gpt.com/llms.txt)
 - [navi-lang.org (full)](https://navi-lang.org/llms-full.txt)
 - [navi-lang.org](https://navi-lang.org/llms.txt)
 - [neuronup.com](https://neuronup.com/llms.txt)
