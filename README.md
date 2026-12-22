@@ -167,6 +167,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [bar-sis.com](https://bar-sis.com/llms.txt)
 - [barowatch.com](https://barowatch.com/llms.txt)
 - [bedcarto-wq.github.io](https://bedcarto-wq.github.io/iskra-gigachat-bot/llms.txt)
+- [beehosting.pro (full)](https://beehosting.pro/llms-full.txt)
+- [beehosting.pro](https://beehosting.pro/llms.txt)
 - [bestax.io (full)](https://bestax.io/llms-full.txt)
 - [bestax.io](https://bestax.io/llms.txt)
 - [bestdaily.games](https://bestdaily.games/llms.txt)
