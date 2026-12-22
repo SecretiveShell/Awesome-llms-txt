@@ -1682,6 +1682,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.abuzzhive.com](https://www.abuzzhive.com/llms.txt)
 - [www.activepieces.com (full)](https://www.activepieces.com/docs/llms-full.txt)
 - [www.activepieces.com](https://www.activepieces.com/docs/llms.txt)
+- [www.adspy.sh (full)](https://www.adspy.sh/llms-full.txt)
+- [www.adspy.sh](https://www.adspy.sh/llms.txt)
 - [www.aerospacedomain.com](https://www.aerospacedomain.com/llms.txt)
 - [www.agentrail.co](https://www.agentrail.co/llms.txt)
 - [www.agiodigital.com (full)](https://www.agiodigital.com/llms-full.txt)
