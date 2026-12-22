@@ -72,6 +72,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [aiagentdir.com](https://aiagentdir.com/llms.txt)
 - [aibenchmarkindex.com (full)](https://aibenchmarkindex.com/llms-full.txt)
 - [aibenchmarkindex.com](https://aibenchmarkindex.com/llms.txt)
+- [aibio.site](https://aibio.site/llms.txt)
 - [aicharts.io](https://aicharts.io/llms.txt)
 - [aidevboard.com](https://aidevboard.com/llms.txt)
 - [aifruit.app](https://aifruit.app/llms.txt)
