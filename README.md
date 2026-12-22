@@ -896,6 +896,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [hangamasterpiece.com](https://hangamasterpiece.com/llms.txt)
 - [hannes-software.com (full)](https://hannes-software.com/llms-full.txt)
 - [hannes-software.com](https://hannes-software.com/llms.txt)
+- [hard.fyi](https://hard.fyi/llms.txt)
 - [healthvietnam.com (full)](https://healthvietnam.com/llms-full.txt)
 - [healthvietnam.com](https://healthvietnam.com/llms.txt)
 - [hearthandlinepress.com (full)](https://hearthandlinepress.com/llms-full.txt)
