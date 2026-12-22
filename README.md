@@ -1912,3 +1912,5 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [llmstxt.site](https://llmstxt.site)
 - [AI Product Index](https://index.percall.dev/llms.txt)
 - [CheckScore.ai](https://checkscore.ai/llms.txt)
+- [medvertical.com (full)](https://medvertical.com/llms-full.txt)
+- [medvertical.com](https://medvertical.com/llms.txt)
