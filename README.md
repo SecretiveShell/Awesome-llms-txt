@@ -843,6 +843,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [geokit.site (full)](https://geokit.site/llms-full.txt)
 - [geokit.site](https://geokit.site/llms.txt)
 - [geoprompttracker.com](https://geoprompttracker.com/llms.txt)
+- [geordy.ai](https://geordy.ai/llms.txt)
 - [geoready.dev (full)](https://geoready.dev/llms-full.txt)
 - [geoready.dev](https://geoready.dev/llms.txt)
 - [geotoolkitai.com](https://geotoolkitai.com/llms.txt)
