@@ -132,6 +132,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [apptierlist.com (full)](https://apptierlist.com/llms-full.txt)
 - [apptierlist.com](https://apptierlist.com/llms.txt)
 - [appzung.com](https://appzung.com/llms.txt)
+- [arabyhost.com (full)](https://arabyhost.com/llms-full.txt)
+- [arabyhost.com](https://arabyhost.com/llms.txt)
 - [arcadelab.ai](https://arcadelab.ai/llms.txt)
 - [arcounselingandwellness.com](https://arcounselingandwellness.com/llms.txt)
 - [arenda-sovremen.ru](https://arenda-sovremen.ru/llms.txt)
