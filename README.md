@@ -1361,6 +1361,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [renownly.org](https://renownly.org/llms.txt)
 - [replicachina.com (full)](https://replicachina.com/llms-full.txt)
 - [replicachina.com](https://replicachina.com/llms.txt)
+- [repositorystandards.com](https://repositorystandards.com/llms.txt)
 - [resend.com (full)](https://resend.com/docs/llms-full.txt)
 - [resend.com](https://resend.com/docs/llms.txt)
 - [restosignals.com (full)](https://restosignals.com/llms-full.txt)
