@@ -1136,6 +1136,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [modelcontextprotocol.io](https://modelcontextprotocol.io/llms.txt)
 - [modelmoot.com (full)](https://modelmoot.com/llms-full.txt)
 - [modelmoot.com](https://modelmoot.com/llms.txt)
+- [modernmindset.nl](https://modernmindset.nl/llms.txt)
 - [mojeterminy.pl](https://mojeterminy.pl/llms.txt)
 - [mona.academy](https://mona.academy/llms.txt)
 - [mona.media](https://mona.media/llms.txt)
