@@ -1357,6 +1357,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [regtechcodex.org (full)](https://regtechcodex.org/llms-full.txt)
 - [regtechcodex.org](https://regtechcodex.org/llms.txt)
 - [remult.dev](https://remult.dev/llms.txt)
+- [remmap.com (full)](https://remmap.com/llms-full.txt)
+- [remmap.com](https://remmap.com/llms.txt)
 - [renobrief.com](https://renobrief.com/llms.txt)
 - [renownly.org](https://renownly.org/llms.txt)
 - [replicachina.com (full)](https://replicachina.com/llms-full.txt)
