@@ -1202,6 +1202,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [odilelabs.com](https://odilelabs.com/llms.txt)
 - [offshorefirmledger.com (full)](https://offshorefirmledger.com/llms-full.txt)
 - [offshorefirmledger.com](https://offshorefirmledger.com/llms.txt)
+- [oh-damn.com](https://www.oh-damn.com/llms.txt)
 - [onagents.org](https://onagents.org/llms.txt)
 - [onevcat.com](https://onevcat.com/llms.txt)
 - [onlywanggg.github.io](https://onlywanggg.github.io/ai-dev-radar/llms.txt)
