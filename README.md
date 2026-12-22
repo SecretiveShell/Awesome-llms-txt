@@ -1535,6 +1535,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [thehivenet.web.app](https://thehivenet.web.app/llms.txt)
 - [theirstack.com (full)](https://theirstack.com/docs/llms-full.txt)
 - [theirstack.com](https://theirstack.com/docs/llms.txt)
+- [thelocalswell.com (full)](https://thelocalswell.com/llms-full.txt)
+- [thelocalswell.com](https://thelocalswell.com/llms.txt)
 - [thereconnectioninstitute.com.au (full)](https://thereconnectioninstitute.com.au/llms-full.txt)
 - [thereconnectioninstitute.com.au](https://thereconnectioninstitute.com.au/llms.txt)
 - [ticketsimplified.com (full)](https://ticketsimplified.com/llms-full.txt)
