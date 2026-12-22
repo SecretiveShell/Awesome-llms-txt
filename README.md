@@ -106,6 +106,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [anglecue.app](https://anglecue.app/llms.txt)
 - [animecrusadersdb.wiki (full)](https://animecrusadersdb.wiki/llms-full.txt)
 - [animecrusadersdb.wiki](https://animecrusadersdb.wiki/llms.txt)
+- [anriku.com](https://anriku.com/llms.txt)
 - [anti-ai-startup-envguard.onrender.com](https://anti-ai-startup-envguard.onrender.com/llms.txt)
 - [apaccapitalbrief.com (full)](https://apaccapitalbrief.com/llms-full.txt)
 - [apaccapitalbrief.com](https://apaccapitalbrief.com/llms.txt)
