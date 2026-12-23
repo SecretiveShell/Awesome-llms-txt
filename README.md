@@ -1417,6 +1417,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [shager.ai (full)](https://shager.ai/llms-full.txt)
 - [shager.ai](https://shager.ai/llms.txt)
 - [shooteratlas.com](https://shooteratlas.com/llms.txt)
+- [shopwithin.co](https://shopwithin.co/llms.txt)
 - [shortlistedyet.com](https://shortlistedyet.com/llms.txt)
 - [showmecleannwa.com](https://showmecleannwa.com/llms.txt)
 - [showsinai.com](https://showsinai.com/llms.txt)
