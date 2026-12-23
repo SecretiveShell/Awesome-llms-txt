@@ -1143,6 +1143,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [monapay.vn](https://monapay.vn/llms.txt)
 - [monmetierfaceia.github.io](https://monmetierfaceia.github.io/palabre/llms.txt)
 - [monsterui.answer.ai](https://monsterui.answer.ai/llms.txt)
+- [moot.fyi](https://moot.fyi/llms.txt)
 - [movehealth.me](https://movehealth.me/llms.txt)
 - [moving-day-planner.pages.dev (full)](https://moving-day-planner.pages.dev/llms-full.txt)
 - [moving-day-planner.pages.dev](https://moving-day-planner.pages.dev/llms.txt)
