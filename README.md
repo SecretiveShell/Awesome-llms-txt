@@ -1084,6 +1084,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [manifest.ly (full)](https://manifest.ly/llms-full.txt)
 - [manifest.ly](https://manifest.ly/llms.txt)
 - [maplebridge.io](https://maplebridge.io/llms.txt)
+- [mappostergenerator.com](https://mappostergenerator.com/llms.txt)
 - [markodenic.com (full)](https://markodenic.com/llms-full.txt)
 - [markodenic.com](https://markodenic.com/llms.txt)
 - [marly.studio](https://marly.studio/llms.txt)
