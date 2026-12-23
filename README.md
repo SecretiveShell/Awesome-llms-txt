@@ -270,6 +270,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [crawlcheck.io](https://crawlcheck.io/llms.txt)
 - [crawlgraph.com (full)](https://crawlgraph.com/llms-full.txt)
 - [crawlgraph.com](https://crawlgraph.com/llms.txt)
+- [crawlpass-eta.vercel.app](https://crawlpass-eta.vercel.app/llms.txt)
 - [crawlwise.dev (full)](https://crawlwise.dev/llms-full.txt)
 - [crawlwise.dev](https://crawlwise.dev/llms.txt)
 - [creditunions.fyi](https://creditunions.fyi/llms.txt)
