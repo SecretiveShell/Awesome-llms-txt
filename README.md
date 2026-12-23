@@ -1008,6 +1008,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [komaandink.com](https://komaandink.com/llms.txt)
 - [konstruction.ca (full)](https://konstruction.ca/llms-full.txt)
 - [konstruction.ca](https://konstruction.ca/llms.txt)
+- [kui.tszones.com (full)](https://kui.tszones.com/llms-full.txt)
+- [kui.tszones.com](https://kui.tszones.com/llms.txt)
 - [kumo.productions](https://kumo.productions/llms.txt)
 - [kunavo.com](https://kunavo.com/llms.txt)
 - [kuraberu.miu1201.com (full)](https://kuraberu.miu1201.com/llms-full.txt)
