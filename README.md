@@ -1352,6 +1352,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [realityshiftingtech.com](https://realityshiftingtech.com/llms.txt)
 - [realtest.org (full)](https://realtest.org/llms-full.txt)
 - [realtest.org](https://realtest.org/llms.txt)
+- [realtorsmatch.com (full)](https://realtorsmatch.com/llms-full.txt)
+- [realtorsmatch.com](https://realtorsmatch.com/llms.txt)
 - [receivemail.dev](https://receivemail.dev/llms.txt)
 - [recipeforagents.com](https://recipeforagents.com/llms.txt)
 - [regtechcodex.org (full)](https://regtechcodex.org/llms-full.txt)
