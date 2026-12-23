@@ -909,6 +909,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [herd.garden (full)](https://herd.garden/llms-full.txt)
 - [herd.garden](https://herd.garden/llms.txt)
 - [heritagehardwoodfloors.thatwebhostingguy.com](https://heritagehardwoodfloors.thatwebhostingguy.com/llms.txt)
+- [heroui-editor.tszones.com (full)](https://heroui-editor.tszones.com/llms-full.txt)
+- [heroui-editor.tszones.com](https://heroui-editor.tszones.com/llms.txt)
 - [heyresearch.xyz](https://heyresearch.xyz/llms.txt)
 - [himalayas.app](https://himalayas.app/llms.txt)
 - [hirelayer.co (full)](https://hirelayer.co/llms-full.txt)
