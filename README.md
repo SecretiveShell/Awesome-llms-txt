@@ -177,6 +177,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [bitlanglang.com](https://bitlanglang.com/llms.txt)
 - [bits-ui.com](https://bits-ui.com/llms.txt)
 - [bjjgraph.org](https://bjjgraph.org/llms.txt)
+- [bklit.com (full)](https://bklit.com/llms-full.txt)
+- [bklit.com](https://bklit.com/llms.txt)
 - [blazephoenix.xyz (full)](https://blazephoenix.xyz/llms-full.txt)
 - [blazephoenix.xyz](https://blazephoenix.xyz/llms.txt)
 - [blocklottos.com](https://blocklottos.com/llms.txt)
