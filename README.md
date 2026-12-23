@@ -101,6 +101,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [altyst.ai](https://altyst.ai/llms.txt)
 - [americasfirmledger.com (full)](https://americasfirmledger.com/llms-full.txt)
 - [americasfirmledger.com](https://americasfirmledger.com/llms.txt)
+- [amipretty.org](https://amipretty.org/llms.txt)
 - [angelclock.com (full)](https://angelclock.com/llms-full.txt)
 - [angelclock.com](https://angelclock.com/llms.txt)
 - [anglecue.app](https://anglecue.app/llms.txt)
