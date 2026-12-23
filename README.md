@@ -1763,6 +1763,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.leadsets.ai (full)](https://www.leadsets.ai/llms-full.txt)
 - [www.leadsets.ai](https://www.leadsets.ai/llms.txt)
 - [www.liblab.com](https://www.liblab.com/llms.txt)
+- [www.limit.ro](https://www.limit.ro/llms.txt)
 - [www.listennotes.com](https://www.listennotes.com/llms.txt)
 - [www.londonagentic.net](https://www.londonagentic.net/llms.txt)
 - [www.manifest.ly](https://www.manifest.ly/llms.txt)
