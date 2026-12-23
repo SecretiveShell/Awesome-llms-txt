@@ -200,7 +200,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [brewpage.app (full)](https://brewpage.app/llms-full.txt)
 - [brewpage.app](https://brewpage.app/llms.txt)
 - [buckybodycenter.com](https://buckybodycenter.com/llms.txt)
-- [buidlnow.com](https://buidlnow.com/llms.txt)
+- [buidl.pzza.works](https://buidl.pzza.works/llms.txt)
 - [buildstack.tier11.com (full)](https://buildstack.tier11.com/llms-full.txt)
 - [buildstack.tier11.com](https://buildstack.tier11.com/llms.txt)
 - [builtwith.com](https://builtwith.com/llms.txt)
