@@ -1259,6 +1259,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [petcremation.fyi](https://petcremation.fyi/llms.txt)
 - [pictograph.io (full)](https://pictograph.io/docs/llms-full.txt)
 - [pictograph.io](https://pictograph.io/llms.txt)
+- [pilotdeck.co](https://pilotdeck.co/llms.txt)
 - [pilotprotocol.network](https://pilotprotocol.network/llms.txt)
 - [pinnfeed.io (full)](https://pinnfeed.io/llms-full.txt)
 - [pinnfeed.io](https://pinnfeed.io/llms.txt)
