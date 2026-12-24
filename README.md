@@ -286,6 +286,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [custombookpress.com](https://custombookpress.com/llms.txt)
 - [cv.ryoppippi.com (full)](https://cv.ryoppippi.com/llms-full.txt)
 - [cve.day](https://cve.day/llms.txt)
+- [cxrove.com](https://www.cxrove.com/llms.txt)
 - [cyberpsychosiscodes.wiki (full)](https://cyberpsychosiscodes.wiki/llms-full.txt)
 - [cyberpsychosiscodes.wiki](https://cyberpsychosiscodes.wiki/llms.txt)
 - [cyberpunk-name-generator.pages.dev](https://cyberpunk-name-generator.pages.dev/llms.txt)
