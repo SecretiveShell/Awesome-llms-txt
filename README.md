@@ -1619,6 +1619,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [vedacarrier.com](https://vedacarrier.com/llms.txt)
 - [vertoai.it (full)](https://vertoai.it/llms-full.txt)
 - [vertoai.it](https://vertoai.it/llms.txt)
+- [veselo.ai (full)](https://veselo.ai/llms-full.txt)
+- [veselo.ai](https://veselo.ai/llms.txt)
 - [vibekit.bot](https://vibekit.bot/llms.txt)
 - [vibld.com (full)](https://vibld.com/llms-full.txt)
 - [vibld.com](https://vibld.com/llms.txt)
