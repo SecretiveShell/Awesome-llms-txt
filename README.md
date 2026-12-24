@@ -214,6 +214,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [canlah.ai](https://canlah.ai/llms.txt)
 - [capsulewithfriends.me](https://capsulewithfriends.me/llms.txt)
 - [capy-world.com](https://capy-world.com/llms.txt)
+- [carbium.sh (full)](https://carbium.sh/llms-full.txt)
+- [carbium.sh](https://carbium.sh/llms.txt)
 - [carejobs.now](https://carejobs.now/llms.txt)
 - [carlo.ai](https://carlo.ai/llms.txt)
 - [casama.ai (full)](https://casama.ai/llms-full.txt)
