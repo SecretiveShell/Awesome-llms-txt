@@ -1437,6 +1437,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [sitewalkseo.com](https://sitewalkseo.com/llms.txt)
 - [skaldanalytics.com (full)](https://skaldanalytics.com/llms-full.txt)
 - [skaldanalytics.com](https://skaldanalytics.com/llms.txt)
+- [sketch.cards](https://sketch.cards/llms.txt)
 - [skyaccess.com (full)](https://skyaccess.com/llms-full.txt)
 - [skyaccess.com](https://skyaccess.com/llms.txt)
 - [skystackclimb.com](https://skystackclimb.com/llms.txt)
