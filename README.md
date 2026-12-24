@@ -247,6 +247,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [cloud.needle.tools](https://cloud.needle.tools/llms.txt)
 - [cloudgpu.app (full)](https://cloudgpu.app/llms-full.txt)
 - [cloudgpu.app](https://cloudgpu.app/llms.txt)
+- [cofria.ai](https://cofria.ai/llms.txt)
 - [cog.run](https://cog.run/llms.txt)
 - [cogdepot.com](https://cogdepot.com/llms.txt)
 - [cognme.com (full)](https://cognme.com/llms-full.txt)
