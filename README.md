@@ -922,6 +922,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [homeschool-records-5k3.pages.dev](https://homeschool-records-5k3.pages.dev/llms.txt)
 - [hono.dev](https://hono.dev/llms.txt)
 - [huaqiangbeimap.com](https://huaqiangbeimap.com/llms.txt)
+- [huangtaolive.github.io/awesome-ai-short-drama (full)](https://huangtaolive.github.io/awesome-ai-short-drama/llms-full.txt)
+- [huangtaolive.github.io/awesome-ai-short-drama](https://huangtaolive.github.io/awesome-ai-short-drama/llms.txt)
 - [huggingface-projects-docs-llms-txt.hf.space](https://huggingface-projects-docs-llms-txt.hf.space/accelerate/llms.txt)
 - [huggingface-projects-docs-llms-txt.hf.space](https://huggingface-projects-docs-llms-txt.hf.space/diffusers/llms.txt)
 - [huggingface-projects-docs-llms-txt.hf.space](https://huggingface-projects-docs-llms-txt.hf.space/hub/llms.txt)
