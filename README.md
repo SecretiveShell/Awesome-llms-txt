@@ -1509,6 +1509,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [taskpush.ai](https://taskpush.ai/llms.txt)
 - [teacher-gift-printables.pages.dev (full)](https://teacher-gift-printables.pages.dev/llms-full.txt)
 - [teacher-gift-printables.pages.dev](https://teacher-gift-printables.pages.dev/llms.txt)
+- [techfixdesk.com (full)](https://techfixdesk.com/llms-full.txt)
+- [techfixdesk.com](https://techfixdesk.com/llms.txt)
 - [techpotions.com](https://techpotions.com/llms.txt)
 - [telescope.co](https://telescope.co/llms.txt)
 - [terminalledgerdesk.com (full)](https://terminalledgerdesk.com/llms-full.txt)
