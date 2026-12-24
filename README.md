@@ -1511,6 +1511,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [teacher-gift-printables.pages.dev](https://teacher-gift-printables.pages.dev/llms.txt)
 - [techpotions.com](https://techpotions.com/llms.txt)
 - [telescope.co](https://telescope.co/llms.txt)
+- [tentechdisplay.com (full)](https://tentechdisplay.com/llms-full.txt)
+- [tentechdisplay.com](https://tentechdisplay.com/llms.txt)
 - [terminalledgerdesk.com (full)](https://terminalledgerdesk.com/llms-full.txt)
 - [terminalledgerdesk.com](https://terminalledgerdesk.com/llms.txt)
 - [terminallylazy.github.io](https://terminallylazy.github.io/Tree-Ring-Memory/llms.txt)
