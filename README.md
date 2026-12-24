@@ -1418,6 +1418,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [shager.ai](https://shager.ai/llms.txt)
 - [shooteratlas.com](https://shooteratlas.com/llms.txt)
 - [shortlistedyet.com](https://shortlistedyet.com/llms.txt)
+- [shortsevolve.com](https://shortsevolve.com/llms.txt)
 - [showmecleannwa.com](https://showmecleannwa.com/llms.txt)
 - [showsinai.com](https://showsinai.com/llms.txt)
 - [signal-lab.qdt.ai (full)](https://signal-lab.qdt.ai/llms-full.txt)
