@@ -915,6 +915,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [hirelayer.co](https://hirelayer.co/llms.txt)
 - [hireopus.com (full)](https://hireopus.com/llms-full.txt)
 - [hireopus.com](https://hireopus.com/llms.txt)
+- [hivemindos.app](https://hivemindos.app/llms.txt)
 - [hola.org](https://hola.org/llms.txt)
 - [holosol.xyz (full)](https://holosol.xyz/llms-full.txt)
 - [holosol.xyz](https://holosol.xyz/llms.txt)
