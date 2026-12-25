@@ -1385,6 +1385,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [rynelabs.com](https://rynelabs.com/llms.txt)
 - [sablebolt.io (full)](https://sablebolt.io/llms-full.txt)
 - [sablebolt.io](https://sablebolt.io/llms.txt)
+- [sadatmedia.com](https://www.sadatmedia.com/llms.txt)
 - [sagbot.app](https://sagbot.app/llms.txt)
 - [sankeydiagram.net](https://sankeydiagram.net/llms.txt)
 - [satsforbots.com](https://satsforbots.com/llms.txt)
