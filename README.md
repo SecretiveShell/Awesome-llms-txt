@@ -1242,6 +1242,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [partners.clickwise.net](https://partners.clickwise.net/llms.txt)
 - [party-printables-kit.pages.dev (full)](https://party-printables-kit.pages.dev/llms-full.txt)
 - [party-printables-kit.pages.dev](https://party-printables-kit.pages.dev/llms.txt)
+- [paycheck50.com](https://paycheck50.com/llms.txt)
 - [payclearledger.com (full)](https://payclearledger.com/llms-full.txt)
 - [payclearledger.com](https://payclearledger.com/llms.txt)
 - [payrollswitchguide.com (full)](https://payrollswitchguide.com/llms-full.txt)
