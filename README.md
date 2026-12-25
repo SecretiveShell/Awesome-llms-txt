@@ -1600,6 +1600,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [upcgen.com](https://upcgen.com/llms.txt)
 - [upstash.com (full)](https://upstash.com/docs/llms-full.txt)
 - [upstash.com](https://upstash.com/docs/llms.txt)
+- [urbancns.cloud](https://urbancns.cloud/llms.txt)
 - [urgent.news](https://urgent.news/llms.txt)
 - [usamarketingpros.com](https://usamarketingpros.com/llms.txt)
 - [use-fireproof.com (full)](https://use-fireproof.com/llms-full.txt)
