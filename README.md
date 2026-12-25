@@ -1227,6 +1227,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [orkkid.com](https://orkkid.com/llms.txt)
 - [orm.drizzle.team (full)](https://orm.drizzle.team/llms-full.txt)
 - [orm.drizzle.team](https://orm.drizzle.team/llms.txt)
+- [ornitorank.me (full)](https://ornitorank.me/llms-full.txt)
+- [ornitorank.me](https://ornitorank.me/llms.txt)
 - [otpwatch.flo-voice1.com](https://otpwatch.flo-voice1.com/llms.txt)
 - [ownz.io](https://ownz.io/llms.txt)
 - [pacificsoftwareventures.com (full)](https://pacificsoftwareventures.com/llms-full.txt)
