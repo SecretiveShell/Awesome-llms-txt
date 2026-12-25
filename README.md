@@ -1620,6 +1620,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [vertoai.it (full)](https://vertoai.it/llms-full.txt)
 - [vertoai.it](https://vertoai.it/llms.txt)
 - [vibekit.bot](https://vibekit.bot/llms.txt)
+- [vibesmena.ru (full)](https://vibesmena.ru/llms-full.txt)
+- [vibesmena.ru](https://vibesmena.ru/llms.txt)
 - [vibld.com (full)](https://vibld.com/llms-full.txt)
 - [vibld.com](https://vibld.com/llms.txt)
 - [vidbyte.pro (full)](https://vidbyte.pro/llms-full.txt)
