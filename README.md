@@ -1425,6 +1425,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [signaturegen.app (full)](https://signaturegen.app/llms-full.txt)
 - [signaturegen.app](https://signaturegen.app/llms.txt)
 - [sigtech.com](https://sigtech.com/llms.txt)
+- [silent.exchange](https://silent.exchange/llms.txt)
 - [simpleverifier.com (full)](https://simpleverifier.com/llms-full.txt)
 - [simpleverifier.com](https://simpleverifier.com/llms.txt)
 - [simplyproxies.com](https://simplyproxies.com/llms.txt)
