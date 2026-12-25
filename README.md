@@ -1349,6 +1349,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [razor-press.web-templates.io](https://razor-press.web-templates.io/llms.txt)
 - [reader.citrel.ai (full)](https://reader.citrel.ai/llms-full.txt)
 - [reader.citrel.ai](https://reader.citrel.ai/llms.txt)
+- [readingmarker.com (full)](https://readingmarker.com/llms-full.txt)
+- [readingmarker.com](https://readingmarker.com/llms.txt)
 - [realityshiftingtech.com](https://realityshiftingtech.com/llms.txt)
 - [realtest.org (full)](https://realtest.org/llms-full.txt)
 - [realtest.org](https://realtest.org/llms.txt)
