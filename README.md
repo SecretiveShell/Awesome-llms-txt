@@ -1696,6 +1696,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.axpecto.com (full)](https://www.axpecto.com/llms-full.txt)
 - [www.axpecto.com](https://www.axpecto.com/llms.txt)
 - [www.azumuta.com](https://www.azumuta.com/llms.txt)
+- [www.baywick.co.uk](https://www.baywick.co.uk/llms.txt)
 - [www.beepcrowd.com](https://www.beepcrowd.com/llms.txt)
 - [www.bestprice.gr (full)](https://www.bestprice.gr/llms-full.txt)
 - [www.bestprice.gr](https://www.bestprice.gr/llms.txt)
