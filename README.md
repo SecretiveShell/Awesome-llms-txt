@@ -1198,6 +1198,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [oasisaquariums.com.au](https://oasisaquariums.com.au/llms.txt)
 - [obrotomierz.pl (full)](https://obrotomierz.pl/llms-full.txt)
 - [obrotomierz.pl](https://obrotomierz.pl/llms.txt)
+- [observatory.md](https://observatory.md/llms.txt)
 - [odilelabs.com (full)](https://odilelabs.com/llms-full.txt)
 - [odilelabs.com](https://odilelabs.com/llms.txt)
 - [offshorefirmledger.com (full)](https://offshorefirmledger.com/llms-full.txt)
