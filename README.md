@@ -1901,6 +1901,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [zambo.dev](https://zambo.dev/llms.txt)
 - [zbrain.ai](https://zbrain.ai/llms.txt)
 - [zenlesscodes.com](https://zenlesscodes.com/llms.txt)
+- [zerotell.com (full)](https://zerotell.com/llms-full.txt)
+- [zerotell.com](https://zerotell.com/llms.txt)
 - [zeusai.pro (full)](https://zeusai.pro/llms-full.txt)
 - [zeusai.pro](https://zeusai.pro/llms.txt)
 - [zl1.top](https://zl1.top/llms.txt)
