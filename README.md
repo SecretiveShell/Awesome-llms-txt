@@ -1180,6 +1180,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [newruntime.com](https://newruntime.com/llms.txt)
 - [news.kiwistand.com](https://news.kiwistand.com/llms.txt)
 - [nexech.com](https://nexech.com/llms.txt)
+- [nexuslink.gg (full)](https://nexuslink.gg/llms-full.txt)
+- [nexuslink.gg](https://nexuslink.gg/llms.txt)
 - [nftvenueledger.com (full)](https://nftvenueledger.com/llms-full.txt)
 - [nftvenueledger.com](https://nftvenueledger.com/llms.txt)
 - [nicheradar.lumorb.com](https://nicheradar.lumorb.com/llms.txt)
