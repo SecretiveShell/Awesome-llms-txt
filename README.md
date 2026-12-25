@@ -1074,6 +1074,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [lumio.games (full)](https://lumio.games/llms-full.txt)
 - [lumio.games](https://lumio.games/llms.txt)
 - [madebuyable.com](https://madebuyable.com/llms.txt)
+- [magentlab.com](https://magentlab.com/llms.txt)
 - [magento.watch (full)](https://magento.watch/llms-full.txt)
 - [magento.watch](https://magento.watch/llms.txt)
 - [makedimedimebaby.com (full)](https://makedimedimebaby.com/llms-full.txt)
