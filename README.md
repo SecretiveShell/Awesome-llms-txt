@@ -212,6 +212,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [canbotread.com](https://canbotread.com/llms.txt)
 - [canlah.ai (full)](https://canlah.ai/llms-full.txt)
 - [canlah.ai](https://canlah.ai/llms.txt)
+- [caprock.dev](https://caprock.dev/llms.txt)
 - [capsulewithfriends.me](https://capsulewithfriends.me/llms.txt)
 - [capy-world.com](https://capy-world.com/llms.txt)
 - [carejobs.now](https://carejobs.now/llms.txt)
