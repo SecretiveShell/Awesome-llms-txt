@@ -1507,6 +1507,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [tamagui.dev](https://tamagui.dev/llms.txt)
 - [taskpush.ai (full)](https://taskpush.ai/llms-full.txt)
 - [taskpush.ai](https://taskpush.ai/llms.txt)
+- [tax.brainy.ae](https://tax.brainy.ae/llms.txt)
 - [teacher-gift-printables.pages.dev (full)](https://teacher-gift-printables.pages.dev/llms-full.txt)
 - [teacher-gift-printables.pages.dev](https://teacher-gift-printables.pages.dev/llms.txt)
 - [techpotions.com](https://techpotions.com/llms.txt)
