@@ -1440,6 +1440,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [skyaccess.com (full)](https://skyaccess.com/llms-full.txt)
 - [skyaccess.com](https://skyaccess.com/llms.txt)
 - [skystackclimb.com](https://skystackclimb.com/llms.txt)
+- [slaterule.com (full)](https://slaterule.com/kb/llms-full.txt)
+- [slaterule.com](https://slaterule.com/kb/llms.txt)
 - [slotboundbuilds.wiki (full)](https://slotboundbuilds.wiki/llms-full.txt)
 - [slotboundbuilds.wiki](https://slotboundbuilds.wiki/llms.txt)
 - [smallbiz-prompts.pages.dev (full)](https://smallbiz-prompts.pages.dev/llms-full.txt)
