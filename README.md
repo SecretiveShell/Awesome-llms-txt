@@ -608,6 +608,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [faberlang.dev](https://faberlang.dev/llms.txt)
 - [falcoscan.com](https://falcoscan.com/llms.txt)
 - [faq.karrier.one](https://faq.karrier.one/llms.txt)
+- [farout.now (full)](https://farout.now/llms-full.txt)
+- [farout.now](https://farout.now/llms.txt)
 - [farrelldan.github.io](https://farrelldan.github.io/ai-bot-directory/llms.txt)
 - [fastcrw.com](https://fastcrw.com/llms.txt)
 - [fasttool.app](https://fasttool.app/llms.txt)
