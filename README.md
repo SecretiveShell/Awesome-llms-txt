@@ -1060,6 +1060,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [loftloom.com (full)](https://loftloom.com/llms-full.txt)
 - [loftloom.com](https://loftloom.com/llms.txt)
 - [logbrew.co](https://logbrew.co/llms.txt)
+- [lomenanalytics.com](https://lomenanalytics.com/llms.txt)
 - [londonfirmledger.com (full)](https://londonfirmledger.com/llms-full.txt)
 - [londonfirmledger.com](https://londonfirmledger.com/llms.txt)
 - [longevityworldcup.com (full)](https://longevityworldcup.com/llms-full.txt)
