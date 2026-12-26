@@ -92,6 +92,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [alapha888.github.io (full)](https://alapha888.github.io/llms-full.txt)
 - [alapha888.github.io](https://alapha888.github.io/llms.txt)
 - [alexop.dev](https://alexop.dev/llms.txt)
+- [alkaratr.com (full)](https://alkaratr.com/llms-full.txt)
+- [alkaratr.com](https://alkaratr.com/llms.txt)
 - [almighty.you](https://almighty.you/llms.txt)
 - [alphapulsefin.com (full)](https://alphapulsefin.com/llms-full.txt)
 - [alphapulsefin.com](https://alphapulsefin.com/llms.txt)
