@@ -121,6 +121,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [api.tasteray.com](https://api.tasteray.com/llms.txt)
 - [api.topxai.xyz (full)](https://api.topxai.xyz/llms-full.txt)
 - [api.topxai.xyz](https://api.topxai.xyz/llms.txt)
+- [apidly.com (full)](https://apidly.com/llms-full.txt)
+- [apidly.com](https://apidly.com/llms.txt)
 - [apify.com](https://apify.com/llms.txt)
 - [apostilles.fyi (full)](https://apostilles.fyi/llms-full.txt)
 - [apostilles.fyi](https://apostilles.fyi/llms.txt)
