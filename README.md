@@ -1420,6 +1420,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [shortlistedyet.com](https://shortlistedyet.com/llms.txt)
 - [showmecleannwa.com](https://showmecleannwa.com/llms.txt)
 - [showsinai.com](https://showsinai.com/llms.txt)
+- [shukaplanet.com (full)](https://shukaplanet.com/llms-full.txt)
+- [shukaplanet.com](https://shukaplanet.com/llms.txt)
 - [signal-lab.qdt.ai (full)](https://signal-lab.qdt.ai/llms-full.txt)
 - [signal-lab.qdt.ai](https://signal-lab.qdt.ai/llms.txt)
 - [signaturegen.app (full)](https://signaturegen.app/llms-full.txt)
