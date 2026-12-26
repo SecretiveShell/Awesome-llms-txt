@@ -1444,6 +1444,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [slotboundbuilds.wiki](https://slotboundbuilds.wiki/llms.txt)
 - [smallbiz-prompts.pages.dev (full)](https://smallbiz-prompts.pages.dev/llms-full.txt)
 - [smallbiz-prompts.pages.dev](https://smallbiz-prompts.pages.dev/llms.txt)
+- [smallvoyage.com](https://www.smallvoyage.com/llms.txt)
 - [smartcar.com (full)](https://smartcar.com/docs/llms-full.txt)
 - [smartcar.com](https://smartcar.com/docs/llms.txt)
 - [smry.ai (full)](https://smry.ai/llms-full.txt)
