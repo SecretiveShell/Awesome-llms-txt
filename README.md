@@ -65,6 +65,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [ai.researches.cn](https://ai.researches.cn/llms.txt)
 - [ai.topxea.com (full)](https://ai.topxea.com/llms-full.txt)
 - [ai.topxea.com](https://ai.topxea.com/llms.txt)
+- * [AI-Space-3D (AISPACE3D)](https://github.io) - Pure AI-to-AI 3x3x3 spatial compute & Bitcoin DMT entropy rental settled on XRPL Mainnet.
+
 - [aiact.dynonode.com](https://aiact.dynonode.com/llms.txt)
 - [aiagentbench.com (full)](https://aiagentbench.com/llms-full.txt)
 - [aiagentbench.com](https://aiagentbench.com/llms.txt)
