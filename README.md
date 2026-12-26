@@ -875,6 +875,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [globalvisions.it](https://globalvisions.it/llms.txt)
 - [gluten-free.fr](https://gluten-free.fr/llms.txt)
 - [gokcetransfer.com](https://gokcetransfer.com/llms.txt)
+- [goldprice.earth](https://goldprice.earth/llms.txt)
 - [goodprofile.me](https://goodprofile.me/llms.txt)
 - [gptsvg.com](https://gptsvg.com/llms.txt)
 - [gr-docs.aporia.com](https://gr-docs.aporia.com/llms.txt)
