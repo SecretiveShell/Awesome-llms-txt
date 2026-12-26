@@ -1477,6 +1477,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [startupperks.co](https://startupperks.co/llms.txt)
 - [starwind.dev (full)](https://starwind.dev/llms-full.txt)
 - [starwind.dev](https://starwind.dev/llms.txt)
+- [statedprice.com (full)](https://statedprice.com/llms-full.txt)
+- [statedprice.com](https://statedprice.com/llms.txt)
 - [status.live](https://status.live/llms.txt)
 - [steelesolutions4u.com](https://steelesolutions4u.com/llms.txt)
 - [step-seeds.de](https://step-seeds.de/llms.txt)
