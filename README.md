@@ -1904,6 +1904,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [zeusai.pro (full)](https://zeusai.pro/llms-full.txt)
 - [zeusai.pro](https://zeusai.pro/llms.txt)
 - [zl1.top](https://zl1.top/llms.txt)
+- [530afinder.com](https://530afinder.com/llms.txt)
 
 ## Directories
 
