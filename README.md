@@ -289,6 +289,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [cyberpsychosiscodes.wiki (full)](https://cyberpsychosiscodes.wiki/llms-full.txt)
 - [cyberpsychosiscodes.wiki](https://cyberpsychosiscodes.wiki/llms.txt)
 - [cyberpunk-name-generator.pages.dev](https://cyberpunk-name-generator.pages.dev/llms.txt)
+- [daftipul-actors.pages.dev](https://daftipul-actors.pages.dev/llms.txt)
 - [daisyui.com](https://daisyui.com/llms.txt)
 - [daisyui.tailwind.org.cn](https://daisyui.tailwind.org.cn/llms.txt)
 - [datacamp.com](https://datacamp.com/llms.txt)
