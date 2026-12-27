@@ -1027,6 +1027,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [liblab.com](https://liblab.com/llms.txt)
 - [libraryofalexandria.com (full)](https://libraryofalexandria.com/llms-full.txt)
 - [libraryofalexandria.com](https://libraryofalexandria.com/llms.txt)
+- [lidnight.app](https://lidnight.app/intel/llms.txt)
 - [likec4.dev (full)](https://likec4.dev/llms-full.txt)
 - [likec4.dev](https://likec4.dev/llms.txt)
 - [lilytoursmizoram.in](https://lilytoursmizoram.in/llms.txt)
