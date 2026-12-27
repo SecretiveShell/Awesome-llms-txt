@@ -1565,6 +1565,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [toycartoreal.com](https://toycartoreal.com/llms.txt)
 - [trackvia.com](https://trackvia.com/llms.txt)
 - [tradinginspired.com](https://tradinginspired.com/llms.txt)
+- [transcriptfeed.com (full)](https://transcriptfeed.com/llms-full.txt)
+- [transcriptfeed.com](https://transcriptfeed.com/llms.txt)
 - [transcriptfetch.com (full)](https://transcriptfetch.com/llms-full.txt)
 - [transcriptfetch.com](https://transcriptfetch.com/llms.txt)
 - [transloadit.com (full)](https://transloadit.com/llms-full.txt)
