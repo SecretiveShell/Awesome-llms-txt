@@ -1675,6 +1675,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [worklittle.com](https://worklittle.com/llms.txt)
 - [worldfirmledger.com (full)](https://worldfirmledger.com/llms-full.txt)
 - [worldfirmledger.com](https://worldfirmledger.com/llms.txt)
+- [worldmoney.klcautomation.net](https://worldmoney.klcautomation.net/llms.txt)
 - [wpseo.it](https://wpseo.it/llms.txt)
 - [wqai.ltd](https://wqai.ltd/llms.txt)
 - [wrengeo.com (full)](https://wrengeo.com/llms-full.txt)
