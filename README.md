@@ -291,6 +291,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [cyberpunk-name-generator.pages.dev](https://cyberpunk-name-generator.pages.dev/llms.txt)
 - [daisyui.com](https://daisyui.com/llms.txt)
 - [daisyui.tailwind.org.cn](https://daisyui.tailwind.org.cn/llms.txt)
+- [daftipul-actors.pages.dev](https://daftipul-actors.pages.dev/llms.txt)
 - [datacamp.com](https://datacamp.com/llms.txt)
 - [datadrivenmarketer.me](https://datadrivenmarketer.me/llms.txt)
 - [dataorigin.es (full)](https://dataorigin.es/llms-full.txt)
