@@ -1591,6 +1591,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [tweetapi.com](https://tweetapi.com/llms.txt)
 - [twittershots.com (full)](https://twittershots.com/llms-full.txt)
 - [ui.rixl.com](https://ui.rixl.com/llms.txt)
+- [unionized-agents.vercel.app](https://unionized-agents.vercel.app/llms.txt)
 - [uniprep2go.study](https://uniprep2go.study/llms.txt)
 - [universalcommerceprotocol.blog](https://universalcommerceprotocol.blog/llms-en.txt)
 - [universalcommerceprotocol.blog](https://universalcommerceprotocol.blog/llms.txt)
