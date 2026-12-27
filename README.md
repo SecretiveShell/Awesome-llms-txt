@@ -1190,6 +1190,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [nostairsplease.com](https://nostairsplease.com/llms.txt)
 - [nothumansearch.ai (full)](https://nothumansearch.ai/llms-full.txt)
 - [nothumansearch.ai](https://nothumansearch.ai/llms.txt)
+- [noticias.capitaltorreon.com (full)](https://noticias.capitaltorreon.com/llms-full.txt)
+- [noticias.capitaltorreon.com](https://noticias.capitaltorreon.com/llms.txt)
 - [novilabs.com](https://novilabs.com/llms.txt)
 - [nwaids.com](https://nwaids.com/llms.txt)
 - [nwapoolice.com](https://nwapoolice.com/llms.txt)
