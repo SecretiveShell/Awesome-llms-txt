@@ -166,6 +166,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [bandseat.app](https://bandseat.app/llms.txt)
 - [bar-sis.com](https://bar-sis.com/llms.txt)
 - [barowatch.com](https://barowatch.com/llms.txt)
+- [baseacross.com (full)](https://baseacross.com/llms-full.txt)
+- [baseacross.com](https://baseacross.com/llms.txt)
 - [bedcarto-wq.github.io](https://bedcarto-wq.github.io/iskra-gigachat-bot/llms.txt)
 - [bestax.io (full)](https://bestax.io/llms-full.txt)
 - [bestax.io](https://bestax.io/llms.txt)
