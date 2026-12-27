@@ -1078,6 +1078,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [magento.watch](https://magento.watch/llms.txt)
 - [makedimedimebaby.com (full)](https://makedimedimebaby.com/llms-full.txt)
 - [makedimedimebaby.com](https://makedimedimebaby.com/llms.txt)
+- [makio.cl (full)](https://makio.cl/llms-full.txt)
+- [makio.cl](https://makio.cl/llms.txt)
 - [makojs.dev](https://makojs.dev/llms.txt)
 - [mandarinrecall.com (full)](https://mandarinrecall.com/llms-full.txt)
 - [mandarinrecall.com](https://mandarinrecall.com/llms.txt)
