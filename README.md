@@ -953,6 +953,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [indieindex.xyz](https://indieindex.xyz/llms.txt)
 - [infisical.com (full)](https://infisical.com/docs/llms-full.txt)
 - [infisical.com](https://infisical.com/docs/llms.txt)
+- [ingoampt.com (full)](https://ingoampt.com/llms-full.txt)
+- [ingoampt.com](https://ingoampt.com/llms.txt)
 - [instledgerwire.com (full)](https://instledgerwire.com/llms-full.txt)
 - [instledgerwire.com](https://instledgerwire.com/llms.txt)
 - [instockfetch.com (full)](https://instockfetch.com/llms-full.txt)
