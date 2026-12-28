@@ -125,6 +125,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [apostilles.fyi (full)](https://apostilles.fyi/llms-full.txt)
 - [apostilles.fyi](https://apostilles.fyi/llms.txt)
 - [app.sfdj.net](https://app.sfdj.net/llms.txt)
+- [app.xingyuzhitong.com](https://app.xingyuzhitong.com/llms.txt)
 - [appaigateway.com](https://appaigateway.com/llms.txt)
 - [applore.app](https://applore.app/llms.txt)
 - [appstoreprice.org (full)](https://appstoreprice.org/llms-full.txt)
@@ -1903,6 +1904,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [zenlesscodes.com](https://zenlesscodes.com/llms.txt)
 - [zeusai.pro (full)](https://zeusai.pro/llms-full.txt)
 - [zeusai.pro](https://zeusai.pro/llms.txt)
+- [zhitong.xingyuzhitong.com](https://zhitong.xingyuzhitong.com/llms.txt)
 - [zl1.top](https://zl1.top/llms.txt)
 
 ## Directories
