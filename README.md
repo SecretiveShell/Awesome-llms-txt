@@ -721,6 +721,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [drinkedin.net (full)](https://drinkedin.net/llms-full.txt)
 - [drinkedin.net](https://drinkedin.net/llms.txt)
 - [drivingschools.fyi](https://drivingschools.fyi/llms.txt)
+- [dropify.cloud (full)](https://dropify.cloud/llms-full.txt)
+- [dropify.cloud](https://dropify.cloud/llms.txt)
 - [druid-name-generator.pages.dev](https://druid-name-generator.pages.dev/llms.txt)
 - [dualmark.dev](https://dualmark.dev/llms.txt)
 - [duami.ai](https://duami.ai/llms.txt)
