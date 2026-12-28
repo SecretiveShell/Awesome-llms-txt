@@ -859,6 +859,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [gettheperch.com (full)](https://gettheperch.com/llms-full.txt)
 - [gettheperch.com](https://gettheperch.com/llms.txt)
 - [getvaletparking.com](https://getvaletparking.com/llms.txt)
+- [getvizible.online (full)](https://getvizible.online/llms-full.txt)
+- [getvizible.online](https://getvizible.online/llms.txt)
 - [getyoutubetranscript.com (full)](https://getyoutubetranscript.com/llms-full.txt)
 - [getyoutubetranscript.com](https://getyoutubetranscript.com/llms.txt)
 - [getziztu.com (full)](https://getziztu.com/llms-full.txt)
