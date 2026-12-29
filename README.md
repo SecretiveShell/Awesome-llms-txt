@@ -1231,6 +1231,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [ownz.io](https://ownz.io/llms.txt)
 - [pacificsoftwareventures.com (full)](https://pacificsoftwareventures.com/llms-full.txt)
 - [pacificsoftwareventures.com](https://pacificsoftwareventures.com/llms.txt)
+- [pagefacet.dev (full)](https://pagefacet.dev/llms-full.txt)
+- [pagefacet.dev](https://pagefacet.dev/llms.txt)
 - [pagelens.io](https://pagelens.io/llms.txt)
 - [pandaci.com](https://pandaci.com/llms.txt)
 - [pantrypos.0xpi.com](https://pantrypos.0xpi.com/llms.txt)
