@@ -97,6 +97,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [alphapulsefin.com](https://alphapulsefin.com/llms.txt)
 - [alphix.com](https://alphix.com/llms.txt)
 - [altorank.co](https://altorank.co/llms.txt)
+- [altworthy.com](https://altworthy.com/llms.txt)
 - [altyst.ai (full)](https://altyst.ai/llms-full.txt)
 - [altyst.ai](https://altyst.ai/llms.txt)
 - [americasfirmledger.com (full)](https://americasfirmledger.com/llms-full.txt)
