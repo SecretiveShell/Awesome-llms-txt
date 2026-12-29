@@ -274,6 +274,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [crawlwise.dev](https://crawlwise.dev/llms.txt)
 - [creditunions.fyi](https://creditunions.fyi/llms.txt)
 - [crestgeo.com](https://crestgeo.com/llms.txt)
+- [cropay.com](https://cropay.com/llms.txt)
 - [cryptocurrency.cv (full)](https://cryptocurrency.cv/llms-full.txt)
 - [cryptocurrency.cv](https://cryptocurrency.cv/llms.txt)
 - [cryptomarkets.cc](https://cryptomarkets.cc/llms.txt)
