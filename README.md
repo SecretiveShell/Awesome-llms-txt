@@ -1702,6 +1702,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.better-auth.com](https://www.better-auth.com/llms.txt)
 - [www.bitcoin.com](https://www.bitcoin.com/llms.txt)
 - [www.bkkstaff.com](https://www.bkkstaff.com/llms.txt)
+- [www.bulkpublish.com (full)](https://www.bulkpublish.com/llms-full.txt)
+- [www.bulkpublish.com](https://www.bulkpublish.com/llms.txt)
 - [www.chakra-ui.com](https://www.chakra-ui.com/llms.txt)
 - [www.clever-cloud.com](https://www.clever-cloud.com/developers/llms.txt)
 - [www.clickdragfinance.com (full)](https://www.clickdragfinance.com/llms-full.txt)
