@@ -1657,6 +1657,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [webrecorder.net](https://webrecorder.net/llms.txt)
 - [wedding-plan-2027.pages.dev (full)](https://wedding-plan-2027.pages.dev/llms-full.txt)
 - [wedding-plan-2027.pages.dev](https://wedding-plan-2027.pages.dev/llms.txt)
+- [whereisdw.github.io (full)](https://whereisdw.github.io/ward/llms-full.txt)
+- [whereisdw.github.io](https://whereisdw.github.io/ward/llms.txt)
 - [wholiesmore.com](https://wholiesmore.com/llms.txt)
 - [whycoinmoves.com (full)](https://whycoinmoves.com/llms-full.txt)
 - [whycoinmoves.com](https://whycoinmoves.com/llms.txt)
