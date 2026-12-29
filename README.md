@@ -339,6 +339,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [digma-systems.de](https://digma-systems.de/llms.txt)
 - [dinnerelite.com (full)](https://dinnerelite.com/llms-full.txt)
 - [dinnerelite.com](https://dinnerelite.com/llms.txt)
+- [diplomatica.io](https://diplomatica.io/llms.txt)
 - [directory.llmstxt.cloud](https://directory.llmstxt.cloud/llms.txt)
 - [dishdirectory.com (full)](https://dishdirectory.com/llms-full.txt)
 - [dishdirectory.com](https://dishdirectory.com/llms.txt)
