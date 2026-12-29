@@ -1454,6 +1454,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [soch.ahshaikh.com (full)](https://soch.ahshaikh.com/llms-full.txt)
 - [soch.ahshaikh.com](https://soch.ahshaikh.com/llms.txt)
 - [socialexpert.app](https://socialexpert.app/llms.txt)
+- [socialscrape.dev (full)](https://socialscrape.dev/llms-full.txt)
+- [socialscrape.dev](https://socialscrape.dev/llms.txt)
 - [soldfetch.com](https://soldfetch.com/docs/llms.txt)
 - [soley.travel](https://soley.travel/llms.txt)
 - [solt.app](https://solt.app/llms.txt)
