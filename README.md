@@ -1546,6 +1546,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [tiptap.dev](https://tiptap.dev/llms.txt)
 - [tivrin.com (full)](https://tivrin.com/llms-full.txt)
 - [tivrin.com](https://tivrin.com/llms.txt)
+- [tlonaiagent-maker.github.io](https://tlonaiagent-maker.github.io/geo-seo-audit/llms.txt)
 - [tobefound.xyz (full)](https://tobefound.xyz/llms-full.txt)
 - [tobefound.xyz](https://tobefound.xyz/llms.txt)
 - [tobefree.app (full)](https://tobefree.app/llms-full.txt)
