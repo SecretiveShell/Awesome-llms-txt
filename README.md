@@ -27,6 +27,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [aeofootnotes.com (full)](https://aeofootnotes.com/llms-full.txt)
 - [aeofootnotes.com](https://aeofootnotes.com/llms.txt)
 - [agenfora.com](https://agenfora.com/llms.txt)
+- [agent-skills.md](https://agent-skills.md/llms.txt)
 - [agent.contextlm.top](https://agent.contextlm.top/llms.txt)
 - [agentex-production-91a8305d.up.railway.app](https://agentex-production-91a8305d.up.railway.app/llms.txt)
 - [agentgrade.com (full)](https://agentgrade.com/llms-full.txt)
