@@ -985,6 +985,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [jobspipe.dev](https://jobspipe.dev/llms.txt)
 - [joineryui.com (full)](https://joineryui.com/llms-full.txt)
 - [joineryui.com](https://joineryui.com/llms.txt)
+- [joingiftback.com (full)](https://joingiftback.com/llms-full.txt)
+- [joingiftback.com](https://joingiftback.com/llms.txt)
 - [jord.in](https://jord.in/llms.txt)
 - [js.langchain.com](https://js.langchain.com/llms.txt)
 - [k7m4x2.tundfb.workers.dev](https://k7m4x2.tundfb.workers.dev/llms.txt)
