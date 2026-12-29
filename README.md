@@ -1090,6 +1090,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [marquorum.com](https://marquorum.com/llms.txt)
 - [marriagelicense.fyi (full)](https://marriagelicense.fyi/llms-full.txt)
 - [marriagelicense.fyi](https://marriagelicense.fyi/llms.txt)
+- [marsedge.vip (full)](https://marsedge.vip/llms-full.txt)
+- [marsedge.vip](https://marsedge.vip/llms.txt)
 - [martijnvanderdoes.com](https://martijnvanderdoes.com/llms.txt)
 - [martincrescenzo-dotcom.github.io (full)](https://martincrescenzo-dotcom.github.io/paris-restaurants/llms-full.txt)
 - [martincrescenzo-dotcom.github.io](https://martincrescenzo-dotcom.github.io/paris-restaurants/llms.txt)
