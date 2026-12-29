@@ -1473,6 +1473,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [stagepeek.live (full)](https://stagepeek.live/llms-full.txt)
 - [stagepeek.live](https://stagepeek.live/llms.txt)
 - [staila.app](https://staila.app/llms.txt)
+- [starhalltarot.com (full)](https://starhalltarot.com/llms-full.txt)
+- [starhalltarot.com](https://starhalltarot.com/llms.txt)
 - [startupperks.co (full)](https://startupperks.co/llms-full.txt)
 - [startupperks.co](https://startupperks.co/llms.txt)
 - [starwind.dev (full)](https://starwind.dev/llms-full.txt)
