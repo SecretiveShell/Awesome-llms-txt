@@ -1633,6 +1633,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [visibilityapi.com](https://visibilityapi.com/llms.txt)
 - [vn-vps-ai.earnviral.com (full)](https://vn-vps-ai.earnviral.com/llms-full.txt)
 - [vn-vps-ai.earnviral.com](https://vn-vps-ai.earnviral.com/llms.txt)
+- [voidly.ai (full)](https://voidly.ai/llms-full.txt)
+- [voidly.ai](https://voidly.ai/llms.txt)
 - [volsurfacedesk.com (full)](https://volsurfacedesk.com/llms-full.txt)
 - [volsurfacedesk.com](https://volsurfacedesk.com/llms.txt)
 - [voxodds.com](https://voxodds.com/llms.txt)
