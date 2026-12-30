@@ -878,6 +878,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [goodprofile.me](https://goodprofile.me/llms.txt)
 - [gptsvg.com](https://gptsvg.com/llms.txt)
 - [gr-docs.aporia.com](https://gr-docs.aporia.com/llms.txt)
+- [grkx70.com (full)](https://grkx70.com/llms-full.txt)
+- [grkx70.com](https://grkx70.com/llms.txt)
 - [groundsocial.dev (full)](https://groundsocial.dev/llms-full.txt)
 - [groundsocial.dev](https://groundsocial.dev/llms.txt)
 - [growthradar.app (full)](https://growthradar.app/llms-full.txt)
