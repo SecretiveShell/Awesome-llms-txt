@@ -1529,6 +1529,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [the-seo-autopilot.com](https://the-seo-autopilot.com/llms.txt)
 - [theautonomousstack.com](https://theautonomousstack.com/llms.txt)
 - [thebigcouncil.com](https://thebigcouncil.com/llms.txt)
+- [thechargebackdesk.com (full)](https://thechargebackdesk.com/llms-full.txt)
+- [thechargebackdesk.com](https://thechargebackdesk.com/llms.txt)
 - [thedrop.gifts (full)](https://thedrop.gifts/llms-full.txt)
 - [thedrop.gifts](https://thedrop.gifts/llms.txt)
 - [thehivecode.ai](https://thehivecode.ai/llms.txt)
