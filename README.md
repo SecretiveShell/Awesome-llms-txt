@@ -772,6 +772,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [faq.karrier.one](https://faq.karrier.one/llms.txt)
 - [farrelldan.github.io](https://farrelldan.github.io/ai-bot-directory/llms.txt)
 - [fastcrw.com](https://fastcrw.com/llms.txt)
+- [fastfaceswap.live (full)](https://fastfaceswap.live/llms-full.txt)
+- [fastfaceswap.live](https://fastfaceswap.live/llms.txt)
 - [fasttool.app](https://fasttool.app/llms.txt)
 - [feedthejoe.com](https://feedthejoe.com/llms.txt)
 - [feiqo.com (full)](https://feiqo.com/llms-full.txt)
