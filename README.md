@@ -1895,6 +1895,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [yapayanaliz.com](https://yapayanaliz.com/llms.txt)
 - [yaptake.com (full)](https://yaptake.com/llms-full.txt)
 - [yaptake.com](https://yaptake.com/llms.txt)
+- [yearbound.org (full)](https://yearbound.org/llms-full.txt)
+- [yearbound.org](https://yearbound.org/llms.txt)
 - [yearend-bizkit.pages.dev (full)](https://yearend-bizkit.pages.dev/llms-full.txt)
 - [yearend-bizkit.pages.dev](https://yearend-bizkit.pages.dev/llms.txt)
 - [zadely.com](https://zadely.com/llms.txt)
