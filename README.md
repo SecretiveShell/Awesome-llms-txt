@@ -1023,6 +1023,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [leonidatracker.wiki (full)](https://leonidatracker.wiki/llms-full.txt)
 - [leonidatracker.wiki](https://leonidatracker.wiki/llms.txt)
 - [letrakit.com](https://letrakit.com/llms.txt)
+- [letsflash.org](https://letsflash.org/llms.txt)
 - [liambx.com (full)](https://liambx.com/docs/llms-full.txt)
 - [liblab.com](https://liblab.com/llms.txt)
 - [libraryofalexandria.com (full)](https://libraryofalexandria.com/llms-full.txt)
