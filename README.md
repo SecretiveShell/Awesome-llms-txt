@@ -1020,6 +1020,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [latchkey.dev](https://latchkey.dev/llms.txt)
 - [ledger-and-loom.vercel.app (full)](https://ledger-and-loom.vercel.app/llms-full.txt)
 - [ledger-and-loom.vercel.app](https://ledger-and-loom.vercel.app/llms.txt)
+- [lensandvows.com (full)](https://lensandvows.com/llms-full.txt)
+- [lensandvows.com](https://lensandvows.com/llms.txt)
 - [leonidatracker.wiki (full)](https://leonidatracker.wiki/llms-full.txt)
 - [leonidatracker.wiki](https://leonidatracker.wiki/llms.txt)
 - [letrakit.com](https://letrakit.com/llms.txt)
