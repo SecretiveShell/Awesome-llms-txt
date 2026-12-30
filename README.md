@@ -151,6 +151,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [audit.runglab.dev](https://audit.runglab.dev/llms.txt)
 - [aura-ui.com (full)](https://aura-ui.com/llms-full.txt)
 - [aura-ui.com](https://aura-ui.com/llms.txt)
+- [aurora-agent-ch.github.io](https://aurora-agent-ch.github.io/aurora-offre-essai-kit-de-documentation-agent-ready-llms-txt-au/llms.txt)
 - [auroraoval.com (full)](https://auroraoval.com/llms-full.txt)
 - [auroraoval.com](https://auroraoval.com/llms.txt)
 - [austinsdomain.com](https://austinsdomain.com/llms.txt)
