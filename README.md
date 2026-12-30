@@ -154,6 +154,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [auroraoval.com (full)](https://auroraoval.com/llms-full.txt)
 - [auroraoval.com](https://auroraoval.com/llms.txt)
 - [austinsdomain.com](https://austinsdomain.com/llms.txt)
+- [autonorev.com](https://autonorev.com/llms.txt)
 - [aws-legalgroup.com](https://aws-legalgroup.com/llms.txt)
 - [axiom.co (full)](https://axiom.co/docs/llms-full.txt)
 - [axiom.co](https://axiom.co/docs/llms.txt)
