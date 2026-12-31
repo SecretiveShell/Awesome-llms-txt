@@ -1200,6 +1200,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [obrotomierz.pl](https://obrotomierz.pl/llms.txt)
 - [odilelabs.com (full)](https://odilelabs.com/llms-full.txt)
 - [odilelabs.com](https://odilelabs.com/llms.txt)
+- [oesalgo.com](https://oesalgo.com/llms.txt)
 - [offshorefirmledger.com (full)](https://offshorefirmledger.com/llms-full.txt)
 - [offshorefirmledger.com](https://offshorefirmledger.com/llms.txt)
 - [onagents.org](https://onagents.org/llms.txt)
