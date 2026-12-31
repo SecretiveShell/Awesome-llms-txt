@@ -933,6 +933,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [hyperframes.studio](https://hyperframes.studio/llms.txt)
 - [hyperground.net](https://hyperground.net/llms.txt)
 - [iceberg.ma](https://iceberg.ma/llms.txt)
+- [idle-haven.101.79.27.116.sslip.io (full)](https://idle-haven.101.79.27.116.sslip.io/llms-full.txt)
+- [idle-haven.101.79.27.116.sslip.io](https://idle-haven.101.79.27.116.sslip.io/llms.txt)
 - [iliasabk.github.io](https://iliasabk.github.io/geolint/llms.txt)
 - [imagera.ai (full)](https://imagera.ai/llms-full.txt)
 - [imagera.ai](https://imagera.ai/llms.txt)
