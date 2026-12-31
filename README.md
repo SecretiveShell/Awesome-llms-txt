@@ -1281,6 +1281,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [poliety.com](https://poliety.com/llms.txt)
 - [portfonia.com (full)](https://portfonia.com/llms-full.txt)
 - [portfonia.com](https://portfonia.com/llms.txt)
+- [portproof.org (full)](https://portproof.org/llms-full.txt)
+- [portproof.org](https://portproof.org/llms.txt)
 - [postfa.st (full)](https://postfa.st/llms-full.txt)
 - [postfa.st](https://postfa.st/llms.txt)
 - [postwire.io (full)](https://postwire.io/llms-full.txt)
