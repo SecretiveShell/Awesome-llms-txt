@@ -1783,6 +1783,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [www.northbayventures.com (full)](https://www.northbayventures.com/llms-full.txt)
 - [www.northbayventures.com](https://www.northbayventures.com/llms.txt)
 - [www.ohreallymedia.com](https://www.ohreallymedia.com/llms.txt)
+- [www.openagentguide.com](https://www.openagentguide.com/llms.txt)
 - [www.openphone.com](https://www.openphone.com/docs/llms.txt)
 - [www.oxwynstudio.com](https://www.oxwynstudio.com/llms.txt)
 - [www.paribu.com](https://www.paribu.com/llms.txt)
