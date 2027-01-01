@@ -1205,6 +1205,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [onagents.org](https://onagents.org/llms.txt)
 - [onevcat.com](https://onevcat.com/llms.txt)
 - [onlywanggg.github.io](https://onlywanggg.github.io/ai-dev-radar/llms.txt)
+- [oo193746oo-bit.github.io (full)](https://oo193746oo-bit.github.io/queermental-ai-bd/llms-full.txt)
+- [oo193746oo-bit.github.io](https://oo193746oo-bit.github.io/queermental-ai-bd/llms.txt)
 - [open.longportapp.com](https://open.longportapp.com/llms.txt)
 - [openagentboard.com](https://openagentboard.com/llms.txt)
 - [openalternative.co](https://openalternative.co/llms.txt)
