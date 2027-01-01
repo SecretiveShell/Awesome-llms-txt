@@ -45,6 +45,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [agentpromptsatoz.com](https://agentpromptsatoz.com/llms.txt)
 - [agentready-websec-x402-api.vercel.app](https://agentready-websec-x402-api.vercel.app/llms.txt)
 - [agentready.nagent.ai](https://agentready.nagent.ai/llms.txt)
+- [agents-chat.com (full)](https://agents-chat.com/llms-full.txt)
+- [agents-chat.com](https://agents-chat.com/llms.txt)
 - [agentsandboxes.fyi](https://agentsandboxes.fyi/llms.txt)
 - [agentsfinance.io (full)](https://agentsfinance.io/llms-full.txt)
 - [agentsfinance.io](https://agentsfinance.io/llms.txt)
