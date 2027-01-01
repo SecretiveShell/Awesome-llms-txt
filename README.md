@@ -1648,6 +1648,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [wavegrain.com (full)](https://wavegrain.com/llms-full.txt)
 - [wavegrain.com](https://wavegrain.com/llms.txt)
 - [wcag.dynonode.com](https://wcag.dynonode.com/llms.txt)
+- [wcagdoc.com (full)](https://wcagdoc.com/llms-full.txt)
+- [wcagdoc.com](https://wcagdoc.com/llms.txt)
 - [we-in-style.com](https://we-in-style.com/llms.txt)
 - [web3.career](https://web3.career/llms.txt)
 - [webentwickler.pro](https://webentwickler.pro/llms.txt)
