@@ -41,6 +41,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [agentmail.ackuna.com](https://agentmail.ackuna.com/llms.txt)
 - [agentmint.net (full)](https://agentmint.net/llms-full.txt)
 - [agentmint.net](https://agentmint.net/llms.txt)
+- [agentnativeregistry.com](https://agentnativeregistry.com/llms.txt)
 - [agentpay.agentpay-apis.workers.dev](https://agentpay.agentpay-apis.workers.dev/llms.txt)
 - [agentpromptsatoz.com](https://agentpromptsatoz.com/llms.txt)
 - [agentready-websec-x402-api.vercel.app](https://agentready-websec-x402-api.vercel.app/llms.txt)
