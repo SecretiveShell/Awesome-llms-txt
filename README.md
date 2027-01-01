@@ -778,6 +778,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [feiqo.com](https://feiqo.com/llms.txt)
 - [feraterra.app](https://feraterra.app/llms.txt)
 - [fertilityclinics.fyi](https://fertilityclinics.fyi/llms.txt)
+- [filefeed.io (full)](https://www.filefeed.io/llms-full.txt)
+- [filefeed.io](https://www.filefeed.io/llms.txt)
 - [finderlaunch.com (full)](https://finderlaunch.com/llms-full.txt)
 - [finderlaunch.com](https://finderlaunch.com/llms.txt)
 - [findmine.com](https://findmine.com/llms.txt)
