@@ -14,6 +14,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [7onic.design (full)](https://7onic.design/llms-full.txt)
 - [7onic.design](https://7onic.design/llms.txt)
 - [8bitconcepts.com](https://8bitconcepts.com/llms.txt)
+- [9routerx.yanstd.dev (full)](https://9routerx.yanstd.dev/llms-full.txt)
+- [9routerx.yanstd.dev](https://9routerx.yanstd.dev/llms.txt)
 - [a11ykit.site](https://a11ykit.site/llms.txt)
 - [abonnement-iptv-france.fr](https://abonnement-iptv-france.fr/llms.txt)
 - [absoluteinternship.com](https://absoluteinternship.com/llms.txt)
