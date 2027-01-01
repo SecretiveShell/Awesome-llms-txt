@@ -657,6 +657,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [docs.upstreet.ai](https://docs.upstreet.ai/llms.txt)
 - [docs.upsun.com (full)](https://docs.upsun.com/llms-full.txt)
 - [docs.upsun.com](https://docs.upsun.com/llms.txt)
+- [docs.useleadbrief.com (full)](https://docs.useleadbrief.com/llms-full.txt)
+- [docs.useleadbrief.com](https://docs.useleadbrief.com/llms.txt)
 - [docs.useparagon.com](https://docs.useparagon.com/llms.txt)
 - [docs.val.town (full)](https://docs.val.town/llms-full.txt)
 - [docs.val.town](https://docs.val.town/llms.txt)
