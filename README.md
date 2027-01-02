@@ -1457,6 +1457,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [soldfetch.com](https://soldfetch.com/docs/llms.txt)
 - [soley.travel](https://soley.travel/llms.txt)
 - [solt.app](https://solt.app/llms.txt)
+- [songtoclip.com](https://songtoclip.com/llms.txt)
 - [soulbridge.cognme.com (full)](https://soulbridge.cognme.com/llms-full.txt)
 - [soulbridge.cognme.com](https://soulbridge.cognme.com/llms.txt)
 - [sourcegraph.com](https://sourcegraph.com/docs/llms.txt)
