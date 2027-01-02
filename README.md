@@ -1903,6 +1903,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [zenlesscodes.com](https://zenlesscodes.com/llms.txt)
 - [zeusai.pro (full)](https://zeusai.pro/llms-full.txt)
 - [zeusai.pro](https://zeusai.pro/llms.txt)
+- [zipline.fast (full)](https://zipline.fast/llms-full.txt)
+- [zipline.fast](https://zipline.fast/llms.txt)
 - [zl1.top](https://zl1.top/llms.txt)
 
 ## Directories
