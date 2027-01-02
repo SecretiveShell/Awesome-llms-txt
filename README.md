@@ -829,6 +829,7 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [fxopenledger.com](https://fxopenledger.com/llms.txt)
 - [fyso.biz (full)](https://fyso.biz/llms-full.txt)
 - [fyso.biz](https://fyso.biz/llms.txt)
+- [gainwide.com](https://gainwide.com/llms.txt)
 - [galaxy.ai](https://galaxy.ai/llms.txt)
 - [gandr.ai](https://gandr.ai/llms.txt)
 - [gate.odilelabs.com](https://gate.odilelabs.com/llms.txt)
