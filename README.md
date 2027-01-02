@@ -1254,6 +1254,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [pepvault.app](https://pepvault.app/llms.txt)
 - [pereval.dev (full)](https://pereval.dev/llms-full.txt)
 - [pereval.dev](https://pereval.dev/llms.txt)
+- [perpwiki.com (full)](https://perpwiki.com/llms-full.txt)
+- [perpwiki.com](https://perpwiki.com/llms.txt)
 - [petcare-planner.pages.dev (full)](https://petcare-planner.pages.dev/llms-full.txt)
 - [petcare-planner.pages.dev](https://petcare-planner.pages.dev/llms.txt)
 - [petcremation.fyi](https://petcremation.fyi/llms.txt)
