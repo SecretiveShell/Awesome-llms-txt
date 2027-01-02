@@ -1286,6 +1286,8 @@ This list contains an index of llms.txt files hosted on various websites. Attach
 - [postwire.io (full)](https://postwire.io/llms-full.txt)
 - [postwire.io](https://postwire.io/llms.txt)
 - [prices.brainy.ae](https://prices.brainy.ae/llms.txt)
+- [prinput.top (full)](https://prinput.top/llms-full.txt)
+- [prinput.top](https://prinput.top/llms.txt)
 - [printable-gift-shop.pages.dev (full)](https://printable-gift-shop.pages.dev/llms-full.txt)
 - [printable-gift-shop.pages.dev](https://printable-gift-shop.pages.dev/llms.txt)
 - [prisma.io (full)](https://prisma.io/docs/llms-full.txt)
